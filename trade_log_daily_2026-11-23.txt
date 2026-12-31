@@ -1,0 +1,200 @@
+ENTRY [SELL]
+Symbol      : NMDC.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 67.96
+Qty         : 400
+Value       : 27,184.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RVNL.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 192.69
+Qty         : 400
+Value       : 77,076.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MANAPPURAM.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 279.00
+Qty         : 400
+Value       : 111,600.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : VEDL.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 235.08
+Qty         : 400
+Value       : 94,032.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SAIL.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 162.17
+Qty         : 400
+Value       : 64,868.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : INDUSTOWER.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 384.30
+Qty         : 400
+Value       : 153,720.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TATACOMM.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 1759.10
+Qty         : 100
+Value       : 175,910.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RITES.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 187.56
+Qty         : 400
+Value       : 75,024.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IPCALAB.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 1840.90
+Qty         : 100
+Value       : 184,090.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANITOTALGAS.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 560.55
+Qty         : 400
+Value       : 224,220.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ALKEM.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 5137.50
+Qty         : 50
+Value       : 256,875.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ASTRAL.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 1237.80
+Qty         : 100
+Value       : 123,780.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HUDCO.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 161.04
+Qty         : 400
+Value       : 64,416.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MAZDOCK.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 1822.70
+Qty         : 100
+Value       : 182,270.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ETERNAL.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 362.60
+Qty         : 400
+Value       : 145,040.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BSE.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 3764.00
+Qty         : 50
+Value       : 188,200.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : INFY.NS
+Entry Time  : 2026-11-23 09:15:00+05:30
+Entry Price : 1107.00
+Qty         : 100
+Value       : 110,700.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : FEDERALBNK.NS
+Entry Time  : 2026-11-23 09:30:00+05:30
+Entry Price : 367.40
+Qty         : 400
+Value       : 146,960.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HEROMOTOCO.NS
+Entry Time  : 2026-11-23 09:30:00+05:30
+Entry Price : 5513.00
+Qty         : 50
+Value       : 275,650.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : SBICARD.NS
+Entry Time  : 2026-11-23 09:30:00+05:30
+Entry Price : 575.05
+Qty         : 400
+Value       : 230,020.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : SIEMENS.NS
+Entry Time  : 2026-11-23 09:30:00+05:30
+Entry Price : 3603.50
+Qty         : 50
+Value       : 180,175.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : UNITDSPR.NS
+Entry Time  : 2026-11-23 11:00:00+05:30
+Entry Price : 1464.20
+Qty         : 100
+Value       : 146,420.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : KOTAKBANK.NS
+Entry Time  : 2026-11-23 11:00:00+05:30
+Entry Price : 508.75
+Qty         : 400
+Value       : 203,500.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ASIANPAINT.NS
+Entry Time  : 2026-11-23 11:00:00+05:30
+Entry Price : 2586.20
+Qty         : 100
+Value       : 258,620.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : IGL.NS
+Entry Time  : 2026-11-23 14:45:00+05:30
+Entry Price : 153.82
+Qty         : 400
+Value       : 61,528.00
+Daily Strategy : True
+

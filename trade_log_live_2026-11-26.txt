@@ -1,0 +1,180 @@
+ENTRY [BUY]
+Symbol      : GLENMARK.NS
+Candle Time : 2026-11-26 09:15:00+05:30
+Signal Time : 2026-11-26 09:30:01.849669+05:30
+Signal LTP  : ₹2740.00
+Qty         : 100
+Value       : ₹274,000.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : ICICIGI.NS
+Candle Time : 2026-11-26 09:15:00+05:30
+Signal Time : 2026-11-26 09:30:02.665758+05:30
+Signal LTP  : ₹1743.40
+Qty         : 100
+Value       : ₹174,340.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : GLAND.NS
+Candle Time : 2026-11-26 09:15:00+05:30
+Signal Time : 2026-11-26 09:30:08.433754+05:30
+Signal LTP  : ₹3329.30
+Qty         : 25
+Value       : ₹83,232.50
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : SRF.NS
+Candle Time : 2026-11-26 09:15:00+05:30
+Signal Time : 2026-11-26 09:30:09.871932+05:30
+Signal LTP  : ₹2521.40
+Qty         : 100
+Value       : ₹252,140.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : BPCL.NS
+Candle Time : 2026-11-26 09:15:00+05:30
+Signal Time : 2026-11-26 09:30:10.001025+05:30
+Signal LTP  : ₹307.25
+Qty         : 400
+Value       : ₹122,900.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : ICICIGI.NS
+Entry       : ₹1743.40 @ 2026-11-26 09:30:02.665758+05:30
+Exit        : ₹1743.10 @ 2026-11-26 09:40:01.003729+05:30
+Qty         : 100
+Trade P&L   : ₹-30.00 (-0.02%)
+Total P&L   : ₹-30.00 (-0.02%)
+Closed      : 1
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : BPCL.NS
+Entry       : ₹307.25 @ 2026-11-26 09:30:10.001025+05:30
+Exit        : ₹306.80 @ 2026-11-26 09:40:05.815909+05:30
+Qty         : 400
+Trade P&L   : ₹-180.00 (-0.15%)
+Total P&L   : ₹-210.00 (-0.07%)
+Closed      : 2
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : GLENMARK.NS
+Entry       : ₹2740.00 @ 2026-11-26 09:30:01.849669+05:30
+Exit        : ₹2743.10 @ 2026-11-26 09:40:16.055863+05:30
+Qty         : 100
+Trade P&L   : ₹310.00 (+0.11%)
+Total P&L   : ₹100.00 (+0.02%)
+Closed      : 3
+
+ENTRY [SELL]
+Symbol      : NLCINDIA.NS
+Candle Time : 2026-11-26 09:30:00+05:30
+Signal Time : 2026-11-26 09:45:01.758079+05:30
+Signal LTP  : ₹227.46
+Qty         : 400
+Value       : ₹90,984.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : PIIND.NS
+Candle Time : 2026-11-26 09:30:00+05:30
+Signal Time : 2026-11-26 09:45:04.683915+05:30
+Signal LTP  : ₹1590.70
+Qty         : 100
+Value       : ₹159,070.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : DEEPAKNTR.NS
+Candle Time : 2026-11-26 09:30:00+05:30
+Signal Time : 2026-11-26 09:45:08.132472+05:30
+Signal LTP  : ₹1508.20
+Qty         : 100
+Value       : ₹150,820.00
+Mode        : PAPER
+
+EXIT [SELL] (MAX LOSS SL)
+Symbol      : PIIND.NS
+Entry       : ₹1590.70 @ 2026-11-26 09:45:04.683915+05:30
+Exit        : ₹1604.00 @ 2026-11-26 09:50:58.890943+05:30
+Qty         : 100
+Trade P&L   : ₹-1,330.00 (-0.84%)
+Total P&L   : ₹-1,230.00 (-0.17%)
+Closed      : 4
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : DEEPAKNTR.NS
+Entry       : ₹1508.20 @ 2026-11-26 09:45:08.132472+05:30
+Exit        : ₹1510.90 @ 2026-11-26 09:55:03.201586+05:30
+Qty         : 100
+Trade P&L   : ₹-270.00 (-0.18%)
+Total P&L   : ₹-1,500.00 (-0.17%)
+Closed      : 5
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : NLCINDIA.NS
+Entry       : ₹227.46 @ 2026-11-26 09:45:01.758079+05:30
+Exit        : ₹228.56 @ 2026-11-26 09:55:05.153948+05:30
+Qty         : 400
+Trade P&L   : ₹-440.00 (-0.48%)
+Total P&L   : ₹-1,940.00 (-0.20%)
+Closed      : 6
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : SRF.NS
+Entry       : ₹2521.40 @ 2026-11-26 09:30:09.871932+05:30
+Exit        : ₹2541.30 @ 2026-11-26 10:00:08.869312+05:30
+Qty         : 100
+Trade P&L   : ₹1,990.00 (+0.79%)
+Total P&L   : ₹50.00 (+0.00%)
+Closed      : 7
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : GLAND.NS
+Entry       : ₹3329.30 @ 2026-11-26 09:30:08.433754+05:30
+Exit        : ₹3342.40 @ 2026-11-26 10:21:16.031983+05:30
+Qty         : 25
+Trade P&L   : ₹327.50 (+0.39%)
+Total P&L   : ₹377.50 (+0.03%)
+Closed      : 8
+
+ENTRY [BUY]
+Symbol      : AUROPHARMA.NS
+Candle Time : 2026-11-26 11:00:00+05:30
+Signal Time : 2026-11-26 11:15:04.623151+05:30
+Signal LTP  : ₹1827.40
+Qty         : 100
+Value       : ₹182,740.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : AUROPHARMA.NS
+Entry       : ₹1827.40 @ 2026-11-26 11:15:04.623151+05:30
+Exit        : ₹1826.60 @ 2026-11-26 11:25:39.156168+05:30
+Qty         : 100
+Trade P&L   : ₹-80.00 (-0.04%)
+Total P&L   : ₹297.50 (+0.02%)
+Closed      : 9
+
+ENTRY [SELL]
+Symbol      : TATACOMM.NS
+Candle Time : 2026-11-26 12:00:00+05:30
+Signal Time : 2026-11-26 12:15:02.965737+05:30
+Signal LTP  : ₹1732.40
+Qty         : 100
+Value       : ₹173,240.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : TATACOMM.NS
+Entry       : ₹1732.40 @ 2026-11-26 12:15:02.965737+05:30
+Exit        : ₹1735.90 @ 2026-11-26 12:25:36.048306+05:30
+Qty         : 100
+Trade P&L   : ₹-350.00 (-0.20%)
+Total P&L   : ₹-52.50 (-0.00%)
+Closed      : 10
+

@@ -1,0 +1,144 @@
+ENTRY [BUY]
+Symbol      : ICICIGI.NS
+Candle Time : 2026-12-09 09:15:00+05:30
+Signal Time : 2026-12-09 09:30:04.498548+05:30
+Signal LTP  : ₹1715.60
+Qty         : 100
+Value       : ₹171,560.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : MFSL.NS
+Candle Time : 2026-12-09 09:15:00+05:30
+Signal Time : 2026-12-09 09:30:05.322136+05:30
+Signal LTP  : ₹1412.00
+Qty         : 100
+Value       : ₹141,200.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : SHRIRAMFIN.NS
+Candle Time : 2026-12-09 09:15:00+05:30
+Signal Time : 2026-12-09 09:30:06.141845+05:30
+Signal LTP  : ₹923.60
+Qty         : 400
+Value       : ₹369,440.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : MCX.NS
+Candle Time : 2026-12-09 09:15:00+05:30
+Signal Time : 2026-12-09 09:30:07.024948+05:30
+Signal LTP  : ₹4111.50
+Qty         : 25
+Value       : ₹102,787.50
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : HDFCLIFE.NS
+Candle Time : 2026-12-09 09:15:00+05:30
+Signal Time : 2026-12-09 09:30:11.948069+05:30
+Signal LTP  : ₹591.40
+Qty         : 400
+Value       : ₹236,560.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : HDFCLIFE.NS
+Entry       : ₹591.40 @ 2026-12-09 09:30:11.948069+05:30
+Exit        : ₹590.10 @ 2026-12-09 09:35:24.874767+05:30
+Qty         : 400
+Trade P&L   : ₹-520.00 (-0.22%)
+Total P&L   : ₹-520.00 (-0.22%)
+Closed      : 1
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : ICICIGI.NS
+Entry       : ₹1715.60 @ 2026-12-09 09:30:04.498548+05:30
+Exit        : ₹1710.00 @ 2026-12-09 09:40:00.580996+05:30
+Qty         : 100
+Trade P&L   : ₹-560.00 (-0.33%)
+Total P&L   : ₹-1,080.00 (-0.26%)
+Closed      : 2
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : MFSL.NS
+Entry       : ₹1412.00 @ 2026-12-09 09:30:05.322136+05:30
+Exit        : ₹1411.20 @ 2026-12-09 09:40:01.006637+05:30
+Qty         : 100
+Trade P&L   : ₹-80.00 (-0.06%)
+Total P&L   : ₹-1,160.00 (-0.21%)
+Closed      : 3
+
+ENTRY [SELL]
+Symbol      : ICICIAMC.NS
+Candle Time : 2026-12-09 09:30:00+05:30
+Signal Time : 2026-12-09 09:45:00.723733+05:30
+Signal LTP  : ₹2878.30
+Qty         : 100
+Value       : ₹287,830.00
+Mode        : PAPER
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : SHRIRAMFIN.NS
+Entry       : ₹923.60 @ 2026-12-09 09:30:06.141845+05:30
+Exit        : ₹920.50 @ 2026-12-09 09:48:27.300505+05:30
+Qty         : 400
+Trade P&L   : ₹-1,240.00 (-0.34%)
+Total P&L   : ₹-2,400.00 (-0.26%)
+Closed      : 4
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : MCX.NS
+Entry       : ₹4111.50 @ 2026-12-09 09:30:07.024948+05:30
+Exit        : ₹4154.40 @ 2026-12-09 09:50:04.617687+05:30
+Qty         : 25
+Trade P&L   : ₹1,072.50 (+1.04%)
+Total P&L   : ₹-1,327.50 (-0.13%)
+Closed      : 5
+
+ENTRY [SELL]
+Symbol      : ADANIENT.NS
+Candle Time : 2026-12-09 09:45:00+05:30
+Signal Time : 2026-12-09 10:00:03.878263+05:30
+Signal LTP  : ₹2562.00
+Qty         : 100
+Value       : ₹256,200.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ICICIAMC.NS
+Entry       : ₹2878.30 @ 2026-12-09 09:45:00.723733+05:30
+Exit        : ₹2872.00 @ 2026-12-09 10:15:20.107584+05:30
+Qty         : 100
+Trade P&L   : ₹630.00 (+0.22%)
+Total P&L   : ₹-697.50 (-0.05%)
+Closed      : 6
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ADANIENT.NS
+Entry       : ₹2562.00 @ 2026-12-09 10:00:03.878263+05:30
+Exit        : ₹2559.10 @ 2026-12-09 10:15:57.740160+05:30
+Qty         : 100
+Trade P&L   : ₹290.00 (+0.11%)
+Total P&L   : ₹-407.50 (-0.03%)
+Closed      : 7
+
+ENTRY [BUY]
+Symbol      : POLICYBZR.NS
+Candle Time : 2026-12-09 12:30:00+05:30
+Signal Time : 2026-12-09 12:45:00.896486+05:30
+Signal LTP  : ₹1201.20
+Qty         : 100
+Value       : ₹120,120.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : POLICYBZR.NS
+Entry       : ₹1201.20 @ 2026-12-09 12:45:00.896486+05:30
+Exit        : ₹1219.70 @ 2026-12-09 13:15:08.888793+05:30
+Qty         : 100
+Trade P&L   : ₹1,850.00 (+1.54%)
+Total P&L   : ₹1,850.00 (+1.54%)
+Closed      : 1
+

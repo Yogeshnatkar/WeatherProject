@@ -1,0 +1,168 @@
+ENTRY [SELL]
+Symbol      : SHREECEM.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 24600.00
+Qty         : 50
+Value       : 1,230,000.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : TIINDIA.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 2263.70
+Qty         : 100
+Value       : 226,370.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 35.03
+Qty         : 400
+Value       : 14,012.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BAJFINANCE.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 1081.10
+Qty         : 100
+Value       : 108,110.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DLF.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 786.60
+Qty         : 400
+Value       : 314,640.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ULTRACEMCO.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 12095.00
+Qty         : 50
+Value       : 604,750.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : GLENMARK.NS
+Entry Time  : 2026-12-04 10:00:00+05:30
+Entry Price : 2918.60
+Qty         : 100
+Value       : 291,860.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : UCOBANK.NS
+Entry Time  : 2026-12-04 10:15:00+05:30
+Entry Price : 24.30
+Qty         : 400
+Value       : 9,720.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SBIN.NS
+Entry Time  : 2026-12-04 10:15:00+05:30
+Entry Price : 1117.40
+Qty         : 100
+Value       : 111,740.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry Time  : 2026-12-04 11:45:00+05:30
+Entry Price : 1586.50
+Qty         : 100
+Value       : 158,650.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BAJFINANCE.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 1079.70
+Qty         : 100
+Value       : 107,970.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DLF.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 789.50
+Qty         : 400
+Value       : 315,800.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SHREECEM.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 24615.00
+Qty         : 50
+Value       : 1,230,750.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BAJFINANCE.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 1079.70
+Qty         : 100
+Value       : 107,970.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DLF.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 789.50
+Qty         : 400
+Value       : 315,800.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SHREECEM.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 24615.00
+Qty         : 50
+Value       : 1,230,750.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry Time  : 2026-12-04 11:45:00+05:30
+Entry Price : 1585.00
+Qty         : 100
+Value       : 158,500.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : GLENMARK.NS
+Entry Time  : 2026-12-04 10:00:00+05:30
+Entry Price : 2918.60
+Qty         : 100
+Value       : 291,860.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ULTRACEMCO.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 12070.00
+Qty         : 50
+Value       : 603,500.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Entry Time  : 2026-12-04 09:15:00+05:30
+Entry Price : 35.10
+Qty         : 400
+Value       : 14,040.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IRCTC.NS
+Entry Time  : 2026-12-04 15:00:00+05:30
+Entry Price : 444.35
+Qty         : 400
+Value       : 177,740.00
+Daily Strategy : True
+

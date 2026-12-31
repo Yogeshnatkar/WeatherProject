@@ -1,0 +1,90 @@
+ENTRY [SELL]
+Symbol      : TIINDIA.NS
+Candle Time : 2026-11-19 09:45:00+05:30
+Signal Time : 2026-11-19 10:00:00.483591+05:30
+Signal LTP  : ₹2208.00
+Qty         : 100
+Value       : ₹220,800.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SONACOMS.NS
+Candle Time : 2026-11-19 09:45:00+05:30
+Signal Time : 2026-11-19 10:00:03.221505+05:30
+Signal LTP  : ₹896.75
+Qty         : 400
+Value       : ₹358,700.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : BHARATFORG.NS
+Candle Time : 2026-11-19 09:45:00+05:30
+Signal Time : 2026-11-19 10:00:03.281559+05:30
+Signal LTP  : ₹1697.00
+Qty         : 100
+Value       : ₹169,700.00
+Mode        : PAPER
+
+EXIT [SELL] (5m RULE)
+Symbol      : TIINDIA.NS
+Entry       : ₹2208.00 @ 2026-11-19 10:00:00.483591+05:30
+Exit        : ₹2215.00 @ 2026-11-19 10:15:01.701888+05:30
+Qty         : 100
+Trade P&L   : ₹-700.00 (-0.32%)
+Total P&L   : ₹-700.00 (-0.32%)
+Closed      : 1
+
+EXIT [SELL] (5m RULE)
+Symbol      : SONACOMS.NS
+Entry       : ₹896.75 @ 2026-11-19 10:00:03.221505+05:30
+Exit        : ₹897.75 @ 2026-11-19 10:15:02.280812+05:30
+Qty         : 400
+Trade P&L   : ₹-400.00 (-0.11%)
+Total P&L   : ₹-1,100.00 (-0.19%)
+Closed      : 2
+
+EXIT [SELL] (5m RULE)
+Symbol      : BHARATFORG.NS
+Entry       : ₹1697.00 @ 2026-11-19 10:00:03.281559+05:30
+Exit        : ₹1707.20 @ 2026-11-19 10:15:15.179230+05:30
+Qty         : 100
+Trade P&L   : ₹-1,020.00 (-0.60%)
+Total P&L   : ₹-2,120.00 (-0.28%)
+Closed      : 3
+
+ENTRY [SELL]
+Symbol      : SJVN.NS
+Candle Time : 2026-11-19 10:00:00+05:30
+Signal Time : 2026-11-19 10:15:15.795401+05:30
+Signal LTP  : ₹55.44
+Qty         : 400
+Value       : ₹22,176.00
+Mode        : PAPER
+
+EXIT [SELL] (5m RULE)
+Symbol      : SJVN.NS
+Entry       : ₹55.44 @ 2026-11-19 10:15:15.795401+05:30
+Exit        : ₹55.42 @ 2026-11-19 10:45:08.818564+05:30
+Qty         : 400
+Trade P&L   : ₹8.00 (+0.04%)
+Total P&L   : ₹-2,112.00 (-0.27%)
+Closed      : 4
+
+ENTRY [SELL]
+Symbol      : TATAPOWER.NS
+Candle Time : 2026-11-19 11:45:00+05:30
+Signal Time : 2026-11-19 12:00:00.468700+05:30
+Signal LTP  : ₹341.50
+Qty         : 400
+Value       : ₹136,600.00
+Mode        : PAPER
+
+EXIT [SELL] (5m RULE)
+Symbol      : TATAPOWER.NS
+Entry       : ₹341.50 @ 2026-11-19 12:00:00.468700+05:30
+Exit        : ₹340.60 @ 2026-11-19 12:25:01.269477+05:30
+Qty         : 400
+Trade P&L   : ₹360.00 (+0.26%)
+Total P&L   : ₹-1,752.00 (-0.19%)
+Closed      : 5
+

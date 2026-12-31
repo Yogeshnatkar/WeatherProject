@@ -1,0 +1,288 @@
+ENTRY [SELL]
+Symbol      : RITES.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:00.357791+05:30
+Signal LTP  : ₹180.29
+Qty         : 400
+Value       : ₹72,116.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : MAZDOCK.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:01.274279+05:30
+Signal LTP  : ₹1884.50
+Qty         : 100
+Value       : ₹188,450.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SRF.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:03.470265+05:30
+Signal LTP  : ₹2643.00
+Qty         : 100
+Value       : ₹264,300.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SJVN.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:05.356884+05:30
+Signal LTP  : ₹52.05
+Qty         : 400
+Value       : ₹20,820.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : HINDALCO.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:05.497962+05:30
+Signal LTP  : ₹920.70
+Qty         : 400
+Value       : ₹368,280.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : TCS.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:06.018528+05:30
+Signal LTP  : ₹2614.60
+Qty         : 100
+Value       : ₹261,460.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SUPREMEIND.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:06.173859+05:30
+Signal LTP  : ₹3022.10
+Qty         : 25
+Value       : ₹75,552.50
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : IDFCFIRSTB.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:07.273152+05:30
+Signal LTP  : ₹83.42
+Qty         : 400
+Value       : ₹33,368.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : AMBUJACEM.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:07.591381+05:30
+Signal LTP  : ₹363.35
+Qty         : 400
+Value       : ₹145,340.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ADANIGREEN.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:07.875560+05:30
+Signal LTP  : ₹1140.80
+Qty         : 100
+Value       : ₹114,080.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : RVNL.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:08.295117+05:30
+Signal LTP  : ₹183.85
+Qty         : 400
+Value       : ₹73,540.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ADANIPORTS.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:08.349466+05:30
+Signal LTP  : ₹1858.50
+Qty         : 100
+Value       : ₹185,850.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : HINDUNILVR.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:08.373608+05:30
+Signal LTP  : ₹2185.90
+Qty         : 100
+Value       : ₹218,590.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ATUL.NS
+Candle Time : 2026-12-15 09:15:00+05:30
+Signal Time : 2026-12-15 09:30:18.690650+05:30
+Signal LTP  : ₹4991.00
+Qty         : 25
+Value       : ₹124,775.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SUPREMEIND.NS
+Entry       : ₹3022.10 @ 2026-12-15 09:30:06.173859+05:30
+Exit        : ₹3026.40 @ 2026-12-15 09:35:04.611536+05:30
+Qty         : 25
+Trade P&L   : ₹-107.50 (-0.14%)
+Total P&L   : ₹-107.50 (-0.14%)
+Closed      : 1
+
+EXIT [SELL] (MAX LOSS SL)
+Symbol      : SRF.NS
+Entry       : ₹2643.00 @ 2026-12-15 09:30:03.470265+05:30
+Exit        : ₹2660.50 @ 2026-12-15 09:36:12.895746+05:30
+Qty         : 100
+Trade P&L   : ₹-1,750.00 (-0.66%)
+Total P&L   : ₹-1,857.50 (-0.55%)
+Closed      : 2
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : HINDALCO.NS
+Entry       : ₹920.70 @ 2026-12-15 09:30:05.497962+05:30
+Exit        : ₹917.65 @ 2026-12-15 09:39:05.292007+05:30
+Qty         : 400
+Trade P&L   : ₹-1,220.00 (-0.33%)
+Total P&L   : ₹-3,077.50 (-0.43%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : TCS.NS
+Entry       : ₹2614.60 @ 2026-12-15 09:30:06.018528+05:30
+Exit        : ₹2621.80 @ 2026-12-15 09:40:02.109255+05:30
+Qty         : 100
+Trade P&L   : ₹-720.00 (-0.28%)
+Total P&L   : ₹-3,797.50 (-0.39%)
+Closed      : 4
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : RITES.NS
+Entry       : ₹180.29 @ 2026-12-15 09:30:00.357791+05:30
+Exit        : ₹180.23 @ 2026-12-15 09:40:02.419262+05:30
+Qty         : 400
+Trade P&L   : ₹24.00 (+0.03%)
+Total P&L   : ₹-3,773.50 (-0.36%)
+Closed      : 5
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ADANIGREEN.NS
+Entry       : ₹1140.80 @ 2026-12-15 09:30:07.875560+05:30
+Exit        : ₹1139.70 @ 2026-12-15 09:40:03.887601+05:30
+Qty         : 100
+Trade P&L   : ₹110.00 (+0.10%)
+Total P&L   : ₹-3,663.50 (-0.32%)
+Closed      : 6
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SJVN.NS
+Entry       : ₹52.05 @ 2026-12-15 09:30:05.356884+05:30
+Exit        : ₹52.44 @ 2026-12-15 09:40:05.672906+05:30
+Qty         : 400
+Trade P&L   : ₹-156.00 (-0.75%)
+Total P&L   : ₹-3,819.50 (-0.32%)
+Closed      : 7
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : HINDUNILVR.NS
+Entry       : ₹2185.90 @ 2026-12-15 09:30:08.373608+05:30
+Exit        : ₹2189.90 @ 2026-12-15 09:40:07.394279+05:30
+Qty         : 100
+Trade P&L   : ₹-400.00 (-0.18%)
+Total P&L   : ₹-4,219.50 (-0.30%)
+Closed      : 8
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ATUL.NS
+Entry       : ₹4991.00 @ 2026-12-15 09:30:18.690650+05:30
+Exit        : ₹4992.00 @ 2026-12-15 09:40:24.108536+05:30
+Qty         : 25
+Trade P&L   : ₹-25.00 (-0.02%)
+Total P&L   : ₹-4,244.50 (-0.28%)
+Closed      : 9
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : RVNL.NS
+Entry       : ₹183.85 @ 2026-12-15 09:30:08.295117+05:30
+Exit        : ₹183.90 @ 2026-12-15 09:42:04.375197+05:30
+Qty         : 400
+Trade P&L   : ₹-20.00 (-0.03%)
+Total P&L   : ₹-4,264.50 (-0.27%)
+Closed      : 10
+
+ENTRY [SELL]
+Symbol      : LICHSGFIN.NS
+Candle Time : 2026-12-15 09:30:00+05:30
+Signal Time : 2026-12-15 09:45:01.320986+05:30
+Signal LTP  : ₹567.75
+Qty         : 400
+Value       : ₹227,100.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : MAZDOCK.NS
+Entry       : ₹1884.50 @ 2026-12-15 09:30:01.274279+05:30
+Exit        : ₹1878.50 @ 2026-12-15 09:45:05.279565+05:30
+Qty         : 100
+Trade P&L   : ₹600.00 (+0.32%)
+Total P&L   : ₹-3,664.50 (-0.21%)
+Closed      : 11
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : AMBUJACEM.NS
+Entry       : ₹363.35 @ 2026-12-15 09:30:07.591381+05:30
+Exit        : ₹362.40 @ 2026-12-15 09:45:07.472893+05:30
+Qty         : 400
+Trade P&L   : ₹380.00 (+0.26%)
+Total P&L   : ₹-3,284.50 (-0.17%)
+Closed      : 12
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ADANIPORTS.NS
+Entry       : ₹1858.50 @ 2026-12-15 09:30:08.349466+05:30
+Exit        : ₹1854.80 @ 2026-12-15 09:46:17.911568+05:30
+Qty         : 100
+Trade P&L   : ₹370.00 (+0.20%)
+Total P&L   : ₹-2,914.50 (-0.14%)
+Closed      : 13
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : LICHSGFIN.NS
+Entry       : ₹567.75 @ 2026-12-15 09:45:01.320986+05:30
+Exit        : ₹568.60 @ 2026-12-15 10:00:48.182252+05:30
+Qty         : 400
+Trade P&L   : ₹-340.00 (-0.15%)
+Total P&L   : ₹-3,254.50 (-0.14%)
+Closed      : 14
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : IDFCFIRSTB.NS
+Entry       : ₹83.42 @ 2026-12-15 09:30:07.273152+05:30
+Exit        : ₹82.52 @ 2026-12-15 10:15:06.220796+05:30
+Qty         : 400
+Trade P&L   : ₹360.00 (+1.08%)
+Total P&L   : ₹-2,894.50 (-0.12%)
+Closed      : 15
+
+ENTRY [SELL]
+Symbol      : UNIONBANK.NS
+Candle Time : 2026-12-15 10:15:00+05:30
+Signal Time : 2026-12-15 10:30:05.593167+05:30
+Signal LTP  : ₹204.90
+Qty         : 400
+Value       : ₹81,960.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : UNIONBANK.NS
+Entry       : ₹204.90 @ 2026-12-15 10:30:05.593167+05:30
+Exit        : ₹204.87 @ 2026-12-15 10:40:34.535465+05:30
+Qty         : 400
+Trade P&L   : ₹12.00 (+0.01%)
+Total P&L   : ₹-2,882.50 (-0.12%)
+Closed      : 16
+

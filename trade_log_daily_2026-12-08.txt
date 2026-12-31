@@ -1,0 +1,56 @@
+ENTRY [SELL]
+Symbol      : NLCINDIA.NS
+Entry Time  : 2026-12-08 09:15:00+05:30
+Entry Price : 227.60
+Qty         : 400
+Value       : 91,040.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MGL.NS
+Entry Time  : 2026-12-08 09:15:00+05:30
+Entry Price : 1071.00
+Qty         : 100
+Value       : 107,100.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : INDHOTEL.NS
+Entry Time  : 2026-12-08 09:15:00+05:30
+Entry Price : 898.40
+Qty         : 400
+Value       : 359,360.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SHREECEM.NS
+Entry Time  : 2026-12-08 11:30:00+05:30
+Entry Price : 24030.00
+Qty         : 50
+Value       : 1,201,500.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : AXISBANK.NS
+Entry Time  : 2026-12-08 13:00:00+05:30
+Entry Price : 1434.40
+Qty         : 100
+Value       : 143,440.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : PIIND.NS
+Entry Time  : 2026-12-08 14:30:00+05:30
+Entry Price : 1653.80
+Qty         : 100
+Value       : 165,380.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : UPL.NS
+Entry Time  : 2026-12-08 15:00:00+05:30
+Entry Price : 562.25
+Qty         : 400
+Value       : 224,900.00
+Daily Strategy : True
+

@@ -1,0 +1,88 @@
+ENTRY [SELL]
+Symbol      : POLYCAB.NS
+Entry Time  : 2026-11-17 09:15:00+05:30
+Entry Price : 7896.50
+Qty         : 50
+Value       : 394,825.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ANGELONE.NS
+Entry Time  : 2026-11-17 09:15:00+05:30
+Entry Price : 350.85
+Qty         : 400
+Value       : 140,340.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : MCX.NS
+Entry Time  : 2026-11-17 09:15:00+05:30
+Entry Price : 3713.60
+Qty         : 50
+Value       : 185,680.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : CENTRALBK.NS
+Entry Time  : 2026-11-17 09:15:00+05:30
+Entry Price : 32.33
+Qty         : 400
+Value       : 12,932.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : NAVINFLUOR.NS
+Entry Time  : 2026-11-17 09:15:00+05:30
+Entry Price : 9907.50
+Qty         : 50
+Value       : 495,375.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ASTRAL.NS
+Entry Time  : 2026-11-17 09:30:00+05:30
+Entry Price : 1259.70
+Qty         : 100
+Value       : 125,970.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Entry Time  : 2026-11-17 09:30:00+05:30
+Entry Price : 37.53
+Qty         : 400
+Value       : 15,012.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : KPITTECH.NS
+Entry Time  : 2026-11-17 09:30:00+05:30
+Entry Price : 540.30
+Qty         : 400
+Value       : 216,120.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ATUL.NS
+Entry Time  : 2026-11-17 09:30:00+05:30
+Entry Price : 5124.00
+Qty         : 50
+Value       : 256,200.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BHARATFORG.NS
+Entry Time  : 2026-11-17 09:45:00+05:30
+Entry Price : 1721.30
+Qty         : 100
+Value       : 172,130.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HDFCBANK.NS
+Entry Time  : 2026-11-17 15:00:00+05:30
+Entry Price : 814.00
+Qty         : 400
+Value       : 325,600.00
+Daily Strategy : True
+

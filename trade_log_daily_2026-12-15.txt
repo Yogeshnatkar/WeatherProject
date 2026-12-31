@@ -1,0 +1,288 @@
+ENTRY [SELL]
+Symbol      : SUPREMEIND.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 3032.10
+Qty         : 50
+Value       : 151,605.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : AXISBANK.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 1469.00
+Qty         : 100
+Value       : 146,900.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TCS.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 2618.60
+Qty         : 100
+Value       : 261,860.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIGREEN.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 1144.90
+Qty         : 100
+Value       : 114,490.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SRF.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 2634.20
+Qty         : 100
+Value       : 263,420.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RVNL.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 183.83
+Qty         : 400
+Value       : 73,532.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RITES.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 179.80
+Qty         : 400
+Value       : 71,920.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SJVN.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 51.77
+Qty         : 400
+Value       : 20,708.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 33.48
+Qty         : 400
+Value       : 13,392.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ATUL.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 4988.00
+Qty         : 50
+Value       : 249,400.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : AMBUJACEM.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 363.75
+Qty         : 400
+Value       : 145,500.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DABUR.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 399.70
+Qty         : 400
+Value       : 159,880.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HINDUNILVR.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 2186.40
+Qty         : 100
+Value       : 218,640.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IDFCFIRSTB.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 83.31
+Qty         : 400
+Value       : 33,324.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MAZDOCK.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 1887.40
+Qty         : 100
+Value       : 188,740.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : GODREJCP.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 900.60
+Qty         : 400
+Value       : 360,240.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HDFCAMC.NS
+Entry Time  : 2026-12-15 09:45:00+05:30
+Entry Price : 2715.10
+Qty         : 100
+Value       : 271,510.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : UNIONBANK.NS
+Entry Time  : 2026-12-15 10:15:00+05:30
+Entry Price : 205.02
+Qty         : 400
+Value       : 82,008.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NHPC.NS
+Entry Time  : 2026-12-15 10:45:00+05:30
+Entry Price : 76.86
+Qty         : 400
+Value       : 30,744.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NHPC.NS
+Entry Time  : 2026-12-15 10:45:00+05:30
+Entry Price : 76.92
+Qty         : 400
+Value       : 30,768.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : AMBUJACEM.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 363.45
+Qty         : 400
+Value       : 145,380.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : GODREJCP.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 900.60
+Qty         : 400
+Value       : 360,240.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TCS.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 2615.20
+Qty         : 100
+Value       : 261,520.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIGREEN.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 1140.40
+Qty         : 100
+Value       : 114,040.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DABUR.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 399.35
+Qty         : 400
+Value       : 159,740.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HINDUNILVR.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 2186.20
+Qty         : 100
+Value       : 218,620.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MAZDOCK.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 1884.40
+Qty         : 100
+Value       : 188,440.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SRF.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 2643.00
+Qty         : 100
+Value       : 264,300.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUPREMEIND.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 3022.10
+Qty         : 50
+Value       : 151,105.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : UNIONBANK.NS
+Entry Time  : 2026-12-15 10:15:00+05:30
+Entry Price : 204.95
+Qty         : 400
+Value       : 81,980.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RVNL.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 183.89
+Qty         : 400
+Value       : 73,556.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RITES.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 180.29
+Qty         : 400
+Value       : 72,116.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 33.45
+Qty         : 400
+Value       : 13,380.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ATUL.NS
+Entry Time  : 2026-12-15 09:15:00+05:30
+Entry Price : 4990.00
+Qty         : 50
+Value       : 249,500.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : JINDALSTEL.NS
+Entry Time  : 2026-12-15 13:30:00+05:30
+Entry Price : 1102.00
+Qty         : 100
+Value       : 110,200.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NLCINDIA.NS
+Entry Time  : 2026-12-15 15:00:00+05:30
+Entry Price : 223.48
+Qty         : 400
+Value       : 89,392.00
+Daily Strategy : True
+

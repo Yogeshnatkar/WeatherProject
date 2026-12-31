@@ -1,0 +1,88 @@
+ENTRY [SELL]
+Symbol      : IOC.NS
+Entry Time  : 2026-11-30 09:15:00+05:30
+Entry Price : 143.52
+Qty         : 400
+Value       : 57,408.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BHARTIARTL.NS
+Entry Time  : 2026-11-30 09:15:00+05:30
+Entry Price : 2083.20
+Qty         : 100
+Value       : 208,320.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SJVN.NS
+Entry Time  : 2026-11-30 09:15:00+05:30
+Entry Price : 54.86
+Qty         : 400
+Value       : 21,944.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ABBOTINDIA.NS
+Entry Time  : 2026-11-30 09:15:00+05:30
+Entry Price : 27525.00
+Qty         : 50
+Value       : 1,376,250.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : NAUKRI.NS
+Entry Time  : 2026-11-30 09:15:00+05:30
+Entry Price : 1221.00
+Qty         : 100
+Value       : 122,100.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TATACOMM.NS
+Entry Time  : 2026-11-30 09:15:00+05:30
+Entry Price : 1700.90
+Qty         : 100
+Value       : 170,090.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IGL.NS
+Entry Time  : 2026-11-30 09:15:00+05:30
+Entry Price : 147.05
+Qty         : 400
+Value       : 58,820.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIENSOL.NS
+Entry Time  : 2026-11-30 09:30:00+05:30
+Entry Price : 1365.70
+Qty         : 100
+Value       : 136,570.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : PFC.NS
+Entry Time  : 2026-11-30 09:45:00+05:30
+Entry Price : 328.90
+Qty         : 400
+Value       : 131,560.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IGL.NS
+Entry Time  : 2026-11-30 14:30:00+05:30
+Entry Price : 147.73
+Qty         : 400
+Value       : 59,092.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : GRANULES.NS
+Entry Time  : 2026-11-30 15:00:00+05:30
+Entry Price : 812.00
+Qty         : 400
+Value       : 324,800.00
+Daily Strategy : True
+

@@ -1,0 +1,144 @@
+ENTRY [BUY]
+Symbol      : COFORGE.NS
+Entry Time  : 2026-12-16 09:15:00+05:30
+Entry Price : 2284.20
+Qty         : 100
+Value       : 228,420.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : AARTIIND.NS
+Entry Time  : 2026-12-16 09:15:00+05:30
+Entry Price : 447.70
+Qty         : 400
+Value       : 179,080.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : NAVINFLUOR.NS
+Entry Time  : 2026-12-16 09:15:00+05:30
+Entry Price : 11808.00
+Qty         : 50
+Value       : 590,400.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : POLYCAB.NS
+Entry Time  : 2026-12-16 09:15:00+05:30
+Entry Price : 7474.00
+Qty         : 50
+Value       : 373,700.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : PHOENIXLTD.NS
+Entry Time  : 2026-12-16 09:15:00+05:30
+Entry Price : 2327.30
+Qty         : 100
+Value       : 232,730.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : PIDILITIND.NS
+Entry Time  : 2026-12-16 09:15:00+05:30
+Entry Price : 1642.50
+Qty         : 100
+Value       : 164,250.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BAJAJ-AUTO.NS
+Entry Time  : 2026-12-16 09:15:00+05:30
+Entry Price : 10696.00
+Qty         : 50
+Value       : 534,800.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : JSWSTEEL.NS
+Entry Time  : 2026-12-16 09:15:00+05:30
+Entry Price : 1324.30
+Qty         : 100
+Value       : 132,430.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : PAYTM.NS
+Entry Time  : 2026-12-16 09:30:00+05:30
+Entry Price : 1650.60
+Qty         : 100
+Value       : 165,060.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : EXIDEIND.NS
+Entry Time  : 2026-12-16 09:30:00+05:30
+Entry Price : 394.00
+Qty         : 400
+Value       : 157,600.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIGREEN.NS
+Entry Time  : 2026-12-16 09:30:00+05:30
+Entry Price : 1147.80
+Qty         : 100
+Value       : 114,780.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : VBL.NS
+Entry Time  : 2026-12-16 09:30:00+05:30
+Entry Price : 417.25
+Qty         : 400
+Value       : 166,900.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : INDUSTOWER.NS
+Entry Time  : 2026-12-16 10:00:00+05:30
+Entry Price : 378.15
+Qty         : 400
+Value       : 151,260.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : CONCOR.NS
+Entry Time  : 2026-12-16 10:00:00+05:30
+Entry Price : 405.10
+Qty         : 400
+Value       : 162,040.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : JSWENERGY.NS
+Entry Time  : 2026-12-16 10:30:00+05:30
+Entry Price : 493.35
+Qty         : 400
+Value       : 197,340.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OIL.NS
+Entry Time  : 2026-12-16 11:15:00+05:30
+Entry Price : 421.30
+Qty         : 400
+Value       : 168,520.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ITC.NS
+Entry Time  : 2026-12-16 11:15:00+05:30
+Entry Price : 300.10
+Qty         : 400
+Value       : 120,040.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MANAPPURAM.NS
+Entry Time  : 2026-12-16 15:15:00+05:30
+Entry Price : 257.60
+Qty         : 400
+Value       : 103,040.00
+Daily Strategy : True
+

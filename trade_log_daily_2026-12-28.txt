@@ -1,0 +1,96 @@
+ENTRY [SELL]
+Symbol      : SHRIRAMFIN.NS
+Entry Time  : 2026-12-28 09:15:00+05:30
+Entry Price : 865.35
+Qty         : 400
+Value       : 346,140.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : SONACOMS.NS
+Entry Time  : 2026-12-28 09:15:00+05:30
+Entry Price : 986.00
+Qty         : 400
+Value       : 394,400.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : COALINDIA.NS
+Entry Time  : 2026-12-28 09:15:00+05:30
+Entry Price : 380.60
+Qty         : 400
+Value       : 152,240.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : AMBUJACEM.NS
+Entry Time  : 2026-12-28 09:15:00+05:30
+Entry Price : 322.90
+Qty         : 400
+Value       : 129,160.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : INFY.NS
+Entry Time  : 2026-12-28 09:15:00+05:30
+Entry Price : 1084.60
+Qty         : 100
+Value       : 108,460.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ASIANPAINT.NS
+Entry Time  : 2026-12-28 10:30:00+05:30
+Entry Price : 2481.00
+Qty         : 100
+Value       : 248,100.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HAVELLS.NS
+Entry Time  : 2026-12-28 10:45:00+05:30
+Entry Price : 1023.30
+Qty         : 100
+Value       : 102,330.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : VOLTAS.NS
+Entry Time  : 2026-12-28 10:45:00+05:30
+Entry Price : 1141.20
+Qty         : 100
+Value       : 114,120.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HDFCLIFE.NS
+Entry Time  : 2026-12-28 11:30:00+05:30
+Entry Price : 586.60
+Qty         : 400
+Value       : 234,640.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BHARTIARTL.NS
+Entry Time  : 2026-12-28 11:30:00+05:30
+Entry Price : 1951.50
+Qty         : 100
+Value       : 195,150.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OIL.NS
+Entry Time  : 2026-12-28 12:15:00+05:30
+Entry Price : 415.85
+Qty         : 400
+Value       : 166,340.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : VEDL.NS
+Entry Time  : 2026-12-28 12:30:00+05:30
+Entry Price : 222.41
+Qty         : 400
+Value       : 88,964.00
+Daily Strategy : True
+

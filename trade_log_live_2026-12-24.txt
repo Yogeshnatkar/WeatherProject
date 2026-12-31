@@ -1,0 +1,90 @@
+ENTRY [SELL]
+Symbol      : BAJAJHLDNG.NS
+Candle Time : 2026-12-24 09:15:00+05:30
+Signal Time : 2026-12-24 09:30:08.217447+05:30
+Signal LTP  : ₹11509.00
+Qty         : 25
+Value       : ₹287,725.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BAJAJHLDNG.NS
+Entry       : ₹11509.00 @ 2026-12-24 09:30:08.217447+05:30
+Exit        : ₹11516.00 @ 2026-12-24 09:40:03.736013+05:30
+Qty         : 25
+Trade P&L   : ₹-175.00 (-0.06%)
+Total P&L   : ₹-175.00 (-0.06%)
+Closed      : 1
+
+ENTRY [SELL]
+Symbol      : ADANIPORTS.NS
+Candle Time : 2026-12-24 09:30:00+05:30
+Signal Time : 2026-12-24 09:45:04.396644+05:30
+Signal LTP  : ₹1809.20
+Qty         : 100
+Value       : ₹180,920.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : TATAPOWER.NS
+Candle Time : 2026-12-24 09:30:00+05:30
+Signal Time : 2026-12-24 09:45:11.924606+05:30
+Signal LTP  : ₹318.90
+Qty         : 400
+Value       : ₹127,560.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : RELIANCE.NS
+Candle Time : 2026-12-24 09:30:00+05:30
+Signal Time : 2026-12-24 09:45:11.927485+05:30
+Signal LTP  : ₹1230.80
+Qty         : 100
+Value       : ₹123,080.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : RELIANCE.NS
+Entry       : ₹1230.80 @ 2026-12-24 09:45:11.927485+05:30
+Exit        : ₹1231.30 @ 2026-12-24 09:55:02.491210+05:30
+Qty         : 100
+Trade P&L   : ₹-50.00 (-0.04%)
+Total P&L   : ₹-225.00 (-0.05%)
+Closed      : 2
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ADANIPORTS.NS
+Entry       : ₹1809.20 @ 2026-12-24 09:45:04.396644+05:30
+Exit        : ₹1801.70 @ 2026-12-24 10:15:06.699864+05:30
+Qty         : 100
+Trade P&L   : ₹750.00 (+0.41%)
+Total P&L   : ₹525.00 (+0.09%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : TATAPOWER.NS
+Entry       : ₹318.90 @ 2026-12-24 09:45:11.924606+05:30
+Exit        : ₹316.25 @ 2026-12-24 10:16:07.267485+05:30
+Qty         : 400
+Trade P&L   : ₹1,060.00 (+0.83%)
+Total P&L   : ₹1,585.00 (+0.22%)
+Closed      : 4
+
+ENTRY [SELL]
+Symbol      : SBICARD.NS
+Candle Time : 2026-12-24 10:45:00+05:30
+Signal Time : 2026-12-24 11:00:06.046873+05:30
+Signal LTP  : ₹541.30
+Qty         : 400
+Value       : ₹216,520.00
+Mode        : PAPER
+
+EXIT [SELL] (MAX LOSS SL)
+Symbol      : SBICARD.NS
+Entry       : ₹541.30 @ 2026-12-24 11:00:06.046873+05:30
+Exit        : ₹544.30 @ 2026-12-24 11:12:59.032728+05:30
+Qty         : 400
+Trade P&L   : ₹-1,200.00 (-0.55%)
+Total P&L   : ₹385.00 (+0.04%)
+Closed      : 5
+

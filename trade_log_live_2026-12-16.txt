@@ -1,0 +1,198 @@
+ENTRY [BUY]
+Symbol      : NAVINFLUOR.NS
+Candle Time : 2026-12-16 09:15:00+05:30
+Signal Time : 2026-12-16 09:30:00.926849+05:30
+Signal LTP  : ₹11800.00
+Qty         : 25
+Value       : ₹295,000.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : JSWSTEEL.NS
+Candle Time : 2026-12-16 09:15:00+05:30
+Signal Time : 2026-12-16 09:30:02.592444+05:30
+Signal LTP  : ₹1321.50
+Qty         : 100
+Value       : ₹132,150.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : PHOENIXLTD.NS
+Candle Time : 2026-12-16 09:15:00+05:30
+Signal Time : 2026-12-16 09:30:05.237476+05:30
+Signal LTP  : ₹2330.60
+Qty         : 100
+Value       : ₹233,060.00
+Mode        : PAPER
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : PHOENIXLTD.NS
+Entry       : ₹2330.60 @ 2026-12-16 09:30:05.237476+05:30
+Exit        : ₹2318.50 @ 2026-12-16 09:36:52.634321+05:30
+Qty         : 100
+Trade P&L   : ₹-1,210.00 (-0.52%)
+Total P&L   : ₹-1,210.00 (-0.52%)
+Closed      : 1
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : NAVINFLUOR.NS
+Entry       : ₹11800.00 @ 2026-12-16 09:30:00.926849+05:30
+Exit        : ₹11757.00 @ 2026-12-16 09:40:00.690301+05:30
+Qty         : 25
+Trade P&L   : ₹-1,075.00 (-0.36%)
+Total P&L   : ₹-2,285.00 (-0.43%)
+Closed      : 2
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : JSWSTEEL.NS
+Entry       : ₹1321.50 @ 2026-12-16 09:30:02.592444+05:30
+Exit        : ₹1323.10 @ 2026-12-16 09:40:01.171111+05:30
+Qty         : 100
+Trade P&L   : ₹160.00 (+0.12%)
+Total P&L   : ₹-2,125.00 (-0.32%)
+Closed      : 3
+
+ENTRY [SELL]
+Symbol      : ADANIGREEN.NS
+Candle Time : 2026-12-16 09:30:00+05:30
+Signal Time : 2026-12-16 09:45:00.636583+05:30
+Signal LTP  : ₹1144.40
+Qty         : 100
+Value       : ₹114,440.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : EXIDEIND.NS
+Candle Time : 2026-12-16 09:30:00+05:30
+Signal Time : 2026-12-16 09:45:05.506531+05:30
+Signal LTP  : ₹395.45
+Qty         : 400
+Value       : ₹158,180.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : PAYTM.NS
+Candle Time : 2026-12-16 09:30:00+05:30
+Signal Time : 2026-12-16 09:45:05.919379+05:30
+Signal LTP  : ₹1645.70
+Qty         : 100
+Value       : ₹164,570.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : EXIDEIND.NS
+Entry       : ₹395.45 @ 2026-12-16 09:45:05.506531+05:30
+Exit        : ₹393.55 @ 2026-12-16 09:55:00.908250+05:30
+Qty         : 400
+Trade P&L   : ₹-760.00 (-0.48%)
+Total P&L   : ₹-2,885.00 (-0.35%)
+Closed      : 4
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ADANIGREEN.NS
+Entry       : ₹1144.40 @ 2026-12-16 09:45:00.636583+05:30
+Exit        : ₹1139.30 @ 2026-12-16 09:55:04.980146+05:30
+Qty         : 100
+Trade P&L   : ₹510.00 (+0.45%)
+Total P&L   : ₹-2,375.00 (-0.25%)
+Closed      : 5
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : PAYTM.NS
+Entry       : ₹1645.70 @ 2026-12-16 09:45:05.919379+05:30
+Exit        : ₹1647.00 @ 2026-12-16 10:05:05.444997+05:30
+Qty         : 100
+Trade P&L   : ₹-130.00 (-0.08%)
+Total P&L   : ₹-2,505.00 (-0.23%)
+Closed      : 6
+
+ENTRY [SELL]
+Symbol      : CONCOR.NS
+Candle Time : 2026-12-16 10:00:00+05:30
+Signal Time : 2026-12-16 10:15:03.124776+05:30
+Signal LTP  : ₹405.10
+Qty         : 400
+Value       : ₹162,040.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : INDUSTOWER.NS
+Candle Time : 2026-12-16 10:00:00+05:30
+Signal Time : 2026-12-16 10:15:03.652088+05:30
+Signal LTP  : ₹379.00
+Qty         : 400
+Value       : ₹151,600.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : INDUSTOWER.NS
+Entry       : ₹379.00 @ 2026-12-16 10:15:03.652088+05:30
+Exit        : ₹378.70 @ 2026-12-16 10:25:02.830454+05:30
+Qty         : 400
+Trade P&L   : ₹-120.00 (-0.08%)
+Total P&L   : ₹-2,625.00 (-0.21%)
+Closed      : 7
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : CONCOR.NS
+Entry       : ₹405.10 @ 2026-12-16 10:15:03.124776+05:30
+Exit        : ₹405.40 @ 2026-12-16 10:37:54.050529+05:30
+Qty         : 400
+Trade P&L   : ₹-120.00 (-0.07%)
+Total P&L   : ₹-2,745.00 (-0.19%)
+Closed      : 8
+
+ENTRY [BUY]
+Symbol      : JSWENERGY.NS
+Candle Time : 2026-12-16 10:30:00+05:30
+Signal Time : 2026-12-16 10:45:06.060471+05:30
+Signal LTP  : ₹493.45
+Qty         : 400
+Value       : ₹197,380.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : JSWENERGY.NS
+Entry       : ₹493.45 @ 2026-12-16 10:45:06.060471+05:30
+Exit        : ₹492.10 @ 2026-12-16 10:55:32.890562+05:30
+Qty         : 400
+Trade P&L   : ₹-540.00 (-0.27%)
+Total P&L   : ₹-3,285.00 (-0.20%)
+Closed      : 9
+
+ENTRY [BUY]
+Symbol      : DLF.NS
+Candle Time : 2026-12-16 11:15:00+05:30
+Signal Time : 2026-12-16 11:30:04.359888+05:30
+Signal LTP  : ₹802.65
+Qty         : 400
+Value       : ₹321,060.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : OIL.NS
+Candle Time : 2026-12-16 11:15:00+05:30
+Signal Time : 2026-12-16 11:30:07.829417+05:30
+Signal LTP  : ₹420.90
+Qty         : 400
+Value       : ₹168,360.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : DLF.NS
+Entry       : ₹802.65 @ 2026-12-16 11:30:04.359888+05:30
+Exit        : ₹800.40 @ 2026-12-16 11:36:04.969130+05:30
+Qty         : 400
+Trade P&L   : ₹-900.00 (-0.28%)
+Total P&L   : ₹-4,185.00 (-0.22%)
+Closed      : 10
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : OIL.NS
+Entry       : ₹420.90 @ 2026-12-16 11:30:07.829417+05:30
+Exit        : ₹420.95 @ 2026-12-16 11:55:40.036585+05:30
+Qty         : 400
+Trade P&L   : ₹-20.00 (-0.01%)
+Total P&L   : ₹-4,205.00 (-0.20%)
+Closed      : 11
+

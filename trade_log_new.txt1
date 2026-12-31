@@ -1,0 +1,5456 @@
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-10-16 10:15:00+05:30
+Entry Price : 10402.00
+Qty         : 50
+Value       : 520,100.00Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-11-03 10:00:00+05:30
+Entry Price : 9923.50
+Qty         : 50
+Value       : 496,175.00Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 10402.00  @ 2026-10-16 10:15:00+05:30
+Exit        : 10460.00  @ 2026-10-16 10:35:00+05:30
+Qty         : 50
+Trade P&L   : -2,900.00  (-0.56%)
+Total P&L   : -2,900.00  (-0.56%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 9923.50  @ 2026-11-03 10:00:00+05:30
+Exit        : 9904.00  @ 2026-11-03 10:25:00+05:30
+Qty         : 50
+Trade P&L   : 975.00  (+0.20%)
+Total P&L   : -1,925.00  (-0.19%)
+Closed trades: 2
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-10-16 10:15:00+05:30
+Entry Price : 10402.00
+Qty         : 50
+Value       : 520,100.00Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-11-03 10:00:00+05:30
+Entry Price : 9923.50
+Qty         : 50
+Value       : 496,175.00Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 10402.00  @ 2026-10-16 10:15:00+05:30
+Exit        : 10460.00  @ 2026-10-16 10:35:00+05:30
+Qty         : 50
+Trade P&L   : -2,900.00  (-0.56%)
+Total P&L   : -2,900.00  (-0.56%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 9923.50  @ 2026-11-03 10:00:00+05:30
+Exit        : 9904.00  @ 2026-11-03 10:25:00+05:30
+Qty         : 50
+Trade P&L   : 975.00  (+0.20%)
+Total P&L   : -1,925.00  (-0.19%)
+Closed trades: 2
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-10-16 10:15:00+05:30
+Entry Price : 10402.00
+Qty         : 50
+Value       : 520,100.00Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-11-03 10:00:00+05:30
+Entry Price : 9923.50
+Qty         : 50
+Value       : 496,175.00Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 10402.00  @ 2026-10-16 10:15:00+05:30
+Exit        : 10460.00  @ 2026-10-16 10:35:00+05:30
+Qty         : 50
+Trade P&L   : -2,900.00  (-0.56%)
+Total P&L   : -2,900.00  (-0.56%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 9923.50  @ 2026-11-03 10:00:00+05:30
+Exit        : 9904.00  @ 2026-11-03 10:25:00+05:30
+Qty         : 50
+Trade P&L   : 975.00  (+0.20%)
+Total P&L   : -1,925.00  (-0.19%)
+Closed trades: 2
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-10-16 10:15:00+05:30
+Entry Price : 10402.00
+Qty         : 50
+Value       : 520,100.00Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-11-03 10:00:00+05:30
+Entry Price : 9923.50
+Qty         : 50
+Value       : 496,175.00Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 10402.00  @ 2026-10-16 10:15:00+05:30
+Exit        : 10460.00  @ 2026-10-16 10:35:00+05:30
+Qty         : 50
+Trade P&L   : -2,900.00  (-0.56%)
+Total P&L   : -2,900.00  (-0.56%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 9923.50  @ 2026-11-03 10:00:00+05:30
+Exit        : 9904.00  @ 2026-11-03 10:25:00+05:30
+Qty         : 50
+Trade P&L   : 975.00  (+0.20%)
+Total P&L   : -1,925.00  (-0.19%)
+Closed trades: 2
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-10-16 10:15:00+05:30
+Entry Price : 10402.00
+Qty         : 50
+Value       : 520,100.00Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-11-03 10:00:00+05:30
+Entry Price : 9923.50
+Qty         : 50
+Value       : 496,175.00Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 10402.00  @ 2026-10-16 10:15:00+05:30
+Exit        : 10460.00  @ 2026-10-16 10:35:00+05:30
+Qty         : 50
+Trade P&L   : -2,900.00  (-0.56%)
+Total P&L   : -2,900.00  (-0.56%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 9923.50  @ 2026-11-03 10:00:00+05:30
+Exit        : 9904.00  @ 2026-11-03 10:25:00+05:30
+Qty         : 50
+Trade P&L   : 975.00  (+0.20%)
+Total P&L   : -1,925.00  (-0.19%)
+Closed trades: 2
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-10-16 10:15:00+05:30
+Entry Price : 10402.00
+Qty         : 50
+Value       : 520,100.00Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-11-03 10:00:00+05:30
+Entry Price : 9923.50
+Qty         : 50
+Value       : 496,175.00Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 10402.00  @ 2026-10-16 10:15:00+05:30
+Exit        : 10460.00  @ 2026-10-16 10:35:00+05:30
+Qty         : 50
+Trade P&L   : -2,900.00  (-0.56%)
+Total P&L   : -2,900.00  (-0.56%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 9923.50  @ 2026-11-03 10:00:00+05:30
+Exit        : 9904.00  @ 2026-11-03 10:25:00+05:30
+Qty         : 50
+Trade P&L   : 975.00  (+0.20%)
+Total P&L   : -1,925.00  (-0.19%)
+Closed trades: 2
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-10-16 10:15:00+05:30
+Entry Price : 10402.00
+Qty         : 50
+Value       : 520,100.00Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-11-03 10:00:00+05:30
+Entry Price : 9923.50
+Qty         : 50
+Value       : 496,175.00Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 10402.00  @ 2026-10-16 10:15:00+05:30
+Exit        : 10460.00  @ 2026-10-16 10:35:00+05:30
+Qty         : 50
+Trade P&L   : -2,900.00  (-0.56%)
+Total P&L   : -2,900.00  (-0.56%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 9923.50  @ 2026-11-03 10:00:00+05:30
+Exit        : 9904.00  @ 2026-11-03 10:25:00+05:30
+Qty         : 50
+Trade P&L   : 975.00  (+0.20%)
+Total P&L   : -1,925.00  (-0.19%)
+Closed trades: 2
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-10-16 10:15:00+05:30
+Entry Price : 10402.00
+Qty         : 50
+Value       : 520,100.00Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-11-03 10:00:00+05:30
+Entry Price : 9923.50
+Qty         : 50
+Value       : 496,175.00Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 10402.00  @ 2026-10-16 10:15:00+05:30
+Exit        : 10460.00  @ 2026-10-16 10:35:00+05:30
+Qty         : 50
+Trade P&L   : -2,900.00  (-0.56%)
+Total P&L   : -2,900.00  (-0.56%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 9923.50  @ 2026-11-03 10:00:00+05:30
+Exit        : 9904.00  @ 2026-11-03 10:25:00+05:30
+Qty         : 50
+Trade P&L   : 975.00  (+0.20%)
+Total P&L   : -1,925.00  (-0.19%)
+Closed trades: 2
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-10-16 10:15:00+05:30
+Entry Price : 10402.00
+Qty         : 50
+Value       : 520,100.00Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OFSS.NS
+Entry Time  : 2026-11-03 10:00:00+05:30
+Entry Price : 9923.50
+Qty         : 50
+Value       : 496,175.00Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 10402.00  @ 2026-10-16 10:15:00+05:30
+Exit        : 10460.00  @ 2026-10-16 10:35:00+05:30
+Qty         : 50
+Trade P&L   : -2,900.00  (-0.56%)
+Total P&L   : -2,900.00  (-0.56%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OFSS.NS
+Entry       : 9923.50  @ 2026-11-03 10:00:00+05:30
+Exit        : 9904.00  @ 2026-11-03 10:25:00+05:30
+Qty         : 50
+Trade P&L   : 975.00  (+0.20%)
+Total P&L   : -1,925.00  (-0.19%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : UCOBANK.NS
+Entry       : 25.09  @ 2026-11-16 09:15:00+05:30
+Exit        : 24.96  @ 2026-11-16 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -52.00  (-0.52%)
+Total P&L   : -52.00  (-0.52%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : MANKIND.NS
+Entry       : 2663.50  @ 2026-11-16 09:15:00+05:30
+Exit        : 2655.90  @ 2026-11-16 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -760.00  (-0.29%)
+Total P&L   : -812.00  (-0.29%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HCLTECH.NS
+Entry       : 1382.10  @ 2026-11-16 09:15:00+05:30
+Exit        : 1381.50  @ 2026-11-16 09:30:00+05:30
+Qty         : 100
+Trade P&L   : 60.00  (+0.04%)
+Total P&L   : -752.00  (-0.18%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MPHASIS.NS
+Entry       : 2440.00  @ 2026-11-16 09:15:00+05:30
+Exit        : 2423.60  @ 2026-11-16 09:35:00+05:30
+Qty         : 100
+Trade P&L   : 1,640.00  (+0.67%)
+Total P&L   : 888.00  (+0.13%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BANKBARODA.NS
+Entry       : 273.05  @ 2026-11-16 09:45:00+05:30
+Exit        : 273.40  @ 2026-11-16 09:55:00+05:30
+Qty         : 400
+Trade P&L   : 140.00  (+0.13%)
+Total P&L   : 1,028.00  (+0.13%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : CDSL.NS
+Entry       : 1441.00  @ 2026-11-16 09:45:00+05:30
+Exit        : 1437.00  @ 2026-11-16 10:00:00+05:30
+Qty         : 100
+Trade P&L   : -400.00  (-0.28%)
+Total P&L   : 628.00  (+0.07%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BANKBARODA.NS
+Entry       : 273.72  @ 2026-11-16 09:45:00+05:30
+Exit        : 273.55  @ 2026-11-16 10:05:00+05:30
+Qty         : 400
+Trade P&L   : -68.00  (-0.06%)
+Total P&L   : -68.00  (-0.06%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : MANKIND.NS
+Entry       : 2661.00  @ 2026-11-16 09:15:00+05:30
+Exit        : 2679.30  @ 2026-11-16 10:00:00+05:30
+Qty         : 100
+Trade P&L   : 1,830.00  (+0.69%)
+Total P&L   : 1,762.00  (+0.47%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HCLTECH.NS
+Entry       : 1380.70  @ 2026-11-16 09:15:00+05:30
+Exit        : 1383.60  @ 2026-11-16 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -290.00  (-0.21%)
+Total P&L   : 1,472.00  (+0.29%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MPHASIS.NS
+Entry       : 2424.10  @ 2026-11-16 09:15:00+05:30
+Exit        : 2429.90  @ 2026-11-16 09:35:00+05:30
+Qty         : 100
+Trade P&L   : -580.00  (-0.24%)
+Total P&L   : 892.00  (+0.12%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HCLTECH.NS
+Entry       : 1380.70  @ 2026-11-16 09:15:00+05:30
+Exit        : 1383.60  @ 2026-11-16 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -290.00  (-0.21%)
+Total P&L   : -290.00  (-0.21%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BANKBARODA.NS
+Entry       : 273.72  @ 2026-11-16 09:45:00+05:30
+Exit        : 273.55  @ 2026-11-16 10:05:00+05:30
+Qty         : 400
+Trade P&L   : -68.00  (-0.06%)
+Total P&L   : -358.00  (-0.14%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ANGELONE.NS
+Entry       : 350.85  @ 2026-11-17 09:15:00+05:30
+Exit        : 352.10  @ 2026-11-17 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 500.00  (+0.36%)
+Total P&L   : 500.00  (+0.36%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : MCX.NS
+Entry       : 3713.60  @ 2026-11-17 09:15:00+05:30
+Exit        : 3710.00  @ 2026-11-17 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -180.00  (-0.10%)
+Total P&L   : 320.00  (+0.10%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : NAVINFLUOR.NS
+Entry       : 9907.50  @ 2026-11-17 09:15:00+05:30
+Exit        : 9874.00  @ 2026-11-17 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -1,675.00  (-0.34%)
+Total P&L   : -1,355.00  (-0.16%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : CENTRALBK.NS
+Entry       : 32.33  @ 2026-11-17 09:15:00+05:30
+Exit        : 32.33  @ 2026-11-17 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -1,355.00  (-0.16%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : POLYCAB.NS
+Entry       : 7896.50  @ 2026-11-17 09:15:00+05:30
+Exit        : 7810.00  @ 2026-11-17 09:40:00+05:30
+Qty         : 50
+Trade P&L   : 4,325.00  (+1.10%)
+Total P&L   : 2,970.00  (+0.24%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ASTRAL.NS
+Entry       : 1259.70  @ 2026-11-17 09:30:00+05:30
+Exit        : 1263.80  @ 2026-11-17 09:40:00+05:30
+Qty         : 100
+Trade P&L   : -410.00  (-0.33%)
+Total P&L   : 2,560.00  (+0.19%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ATUL.NS
+Entry       : 5124.00  @ 2026-11-17 09:30:00+05:30
+Exit        : 5128.00  @ 2026-11-17 09:45:00+05:30
+Qty         : 50
+Trade P&L   : -200.00  (-0.08%)
+Total P&L   : 2,360.00  (+0.15%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUZLON.NS
+Entry       : 37.53  @ 2026-11-17 09:30:00+05:30
+Exit        : 37.59  @ 2026-11-17 09:45:00+05:30
+Qty         : 400
+Trade P&L   : -24.00  (-0.16%)
+Total P&L   : 2,336.00  (+0.14%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : KPITTECH.NS
+Entry       : 540.30  @ 2026-11-17 09:30:00+05:30
+Exit        : 540.25  @ 2026-11-17 09:50:00+05:30
+Qty         : 400
+Trade P&L   : 20.00  (+0.01%)
+Total P&L   : 2,356.00  (+0.13%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BHARATFORG.NS
+Entry       : 1721.30  @ 2026-11-17 09:45:00+05:30
+Exit        : 1724.00  @ 2026-11-17 10:05:00+05:30
+Qty         : 100
+Trade P&L   : -270.00  (-0.16%)
+Total P&L   : 2,086.00  (+0.10%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : GODREJPROP.NS
+Entry       : 1884.20  @ 2026-11-18 09:15:00+05:30
+Exit        : 1878.10  @ 2026-11-18 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -610.00  (-0.32%)
+Total P&L   : -610.00  (-0.32%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : SHRIRAMFIN.NS
+Entry       : 984.00  @ 2026-11-18 09:15:00+05:30
+Exit        : 983.45  @ 2026-11-18 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -220.00  (-0.06%)
+Total P&L   : -830.00  (-0.14%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ULTRACEMCO.NS
+Entry       : 12338.00  @ 2026-11-18 09:15:00+05:30
+Exit        : 12302.00  @ 2026-11-18 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -1,800.00  (-0.29%)
+Total P&L   : -2,630.00  (-0.22%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : PETRONET.NS
+Entry       : 329.80  @ 2026-11-18 09:15:00+05:30
+Exit        : 329.80  @ 2026-11-18 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -2,630.00  (-0.20%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : CDSL.NS
+Entry       : 1456.30  @ 2026-11-18 09:15:00+05:30
+Exit        : 1454.80  @ 2026-11-18 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -150.00  (-0.10%)
+Total P&L   : -2,780.00  (-0.19%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : GAIL.NS
+Entry       : 187.82  @ 2026-11-18 09:15:00+05:30
+Exit        : 189.63  @ 2026-11-18 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 724.00  (+0.96%)
+Total P&L   : -2,056.00  (-0.13%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : IGL.NS
+Entry       : 146.44  @ 2026-11-18 09:45:00+05:30
+Exit        : 146.34  @ 2026-11-18 10:00:00+05:30
+Qty         : 400
+Trade P&L   : -40.00  (-0.07%)
+Total P&L   : -2,096.00  (-0.13%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : RBLBANK.NS
+Entry       : 386.00  @ 2026-11-18 09:45:00+05:30
+Exit        : 386.35  @ 2026-11-18 10:00:00+05:30
+Qty         : 400
+Trade P&L   : 140.00  (+0.09%)
+Total P&L   : -1,956.00  (-0.11%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HDFCBANK.NS
+Entry       : 810.85  @ 2026-11-18 09:45:00+05:30
+Exit        : 810.50  @ 2026-11-18 10:05:00+05:30
+Qty         : 400
+Trade P&L   : -140.00  (-0.04%)
+Total P&L   : -2,096.00  (-0.10%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : LODHA.NS
+Entry       : 1210.40  @ 2026-11-18 09:45:00+05:30
+Exit        : 1218.90  @ 2026-11-18 10:10:00+05:30
+Qty         : 100
+Trade P&L   : 850.00  (+0.70%)
+Total P&L   : -1,246.00  (-0.06%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : INDUSINDBK.NS
+Entry       : 915.75  @ 2026-11-18 09:45:00+05:30
+Exit        : 917.55  @ 2026-11-18 10:15:00+05:30
+Qty         : 400
+Trade P&L   : 720.00  (+0.20%)
+Total P&L   : -526.00  (-0.02%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : CENTRALBK.NS
+Entry       : 32.38  @ 2026-11-18 09:45:00+05:30
+Exit        : 32.54  @ 2026-11-18 10:20:00+05:30
+Qty         : 400
+Trade P&L   : 64.00  (+0.49%)
+Total P&L   : -462.00  (-0.02%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DMART.NS
+Entry       : 3454.00  @ 2026-11-19 09:15:00+05:30
+Exit        : 3452.40  @ 2026-11-19 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -80.00  (-0.05%)
+Total P&L   : -80.00  (-0.05%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : OBEROIRLTY.NS
+Entry       : 1815.80  @ 2026-11-19 09:15:00+05:30
+Exit        : 1813.10  @ 2026-11-19 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -270.00  (-0.15%)
+Total P&L   : -350.00  (-0.10%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ICICIBANK.NS
+Entry       : 1592.90  @ 2026-11-19 09:30:00+05:30
+Exit        : 1590.70  @ 2026-11-19 09:45:00+05:30
+Qty         : 100
+Trade P&L   : -220.00  (-0.14%)
+Total P&L   : -570.00  (-0.11%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BANKBARODA.NS
+Entry       : 276.36  @ 2026-11-19 09:15:00+05:30
+Exit        : 280.50  @ 2026-11-19 09:55:00+05:30
+Qty         : 400
+Trade P&L   : 1,656.00  (+1.50%)
+Total P&L   : 1,086.00  (+0.17%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RVNL.NS
+Entry       : 190.50  @ 2026-11-19 09:45:00+05:30
+Exit        : 190.85  @ 2026-11-19 09:55:00+05:30
+Qty         : 400
+Trade P&L   : -140.00  (-0.18%)
+Total P&L   : 946.00  (+0.14%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TIINDIA.NS
+Entry       : 2205.40  @ 2026-11-19 09:45:00+05:30
+Exit        : 2218.70  @ 2026-11-19 09:50:00+05:30
+Qty         : 100
+Trade P&L   : -1,330.00  (-0.60%)
+Total P&L   : -384.00  (-0.04%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HAL.NS
+Entry       : 4714.00  @ 2026-11-19 09:45:00+05:30
+Exit        : 4720.00  @ 2026-11-19 10:00:00+05:30
+Qty         : 50
+Trade P&L   : -300.00  (-0.13%)
+Total P&L   : -684.00  (-0.06%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BHARATFORG.NS
+Entry       : 1701.50  @ 2026-11-19 09:45:00+05:30
+Exit        : 1699.00  @ 2026-11-19 10:05:00+05:30
+Qty         : 100
+Trade P&L   : 250.00  (+0.15%)
+Total P&L   : -434.00  (-0.03%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : RELIANCE.NS
+Entry       : 1360.50  @ 2026-11-19 09:30:00+05:30
+Exit        : 1363.50  @ 2026-11-19 10:05:00+05:30
+Qty         : 100
+Trade P&L   : 300.00  (+0.22%)
+Total P&L   : -134.00  (-0.01%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SJVN.NS
+Entry       : 55.41  @ 2026-11-19 10:00:00+05:30
+Exit        : 55.45  @ 2026-11-19 10:25:00+05:30
+Qty         : 400
+Trade P&L   : -16.00  (-0.07%)
+Total P&L   : -150.00  (-0.01%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TATAPOWER.NS
+Entry       : 341.65  @ 2026-11-19 11:45:00+05:30
+Exit        : 340.60  @ 2026-11-19 12:25:00+05:30
+Qty         : 400
+Trade P&L   : 420.00  (+0.31%)
+Total P&L   : 270.00  (+0.02%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : GRANULES.NS
+Entry       : 798.25  @ 2026-11-19 15:00:00+05:30
+Exit        : 798.00  @ 2026-11-19 15:15:00+05:30
+Qty         : 400
+Trade P&L   : 100.00  (+0.03%)
+Total P&L   : 370.00  (+0.02%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ABB.NS
+Entry       : 6914.50  @ 2026-11-20 09:15:00+05:30
+Exit        : 6962.50  @ 2026-11-20 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 2,400.00  (+0.69%)
+Total P&L   : 2,400.00  (+0.69%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : NAVINFLUOR.NS
+Entry       : 10196.00  @ 2026-11-20 09:15:00+05:30
+Exit        : 10200.50  @ 2026-11-20 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 225.00  (+0.04%)
+Total P&L   : 2,625.00  (+0.31%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BALKRISIND.NS
+Entry       : 2327.40  @ 2026-11-20 09:15:00+05:30
+Exit        : 2320.00  @ 2026-11-20 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -740.00  (-0.32%)
+Total P&L   : 1,885.00  (+0.17%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : RBLBANK.NS
+Entry       : 385.70  @ 2026-11-20 09:15:00+05:30
+Exit        : 385.25  @ 2026-11-20 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -180.00  (-0.12%)
+Total P&L   : 1,705.00  (+0.14%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DLF.NS
+Entry       : 770.60  @ 2026-11-20 09:15:00+05:30
+Exit        : 768.75  @ 2026-11-20 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -740.00  (-0.24%)
+Total P&L   : 965.00  (+0.06%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : INDUSINDBK.NS
+Entry       : 922.00  @ 2026-11-20 09:15:00+05:30
+Exit        : 928.25  @ 2026-11-20 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 2,500.00  (+0.68%)
+Total P&L   : 3,465.00  (+0.18%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : INDHOTEL.NS
+Entry       : 892.45  @ 2026-11-20 09:15:00+05:30
+Exit        : 897.75  @ 2026-11-20 09:40:00+05:30
+Qty         : 400
+Trade P&L   : 2,120.00  (+0.59%)
+Total P&L   : 5,585.00  (+0.25%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HUDCO.NS
+Entry       : 164.00  @ 2026-11-20 09:30:00+05:30
+Exit        : 163.55  @ 2026-11-20 09:40:00+05:30
+Qty         : 400
+Trade P&L   : -180.00  (-0.27%)
+Total P&L   : 5,405.00  (+0.23%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : KPITTECH.NS
+Entry       : 523.90  @ 2026-11-20 09:30:00+05:30
+Exit        : 524.80  @ 2026-11-20 09:45:00+05:30
+Qty         : 400
+Trade P&L   : -360.00  (-0.17%)
+Total P&L   : 5,045.00  (+0.20%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : VBL.NS
+Entry       : 423.45  @ 2026-11-20 10:45:00+05:30
+Exit        : 424.30  @ 2026-11-20 10:55:00+05:30
+Qty         : 400
+Trade P&L   : -340.00  (-0.20%)
+Total P&L   : 4,705.00  (+0.17%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : POWERGRID.NS
+Entry       : 261.55  @ 2026-11-20 10:30:00+05:30
+Exit        : 261.75  @ 2026-11-20 10:55:00+05:30
+Qty         : 400
+Trade P&L   : 80.00  (+0.08%)
+Total P&L   : 4,785.00  (+0.17%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANITOTALGAS.NS
+Entry       : 563.10  @ 2026-11-20 15:15:00+05:30
+Exit        : 565.20  @ 2026-11-20 15:20:00+05:30
+Qty         : 400
+Trade P&L   : -840.00  (-0.37%)
+Total P&L   : 3,945.00  (+0.13%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INDUSTOWER.NS
+Entry       : 384.30  @ 2026-11-23 09:15:00+05:30
+Exit        : 383.90  @ 2026-11-23 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 160.00  (+0.10%)
+Total P&L   : 160.00  (+0.10%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NMDC.NS
+Entry       : 67.96  @ 2026-11-23 09:15:00+05:30
+Exit        : 67.88  @ 2026-11-23 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 32.00  (+0.12%)
+Total P&L   : 192.00  (+0.11%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SAIL.NS
+Entry       : 162.17  @ 2026-11-23 09:15:00+05:30
+Exit        : 162.29  @ 2026-11-23 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -48.00  (-0.07%)
+Total P&L   : 144.00  (+0.06%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IPCALAB.NS
+Entry       : 1840.90  @ 2026-11-23 09:15:00+05:30
+Exit        : 1841.00  @ 2026-11-23 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -10.00  (-0.01%)
+Total P&L   : 134.00  (+0.03%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : VEDL.NS
+Entry       : 235.08  @ 2026-11-23 09:15:00+05:30
+Exit        : 235.51  @ 2026-11-23 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -172.00  (-0.18%)
+Total P&L   : -38.00  (-0.01%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RITES.NS
+Entry       : 187.56  @ 2026-11-23 09:15:00+05:30
+Exit        : 187.50  @ 2026-11-23 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 24.00  (+0.03%)
+Total P&L   : -14.00  (-0.00%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ASTRAL.NS
+Entry       : 1237.80  @ 2026-11-23 09:15:00+05:30
+Exit        : 1240.70  @ 2026-11-23 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -290.00  (-0.23%)
+Total P&L   : -304.00  (-0.04%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANITOTALGAS.NS
+Entry       : 560.55  @ 2026-11-23 09:15:00+05:30
+Exit        : 561.90  @ 2026-11-23 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -540.00  (-0.24%)
+Total P&L   : -844.00  (-0.09%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MAZDOCK.NS
+Entry       : 1822.70  @ 2026-11-23 09:15:00+05:30
+Exit        : 1826.90  @ 2026-11-23 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -420.00  (-0.23%)
+Total P&L   : -1,264.00  (-0.11%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TATACOMM.NS
+Entry       : 1759.10  @ 2026-11-23 09:15:00+05:30
+Exit        : 1748.50  @ 2026-11-23 09:35:00+05:30
+Qty         : 100
+Trade P&L   : 1,060.00  (+0.60%)
+Total P&L   : -204.00  (-0.02%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INFY.NS
+Entry       : 1107.00  @ 2026-11-23 09:15:00+05:30
+Exit        : 1110.80  @ 2026-11-23 09:35:00+05:30
+Qty         : 100
+Trade P&L   : -380.00  (-0.34%)
+Total P&L   : -584.00  (-0.04%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MANAPPURAM.NS
+Entry       : 279.00  @ 2026-11-23 09:15:00+05:30
+Exit        : 277.35  @ 2026-11-23 09:35:00+05:30
+Qty         : 400
+Trade P&L   : 660.00  (+0.59%)
+Total P&L   : 76.00  (+0.00%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ALKEM.NS
+Entry       : 5137.50  @ 2026-11-23 09:15:00+05:30
+Exit        : 5128.00  @ 2026-11-23 09:35:00+05:30
+Qty         : 50
+Trade P&L   : 475.00  (+0.18%)
+Total P&L   : 551.00  (+0.03%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ETERNAL.NS
+Entry       : 362.60  @ 2026-11-23 09:15:00+05:30
+Exit        : 362.85  @ 2026-11-23 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -100.00  (-0.07%)
+Total P&L   : 451.00  (+0.02%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RVNL.NS
+Entry       : 192.69  @ 2026-11-23 09:15:00+05:30
+Exit        : 190.08  @ 2026-11-23 09:35:00+05:30
+Qty         : 400
+Trade P&L   : 1,044.00  (+1.35%)
+Total P&L   : 1,495.00  (+0.07%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HUDCO.NS
+Entry       : 161.04  @ 2026-11-23 09:15:00+05:30
+Exit        : 160.65  @ 2026-11-23 09:40:00+05:30
+Qty         : 400
+Trade P&L   : 156.00  (+0.24%)
+Total P&L   : 1,651.00  (+0.08%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BSE.NS
+Entry       : 3764.00  @ 2026-11-23 09:15:00+05:30
+Exit        : 3729.40  @ 2026-11-23 09:40:00+05:30
+Qty         : 50
+Trade P&L   : 1,730.00  (+0.92%)
+Total P&L   : 3,381.00  (+0.15%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HEROMOTOCO.NS
+Entry       : 5513.00  @ 2026-11-23 09:30:00+05:30
+Exit        : 5488.50  @ 2026-11-23 09:35:00+05:30
+Qty         : 50
+Trade P&L   : -1,225.00  (-0.44%)
+Total P&L   : 2,156.00  (+0.09%)
+Closed trades: 18
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : FEDERALBNK.NS
+Entry       : 367.40  @ 2026-11-23 09:30:00+05:30
+Exit        : 367.55  @ 2026-11-23 09:45:00+05:30
+Qty         : 400
+Trade P&L   : 60.00  (+0.04%)
+Total P&L   : 2,216.00  (+0.08%)
+Closed trades: 19
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : SBICARD.NS
+Entry       : 575.05  @ 2026-11-23 09:30:00+05:30
+Exit        : 574.40  @ 2026-11-23 09:45:00+05:30
+Qty         : 400
+Trade P&L   : -260.00  (-0.11%)
+Total P&L   : 1,956.00  (+0.07%)
+Closed trades: 20
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : SIEMENS.NS
+Entry       : 3603.50  @ 2026-11-23 09:30:00+05:30
+Exit        : 3610.90  @ 2026-11-23 09:55:00+05:30
+Qty         : 50
+Trade P&L   : 370.00  (+0.21%)
+Total P&L   : 2,326.00  (+0.08%)
+Closed trades: 21
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : KOTAKBANK.NS
+Entry       : 508.75  @ 2026-11-23 11:00:00+05:30
+Exit        : 507.85  @ 2026-11-23 11:20:00+05:30
+Qty         : 400
+Trade P&L   : -360.00  (-0.18%)
+Total P&L   : 1,966.00  (+0.06%)
+Closed trades: 22
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ASIANPAINT.NS
+Entry       : 2586.20  @ 2026-11-23 11:00:00+05:30
+Exit        : 2590.60  @ 2026-11-23 11:30:00+05:30
+Qty         : 100
+Trade P&L   : 440.00  (+0.17%)
+Total P&L   : 2,406.00  (+0.07%)
+Closed trades: 23
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : UNITDSPR.NS
+Entry       : 1464.20  @ 2026-11-23 11:00:00+05:30
+Exit        : 1468.00  @ 2026-11-23 11:30:00+05:30
+Qty         : 100
+Trade P&L   : 380.00  (+0.26%)
+Total P&L   : 2,786.00  (+0.08%)
+Closed trades: 24
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : IGL.NS
+Entry       : 153.82  @ 2026-11-23 14:45:00+05:30
+Exit        : 153.57  @ 2026-11-23 15:05:00+05:30
+Qty         : 400
+Trade P&L   : -100.00  (-0.16%)
+Total P&L   : 2,686.00  (+0.07%)
+Closed trades: 25
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NLCINDIA.NS
+Entry       : 226.78  @ 2026-11-25 09:15:00+05:30
+Exit        : 228.27  @ 2026-11-25 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -596.00  (-0.66%)
+Total P&L   : -596.00  (-0.66%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INDUSTOWER.NS
+Entry       : 383.40  @ 2026-11-25 09:15:00+05:30
+Exit        : 384.45  @ 2026-11-25 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -420.00  (-0.27%)
+Total P&L   : -1,016.00  (-0.42%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NMDC.NS
+Entry       : 66.95  @ 2026-11-25 09:15:00+05:30
+Exit        : 66.93  @ 2026-11-25 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 8.00  (+0.03%)
+Total P&L   : -1,008.00  (-0.37%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : AARTIIND.NS
+Entry       : 447.50  @ 2026-11-25 09:15:00+05:30
+Exit        : 447.30  @ 2026-11-25 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 80.00  (+0.04%)
+Total P&L   : -928.00  (-0.21%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MCX.NS
+Entry       : 3526.30  @ 2026-11-25 09:15:00+05:30
+Exit        : 3490.00  @ 2026-11-25 09:30:00+05:30
+Qty         : 50
+Trade P&L   : 1,815.00  (+1.03%)
+Total P&L   : 887.00  (+0.14%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DRREDDY.NS
+Entry       : 1377.70  @ 2026-11-25 09:15:00+05:30
+Exit        : 1377.40  @ 2026-11-25 09:35:00+05:30
+Qty         : 100
+Trade P&L   : 30.00  (+0.02%)
+Total P&L   : 917.00  (+0.12%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : POWERGRID.NS
+Entry       : 264.20  @ 2026-11-25 09:15:00+05:30
+Exit        : 264.85  @ 2026-11-25 09:40:00+05:30
+Qty         : 400
+Trade P&L   : 260.00  (+0.25%)
+Total P&L   : 1,177.00  (+0.14%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DLF.NS
+Entry       : 791.20  @ 2026-11-25 09:30:00+05:30
+Exit        : 791.20  @ 2026-11-25 09:40:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 1,177.00  (+0.10%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ANGELONE.NS
+Entry       : 340.45  @ 2026-11-25 09:30:00+05:30
+Exit        : 342.30  @ 2026-11-25 09:45:00+05:30
+Qty         : 400
+Trade P&L   : -740.00  (-0.54%)
+Total P&L   : 437.00  (+0.03%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SJVN.NS
+Entry       : 55.49  @ 2026-11-25 09:30:00+05:30
+Exit        : 55.00  @ 2026-11-25 10:10:00+05:30
+Qty         : 400
+Trade P&L   : 196.00  (+0.88%)
+Total P&L   : 633.00  (+0.05%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : MPHASIS.NS
+Entry       : 2483.80  @ 2026-11-25 10:00:00+05:30
+Exit        : 2468.70  @ 2026-11-25 10:05:00+05:30
+Qty         : 100
+Trade P&L   : -1,510.00  (-0.61%)
+Total P&L   : -877.00  (-0.06%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : SIEMENS.NS
+Entry       : 3587.30  @ 2026-11-25 10:00:00+05:30
+Exit        : 3586.40  @ 2026-11-25 10:20:00+05:30
+Qty         : 50
+Trade P&L   : -45.00  (-0.03%)
+Total P&L   : -922.00  (-0.05%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RVNL.NS
+Entry       : 189.34  @ 2026-11-25 10:45:00+05:30
+Exit        : 188.53  @ 2026-11-25 11:05:00+05:30
+Qty         : 400
+Trade P&L   : 324.00  (+0.43%)
+Total P&L   : -598.00  (-0.03%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ASTRAL.NS
+Entry       : 1241.00  @ 2026-11-25 11:00:00+05:30
+Exit        : 1243.40  @ 2026-11-25 11:15:00+05:30
+Qty         : 100
+Trade P&L   : -240.00  (-0.19%)
+Total P&L   : -838.00  (-0.04%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NMDC.NS
+Entry       : 67.09  @ 2026-11-26 09:15:00+05:30
+Exit        : 67.20  @ 2026-11-26 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -44.00  (-0.16%)
+Total P&L   : -44.00  (-0.16%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BOSCHLTD.NS
+Entry       : 49040.00  @ 2026-11-26 09:15:00+05:30
+Exit        : 49010.00  @ 2026-11-26 09:30:00+05:30
+Qty         : 50
+Trade P&L   : 1,500.00  (+0.06%)
+Total P&L   : 1,456.00  (+0.06%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ICICIGI.NS
+Entry       : 1745.60  @ 2026-11-26 09:15:00+05:30
+Exit        : 1742.70  @ 2026-11-26 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -290.00  (-0.17%)
+Total P&L   : 1,166.00  (+0.04%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BPCL.NS
+Entry       : 307.50  @ 2026-11-26 09:15:00+05:30
+Exit        : 307.20  @ 2026-11-26 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -120.00  (-0.10%)
+Total P&L   : 1,046.00  (+0.04%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : GLENMARK.NS
+Entry       : 2728.30  @ 2026-11-26 09:15:00+05:30
+Exit        : 2744.90  @ 2026-11-26 09:40:00+05:30
+Qty         : 100
+Trade P&L   : 1,660.00  (+0.61%)
+Total P&L   : 2,706.00  (+0.09%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PIIND.NS
+Entry       : 1589.90  @ 2026-11-26 09:30:00+05:30
+Exit        : 1593.40  @ 2026-11-26 09:40:00+05:30
+Qty         : 100
+Trade P&L   : -350.00  (-0.22%)
+Total P&L   : 2,356.00  (+0.07%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NLCINDIA.NS
+Entry       : 227.60  @ 2026-11-26 09:30:00+05:30
+Exit        : 227.72  @ 2026-11-26 09:45:00+05:30
+Qty         : 400
+Trade P&L   : -48.00  (-0.05%)
+Total P&L   : 2,308.00  (+0.07%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DEEPAKNTR.NS
+Entry       : 1505.20  @ 2026-11-26 09:30:00+05:30
+Exit        : 1508.70  @ 2026-11-26 09:50:00+05:30
+Qty         : 100
+Trade P&L   : -350.00  (-0.23%)
+Total P&L   : 1,958.00  (+0.06%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MAZDOCK.NS
+Entry       : 1813.60  @ 2026-11-26 10:00:00+05:30
+Exit        : 1819.30  @ 2026-11-26 10:05:00+05:30
+Qty         : 100
+Trade P&L   : -570.00  (-0.31%)
+Total P&L   : 1,388.00  (+0.04%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUZLON.NS
+Entry       : 36.36  @ 2026-11-26 10:00:00+05:30
+Exit        : 36.50  @ 2026-11-26 10:05:00+05:30
+Qty         : 400
+Trade P&L   : -56.00  (-0.39%)
+Total P&L   : 1,332.00  (+0.04%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : MAHABANK.NS
+Entry       : 97.95  @ 2026-11-26 11:00:00+05:30
+Exit        : 97.69  @ 2026-11-26 11:15:00+05:30
+Qty         : 400
+Trade P&L   : -104.00  (-0.27%)
+Total P&L   : 1,228.00  (+0.03%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TATACOMM.NS
+Entry       : 1732.80  @ 2026-11-26 12:00:00+05:30
+Exit        : 1734.10  @ 2026-11-26 12:20:00+05:30
+Qty         : 100
+Trade P&L   : -130.00  (-0.08%)
+Total P&L   : 1,098.00  (+0.03%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BEL.NS
+Entry       : 406.70  @ 2026-11-27 09:15:00+05:30
+Exit        : 409.35  @ 2026-11-27 09:40:00+05:30
+Qty         : 400
+Trade P&L   : 1,060.00  (+0.65%)
+Total P&L   : 1,060.00  (+0.65%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BANKINDIA.NS
+Entry       : 162.75  @ 2026-11-27 09:15:00+05:30
+Exit        : 168.26  @ 2026-11-27 09:50:00+05:30
+Qty         : 400
+Trade P&L   : 2,204.00  (+3.39%)
+Total P&L   : 3,264.00  (+1.43%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IOB.NS
+Entry       : 31.23  @ 2026-11-27 09:45:00+05:30
+Exit        : 31.25  @ 2026-11-27 10:00:00+05:30
+Qty         : 400
+Trade P&L   : -8.00  (-0.06%)
+Total P&L   : 3,256.00  (+1.36%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : KPITTECH.NS
+Entry       : 525.15  @ 2026-11-27 10:15:00+05:30
+Exit        : 525.35  @ 2026-11-27 10:30:00+05:30
+Qty         : 400
+Trade P&L   : -80.00  (-0.04%)
+Total P&L   : 3,176.00  (+0.71%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BEL.NS
+Entry       : 407.85  @ 2026-11-27 09:15:00+05:30
+Exit        : 408.65  @ 2026-11-27 09:45:00+05:30
+Qty         : 400
+Trade P&L   : 320.00  (+0.20%)
+Total P&L   : 320.00  (+0.20%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : KPITTECH.NS
+Entry       : 525.25  @ 2026-11-27 10:15:00+05:30
+Exit        : 524.50  @ 2026-11-27 10:45:00+05:30
+Qty         : 400
+Trade P&L   : 300.00  (+0.14%)
+Total P&L   : 620.00  (+0.17%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BANKINDIA.NS
+Entry       : 164.35  @ 2026-11-27 09:15:00+05:30
+Exit        : 168.17  @ 2026-11-27 09:50:00+05:30
+Qty         : 400
+Trade P&L   : 1,528.00  (+2.32%)
+Total P&L   : 2,148.00  (+0.49%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IOB.NS
+Entry       : 31.23  @ 2026-11-27 09:45:00+05:30
+Exit        : 31.32  @ 2026-11-27 10:00:00+05:30
+Qty         : 400
+Trade P&L   : -36.00  (-0.29%)
+Total P&L   : 2,112.00  (+0.47%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : SUNPHARMA.NS
+Entry       : 1905.00  @ 2026-11-27 15:00:00+05:30
+Exit        : 1896.00  @ 2026-11-27 15:05:00+05:30
+Qty         : 100
+Trade P&L   : -900.00  (-0.47%)
+Total P&L   : 1,212.00  (+0.19%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SJVN.NS
+Entry       : 54.86  @ 2026-11-30 09:15:00+05:30
+Exit        : 54.88  @ 2026-11-30 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -8.00  (-0.04%)
+Total P&L   : -8.00  (-0.04%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IOC.NS
+Entry       : 143.52  @ 2026-11-30 09:15:00+05:30
+Exit        : 143.65  @ 2026-11-30 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -52.00  (-0.09%)
+Total P&L   : -60.00  (-0.08%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ABBOTINDIA.NS
+Entry       : 27525.00  @ 2026-11-30 09:15:00+05:30
+Exit        : 27480.00  @ 2026-11-30 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -2,250.00  (-0.16%)
+Total P&L   : -2,310.00  (-0.16%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TATACOMM.NS
+Entry       : 1700.90  @ 2026-11-30 09:15:00+05:30
+Exit        : 1710.20  @ 2026-11-30 09:20:00+05:30
+Qty         : 100
+Trade P&L   : -930.00  (-0.55%)
+Total P&L   : -3,240.00  (-0.20%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BHARTIARTL.NS
+Entry       : 2083.20  @ 2026-11-30 09:15:00+05:30
+Exit        : 2079.00  @ 2026-11-30 09:30:00+05:30
+Qty         : 100
+Trade P&L   : 420.00  (+0.20%)
+Total P&L   : -2,820.00  (-0.15%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : NAUKRI.NS
+Entry       : 1221.00  @ 2026-11-30 09:15:00+05:30
+Exit        : 1221.40  @ 2026-11-30 09:30:00+05:30
+Qty         : 100
+Trade P&L   : 40.00  (+0.03%)
+Total P&L   : -2,780.00  (-0.14%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IGL.NS
+Entry       : 147.05  @ 2026-11-30 09:15:00+05:30
+Exit        : 147.13  @ 2026-11-30 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -32.00  (-0.05%)
+Total P&L   : -2,812.00  (-0.14%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIENSOL.NS
+Entry       : 1365.70  @ 2026-11-30 09:30:00+05:30
+Exit        : 1368.30  @ 2026-11-30 09:45:00+05:30
+Qty         : 100
+Trade P&L   : -260.00  (-0.19%)
+Total P&L   : -3,072.00  (-0.14%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PFC.NS
+Entry       : 328.90  @ 2026-11-30 09:45:00+05:30
+Exit        : 329.40  @ 2026-11-30 09:55:00+05:30
+Qty         : 400
+Trade P&L   : -200.00  (-0.15%)
+Total P&L   : -3,272.00  (-0.14%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IGL.NS
+Entry       : 147.73  @ 2026-11-30 14:30:00+05:30
+Exit        : 147.96  @ 2026-11-30 14:40:00+05:30
+Qty         : 400
+Trade P&L   : -92.00  (-0.16%)
+Total P&L   : -3,364.00  (-0.14%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : GRANULES.NS
+Entry       : 812.00  @ 2026-11-30 15:00:00+05:30
+Exit        : 808.15  @ 2026-11-30 15:25:00+05:30
+Qty         : 400
+Trade P&L   : 1,540.00  (+0.47%)
+Total P&L   : -1,824.00  (-0.07%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : NAVINFLUOR.NS
+Entry       : 10509.00  @ 2026-12-01 09:15:00+05:30
+Exit        : 10525.00  @ 2026-12-01 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 800.00  (+0.15%)
+Total P&L   : 800.00  (+0.15%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TRENT.NS
+Entry       : 3344.50  @ 2026-12-01 09:15:00+05:30
+Exit        : 3338.80  @ 2026-12-01 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -285.00  (-0.17%)
+Total P&L   : 515.00  (+0.07%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MPHASIS.NS
+Entry       : 2428.00  @ 2026-12-01 09:15:00+05:30
+Exit        : 2438.70  @ 2026-12-01 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -1,070.00  (-0.44%)
+Total P&L   : -555.00  (-0.06%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ESCORTS.NS
+Entry       : 2629.40  @ 2026-12-01 09:15:00+05:30
+Exit        : 2613.60  @ 2026-12-01 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -1,580.00  (-0.60%)
+Total P&L   : -2,135.00  (-0.18%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ICICIGI.NS
+Entry       : 1759.40  @ 2026-12-01 09:15:00+05:30
+Exit        : 1755.80  @ 2026-12-01 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -360.00  (-0.20%)
+Total P&L   : -2,495.00  (-0.18%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DIXON.NS
+Entry       : 13278.00  @ 2026-12-01 09:15:00+05:30
+Exit        : 13285.00  @ 2026-12-01 09:30:00+05:30
+Qty         : 50
+Trade P&L   : 350.00  (+0.05%)
+Total P&L   : -2,145.00  (-0.11%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BEL.NS
+Entry       : 415.20  @ 2026-12-01 09:15:00+05:30
+Exit        : 415.25  @ 2026-12-01 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 20.00  (+0.01%)
+Total P&L   : -2,125.00  (-0.10%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : IRCON.NS
+Entry       : 110.90  @ 2026-12-01 09:15:00+05:30
+Exit        : 110.87  @ 2026-12-01 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -12.00  (-0.03%)
+Total P&L   : -2,137.00  (-0.10%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : AXISBANK.NS
+Entry       : 1407.50  @ 2026-12-01 09:15:00+05:30
+Exit        : 1412.80  @ 2026-12-01 09:30:00+05:30
+Qty         : 100
+Trade P&L   : 530.00  (+0.38%)
+Total P&L   : -1,607.00  (-0.07%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : LICHSGFIN.NS
+Entry       : 607.50  @ 2026-12-01 09:15:00+05:30
+Exit        : 607.80  @ 2026-12-01 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 120.00  (+0.05%)
+Total P&L   : -1,487.00  (-0.06%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ASIANPAINT.NS
+Entry       : 2576.00  @ 2026-12-01 09:15:00+05:30
+Exit        : 2575.80  @ 2026-12-01 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -20.00  (-0.01%)
+Total P&L   : -1,507.00  (-0.05%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : RELIANCE.NS
+Entry       : 1385.80  @ 2026-12-01 09:15:00+05:30
+Exit        : 1384.80  @ 2026-12-01 09:35:00+05:30
+Qty         : 100
+Trade P&L   : -100.00  (-0.07%)
+Total P&L   : -1,607.00  (-0.05%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : POONAWALLA.NS
+Entry       : 514.70  @ 2026-12-01 09:15:00+05:30
+Exit        : 513.50  @ 2026-12-01 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -480.00  (-0.23%)
+Total P&L   : -2,087.00  (-0.06%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : UNITDSPR.NS
+Entry       : 1463.40  @ 2026-12-01 09:15:00+05:30
+Exit        : 1454.40  @ 2026-12-01 09:35:00+05:30
+Qty         : 100
+Trade P&L   : 900.00  (+0.62%)
+Total P&L   : -1,187.00  (-0.04%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : GLENMARK.NS
+Entry       : 2838.10  @ 2026-12-01 09:15:00+05:30
+Exit        : 2842.00  @ 2026-12-01 09:35:00+05:30
+Qty         : 100
+Trade P&L   : 390.00  (+0.14%)
+Total P&L   : -797.00  (-0.02%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TITAN.NS
+Entry       : 4717.40  @ 2026-12-01 09:15:00+05:30
+Exit        : 4732.10  @ 2026-12-01 09:45:00+05:30
+Qty         : 50
+Trade P&L   : 735.00  (+0.31%)
+Total P&L   : -62.00  (-0.00%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BAJFINANCE.NS
+Entry       : 1094.40  @ 2026-12-01 09:45:00+05:30
+Exit        : 1091.80  @ 2026-12-01 10:15:00+05:30
+Qty         : 100
+Trade P&L   : 260.00  (+0.24%)
+Total P&L   : 198.00  (+0.00%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ATUL.NS
+Entry       : 5090.00  @ 2026-12-01 10:15:00+05:30
+Exit        : 5103.00  @ 2026-12-01 10:20:00+05:30
+Qty         : 50
+Trade P&L   : -650.00  (-0.26%)
+Total P&L   : -452.00  (-0.01%)
+Closed trades: 18
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ITC.NS
+Entry       : 308.50  @ 2026-12-01 11:15:00+05:30
+Exit        : 308.00  @ 2026-12-01 11:20:00+05:30
+Qty         : 400
+Trade P&L   : -200.00  (-0.16%)
+Total P&L   : -652.00  (-0.01%)
+Closed trades: 19
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TIINDIA.NS
+Entry       : 2283.70  @ 2026-12-01 11:45:00+05:30
+Exit        : 2278.40  @ 2026-12-01 11:55:00+05:30
+Qty         : 100
+Trade P&L   : -530.00  (-0.23%)
+Total P&L   : -1,182.00  (-0.03%)
+Closed trades: 20
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : MCX.NS
+Entry       : 4046.50  @ 2026-12-02 09:15:00+05:30
+Exit        : 4025.00  @ 2026-12-02 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -1,075.00  (-0.53%)
+Total P&L   : -1,075.00  (-0.53%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : WIPRO.NS
+Entry       : 193.79  @ 2026-12-02 09:15:00+05:30
+Exit        : 193.53  @ 2026-12-02 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -104.00  (-0.13%)
+Total P&L   : -1,179.00  (-0.42%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ANGELONE.NS
+Entry       : 385.55  @ 2026-12-02 09:15:00+05:30
+Exit        : 384.90  @ 2026-12-02 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -260.00  (-0.17%)
+Total P&L   : -1,439.00  (-0.33%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HINDALCO.NS
+Entry       : 918.85  @ 2026-12-02 09:15:00+05:30
+Exit        : 921.60  @ 2026-12-02 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 1,100.00  (+0.30%)
+Total P&L   : -339.00  (-0.04%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : UCOBANK.NS
+Entry       : 24.69  @ 2026-12-02 09:15:00+05:30
+Exit        : 24.67  @ 2026-12-02 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -8.00  (-0.08%)
+Total P&L   : -347.00  (-0.04%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : EICHERMOT.NS
+Entry       : 8077.50  @ 2026-12-02 09:15:00+05:30
+Exit        : 8074.00  @ 2026-12-02 09:30:00+05:30
+Qty         : 50
+Trade P&L   : -175.00  (-0.04%)
+Total P&L   : -522.00  (-0.04%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : APOLLOHOSP.NS
+Entry       : 9064.00  @ 2026-12-02 09:15:00+05:30
+Exit        : 9023.50  @ 2026-12-02 09:35:00+05:30
+Qty         : 50
+Trade P&L   : 2,025.00  (+0.45%)
+Total P&L   : 1,503.00  (+0.09%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : LTTS.NS
+Entry       : 4366.40  @ 2026-12-02 09:30:00+05:30
+Exit        : 4365.80  @ 2026-12-02 09:40:00+05:30
+Qty         : 50
+Trade P&L   : -30.00  (-0.01%)
+Total P&L   : 1,473.00  (+0.08%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : PETRONET.NS
+Entry       : 331.40  @ 2026-12-02 09:30:00+05:30
+Exit        : 331.00  @ 2026-12-02 09:50:00+05:30
+Qty         : 400
+Trade P&L   : -160.00  (-0.12%)
+Total P&L   : 1,313.00  (+0.07%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : JINDALSTEL.NS
+Entry       : 1136.40  @ 2026-12-02 09:45:00+05:30
+Exit        : 1134.30  @ 2026-12-02 09:55:00+05:30
+Qty         : 100
+Trade P&L   : -210.00  (-0.18%)
+Total P&L   : 1,103.00  (+0.05%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : OBEROIRLTY.NS
+Entry       : 1961.60  @ 2026-12-02 10:15:00+05:30
+Exit        : 1953.70  @ 2026-12-02 10:20:00+05:30
+Qty         : 100
+Trade P&L   : -790.00  (-0.40%)
+Total P&L   : 313.00  (+0.01%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : OBEROIRLTY.NS
+Entry       : 1961.60  @ 2026-12-02 10:15:00+05:30
+Exit        : 1953.70  @ 2026-12-02 10:20:00+05:30
+Qty         : 100
+Trade P&L   : -790.00  (-0.40%)
+Total P&L   : -790.00  (-0.40%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : PETRONET.NS
+Entry       : 331.10  @ 2026-12-02 09:30:00+05:30
+Exit        : 330.00  @ 2026-12-02 09:50:00+05:30
+Qty         : 400
+Trade P&L   : -440.00  (-0.33%)
+Total P&L   : -1,230.00  (-0.37%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : EICHERMOT.NS
+Entry       : 8090.00  @ 2026-12-02 09:15:00+05:30
+Exit        : 8040.00  @ 2026-12-02 09:30:00+05:30
+Qty         : 50
+Trade P&L   : -2,500.00  (-0.62%)
+Total P&L   : -3,730.00  (-0.51%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : APOLLOHOSP.NS
+Entry       : 9015.50  @ 2026-12-02 09:15:00+05:30
+Exit        : 9025.00  @ 2026-12-02 09:35:00+05:30
+Qty         : 50
+Trade P&L   : -475.00  (-0.11%)
+Total P&L   : -4,205.00  (-0.36%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : LTTS.NS
+Entry       : 4364.20  @ 2026-12-02 09:30:00+05:30
+Exit        : 4364.20  @ 2026-12-02 09:40:00+05:30
+Qty         : 50
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -4,205.00  (-0.30%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HINDALCO.NS
+Entry       : 921.80  @ 2026-12-02 09:15:00+05:30
+Exit        : 926.30  @ 2026-12-02 09:45:00+05:30
+Qty         : 400
+Trade P&L   : 1,800.00  (+0.49%)
+Total P&L   : -2,405.00  (-0.14%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : AMBUJACEM.NS
+Entry       : 376.90  @ 2026-12-03 09:15:00+05:30
+Exit        : 377.00  @ 2026-12-03 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -40.00  (-0.03%)
+Total P&L   : -40.00  (-0.03%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NMDC.NS
+Entry       : 68.06  @ 2026-12-03 09:15:00+05:30
+Exit        : 68.12  @ 2026-12-03 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -24.00  (-0.09%)
+Total P&L   : -64.00  (-0.04%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DLF.NS
+Entry       : 792.60  @ 2026-12-03 09:15:00+05:30
+Exit        : 792.20  @ 2026-12-03 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 160.00  (+0.05%)
+Total P&L   : 96.00  (+0.02%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PNB.NS
+Entry       : 147.97  @ 2026-12-03 09:15:00+05:30
+Exit        : 147.94  @ 2026-12-03 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 12.00  (+0.02%)
+Total P&L   : 108.00  (+0.02%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BANDHANBNK.NS
+Entry       : 164.11  @ 2026-12-03 09:15:00+05:30
+Exit        : 163.97  @ 2026-12-03 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 56.00  (+0.09%)
+Total P&L   : 164.00  (+0.03%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : UPL.NS
+Entry       : 559.80  @ 2026-12-03 09:15:00+05:30
+Exit        : 557.55  @ 2026-12-03 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 900.00  (+0.40%)
+Total P&L   : 1,064.00  (+0.13%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BAJAJFINSV.NS
+Entry       : 1812.50  @ 2026-12-03 09:15:00+05:30
+Exit        : 1814.40  @ 2026-12-03 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -190.00  (-0.10%)
+Total P&L   : 874.00  (+0.09%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : CENTRALBK.NS
+Entry       : 33.36  @ 2026-12-03 09:15:00+05:30
+Exit        : 32.98  @ 2026-12-03 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 152.00  (+1.14%)
+Total P&L   : 1,026.00  (+0.10%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SBIN.NS
+Entry       : 1128.60  @ 2026-12-03 09:15:00+05:30
+Exit        : 1128.00  @ 2026-12-03 09:30:00+05:30
+Qty         : 100
+Trade P&L   : 60.00  (+0.05%)
+Total P&L   : 1,086.00  (+0.09%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : CANBK.NS
+Entry       : 129.68  @ 2026-12-03 09:15:00+05:30
+Exit        : 129.49  @ 2026-12-03 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 76.00  (+0.15%)
+Total P&L   : 1,162.00  (+0.10%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : WIPRO.NS
+Entry       : 191.91  @ 2026-12-03 09:15:00+05:30
+Exit        : 192.05  @ 2026-12-03 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -56.00  (-0.07%)
+Total P&L   : 1,106.00  (+0.09%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BANKBARODA.NS
+Entry       : 274.50  @ 2026-12-03 09:15:00+05:30
+Exit        : 274.75  @ 2026-12-03 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -100.00  (-0.09%)
+Total P&L   : 1,006.00  (+0.07%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TECHM.NS
+Entry       : 903.50  @ 2026-12-03 09:15:00+05:30
+Exit        : 904.00  @ 2026-12-03 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -200.00  (-0.06%)
+Total P&L   : 806.00  (+0.05%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IDFCFIRSTB.NS
+Entry       : 86.23  @ 2026-12-03 09:15:00+05:30
+Exit        : 86.30  @ 2026-12-03 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -28.00  (-0.08%)
+Total P&L   : 778.00  (+0.04%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : YESBANK.NS
+Entry       : 17.57  @ 2026-12-03 09:15:00+05:30
+Exit        : 17.57  @ 2026-12-03 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 778.00  (+0.04%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TATASTEEL.NS
+Entry       : 162.10  @ 2026-12-03 09:30:00+05:30
+Exit        : 162.18  @ 2026-12-03 09:45:00+05:30
+Qty         : 400
+Trade P&L   : -32.00  (-0.05%)
+Total P&L   : 746.00  (+0.04%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PNBHOUSING.NS
+Entry       : 1147.60  @ 2026-12-03 09:15:00+05:30
+Exit        : 1137.30  @ 2026-12-03 09:55:00+05:30
+Qty         : 100
+Trade P&L   : 1,030.00  (+0.90%)
+Total P&L   : 1,776.00  (+0.09%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NLCINDIA.NS
+Entry       : 232.30  @ 2026-12-03 09:30:00+05:30
+Exit        : 231.57  @ 2026-12-03 09:55:00+05:30
+Qty         : 400
+Trade P&L   : 292.00  (+0.31%)
+Total P&L   : 2,068.00  (+0.10%)
+Closed trades: 18
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : EXIDEIND.NS
+Entry       : 386.60  @ 2026-12-03 09:30:00+05:30
+Exit        : 384.00  @ 2026-12-03 09:55:00+05:30
+Qty         : 400
+Trade P&L   : 1,040.00  (+0.67%)
+Total P&L   : 3,108.00  (+0.14%)
+Closed trades: 19
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : EXIDEIND.NS
+Entry       : 381.85  @ 2026-12-03 15:00:00+05:30
+Exit        : 386.90  @ 2026-12-03 15:05:00+05:30
+Qty         : 400
+Trade P&L   : -2,020.00  (-1.32%)
+Total P&L   : 1,088.00  (+0.05%)
+Closed trades: 20
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SHREECEM.NS
+Entry       : 24600.00  @ 2026-12-04 09:15:00+05:30
+Exit        : 24620.00  @ 2026-12-04 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -1,000.00  (-0.08%)
+Total P&L   : -1,000.00  (-0.08%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUZLON.NS
+Entry       : 35.03  @ 2026-12-04 09:15:00+05:30
+Exit        : 35.04  @ 2026-12-04 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -4.00  (-0.03%)
+Total P&L   : -1,004.00  (-0.08%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BAJFINANCE.NS
+Entry       : 1081.10  @ 2026-12-04 09:15:00+05:30
+Exit        : 1081.30  @ 2026-12-04 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -20.00  (-0.02%)
+Total P&L   : -1,024.00  (-0.08%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DLF.NS
+Entry       : 786.60  @ 2026-12-04 09:15:00+05:30
+Exit        : 786.35  @ 2026-12-04 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 100.00  (+0.03%)
+Total P&L   : -924.00  (-0.06%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ULTRACEMCO.NS
+Entry       : 12095.00  @ 2026-12-04 09:15:00+05:30
+Exit        : 12096.00  @ 2026-12-04 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -50.00  (-0.01%)
+Total P&L   : -974.00  (-0.04%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TIINDIA.NS
+Entry       : 2263.70  @ 2026-12-04 09:15:00+05:30
+Exit        : 2260.30  @ 2026-12-04 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -340.00  (-0.15%)
+Total P&L   : -1,314.00  (-0.05%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : GLENMARK.NS
+Entry       : 2918.60  @ 2026-12-04 10:00:00+05:30
+Exit        : 2908.00  @ 2026-12-04 10:05:00+05:30
+Qty         : 100
+Trade P&L   : -1,060.00  (-0.36%)
+Total P&L   : -2,374.00  (-0.09%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SBIN.NS
+Entry       : 1117.40  @ 2026-12-04 10:15:00+05:30
+Exit        : 1123.60  @ 2026-12-04 10:20:00+05:30
+Qty         : 100
+Trade P&L   : -620.00  (-0.55%)
+Total P&L   : -2,994.00  (-0.10%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : UCOBANK.NS
+Entry       : 24.30  @ 2026-12-04 10:15:00+05:30
+Exit        : 24.32  @ 2026-12-04 10:30:00+05:30
+Qty         : 400
+Trade P&L   : -8.00  (-0.08%)
+Total P&L   : -3,002.00  (-0.10%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BAJFINANCE.NS
+Entry       : 1079.70  @ 2026-12-04 09:15:00+05:30
+Exit        : 1080.60  @ 2026-12-04 09:45:00+05:30
+Qty         : 100
+Trade P&L   : -90.00  (-0.08%)
+Total P&L   : -90.00  (-0.08%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DLF.NS
+Entry       : 789.50  @ 2026-12-04 09:15:00+05:30
+Exit        : 789.50  @ 2026-12-04 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -90.00  (-0.02%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SHREECEM.NS
+Entry       : 24615.00  @ 2026-12-04 09:15:00+05:30
+Exit        : 24615.00  @ 2026-12-04 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -90.00  (-0.01%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BAJFINANCE.NS
+Entry       : 1079.70  @ 2026-12-04 09:15:00+05:30
+Exit        : 1080.60  @ 2026-12-04 09:45:00+05:30
+Qty         : 100
+Trade P&L   : -90.00  (-0.08%)
+Total P&L   : -90.00  (-0.08%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DLF.NS
+Entry       : 789.50  @ 2026-12-04 09:15:00+05:30
+Exit        : 789.50  @ 2026-12-04 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -90.00  (-0.02%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SHREECEM.NS
+Entry       : 24615.00  @ 2026-12-04 09:15:00+05:30
+Exit        : 24615.00  @ 2026-12-04 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -90.00  (-0.01%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : GLENMARK.NS
+Entry       : 2918.60  @ 2026-12-04 10:00:00+05:30
+Exit        : 2908.00  @ 2026-12-04 10:05:00+05:30
+Qty         : 100
+Trade P&L   : -1,060.00  (-0.36%)
+Total P&L   : -1,150.00  (-0.06%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ULTRACEMCO.NS
+Entry       : 12070.00  @ 2026-12-04 09:15:00+05:30
+Exit        : 12044.00  @ 2026-12-04 09:40:00+05:30
+Qty         : 50
+Trade P&L   : 1,300.00  (+0.22%)
+Total P&L   : 150.00  (+0.01%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry       : 1585.00  @ 2026-12-04 11:45:00+05:30
+Exit        : 1583.90  @ 2026-12-04 12:00:00+05:30
+Qty         : 100
+Trade P&L   : -110.00  (-0.07%)
+Total P&L   : 40.00  (+0.00%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUZLON.NS
+Entry       : 35.10  @ 2026-12-04 09:15:00+05:30
+Exit        : 35.10  @ 2026-12-04 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 40.00  (+0.00%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IRCTC.NS
+Entry       : 444.35  @ 2026-12-04 15:00:00+05:30
+Exit        : 445.35  @ 2026-12-04 15:15:00+05:30
+Qty         : 400
+Trade P&L   : -400.00  (-0.23%)
+Total P&L   : -360.00  (-0.01%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IRCTC.NS
+Entry       : 442.45  @ 2026-12-07 09:15:00+05:30
+Exit        : 443.00  @ 2026-12-07 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -220.00  (-0.12%)
+Total P&L   : -220.00  (-0.12%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ZYDUSLIFE.NS
+Entry       : 1186.10  @ 2026-12-07 09:15:00+05:30
+Exit        : 1191.40  @ 2026-12-07 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -530.00  (-0.45%)
+Total P&L   : -750.00  (-0.25%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SJVN.NS
+Entry       : 53.86  @ 2026-12-07 09:15:00+05:30
+Exit        : 53.97  @ 2026-12-07 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -44.00  (-0.20%)
+Total P&L   : -794.00  (-0.25%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIGREEN.NS
+Entry       : 1201.50  @ 2026-12-07 09:15:00+05:30
+Exit        : 1207.50  @ 2026-12-07 09:35:00+05:30
+Qty         : 100
+Trade P&L   : -600.00  (-0.50%)
+Total P&L   : -1,394.00  (-0.32%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IRFC.NS
+Entry       : 79.16  @ 2026-12-07 09:15:00+05:30
+Exit        : 79.22  @ 2026-12-07 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -24.00  (-0.08%)
+Total P&L   : -1,418.00  (-0.30%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TVSMOTOR.NS
+Entry       : 4365.10  @ 2026-12-07 09:30:00+05:30
+Exit        : 4369.50  @ 2026-12-07 09:45:00+05:30
+Qty         : 50
+Trade P&L   : -220.00  (-0.10%)
+Total P&L   : -1,638.00  (-0.24%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : INDIGO.NS
+Entry       : 5546.50  @ 2026-12-07 09:30:00+05:30
+Exit        : 5542.00  @ 2026-12-07 09:45:00+05:30
+Qty         : 50
+Trade P&L   : -225.00  (-0.08%)
+Total P&L   : -1,863.00  (-0.19%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OIL.NS
+Entry       : 432.40  @ 2026-12-07 09:45:00+05:30
+Exit        : 431.50  @ 2026-12-07 10:10:00+05:30
+Qty         : 400
+Trade P&L   : 360.00  (+0.21%)
+Total P&L   : -1,503.00  (-0.13%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : APOLLOTYRE.NS
+Entry       : 414.45  @ 2026-12-07 10:00:00+05:30
+Exit        : 414.55  @ 2026-12-07 10:20:00+05:30
+Qty         : 400
+Trade P&L   : -40.00  (-0.02%)
+Total P&L   : -1,543.00  (-0.12%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HDFCLIFE.NS
+Entry       : 580.50  @ 2026-12-07 10:30:00+05:30
+Exit        : 580.35  @ 2026-12-07 10:45:00+05:30
+Qty         : 400
+Trade P&L   : 60.00  (+0.03%)
+Total P&L   : -1,483.00  (-0.10%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ICICIBANK.NS
+Entry       : 1652.00  @ 2026-12-07 10:45:00+05:30
+Exit        : 1653.00  @ 2026-12-07 11:10:00+05:30
+Qty         : 100
+Trade P&L   : 100.00  (+0.06%)
+Total P&L   : -1,383.00  (-0.08%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DIVISLAB.NS
+Entry       : 12754.00  @ 2026-12-07 12:15:00+05:30
+Exit        : 12781.00  @ 2026-12-07 12:40:00+05:30
+Qty         : 50
+Trade P&L   : 1,350.00  (+0.21%)
+Total P&L   : -33.00  (-0.00%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NLCINDIA.NS
+Entry       : 227.60  @ 2026-12-08 09:15:00+05:30
+Exit        : 228.11  @ 2026-12-08 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -204.00  (-0.22%)
+Total P&L   : -204.00  (-0.22%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MGL.NS
+Entry       : 1071.00  @ 2026-12-08 09:15:00+05:30
+Exit        : 1073.10  @ 2026-12-08 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -210.00  (-0.20%)
+Total P&L   : -414.00  (-0.21%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INDHOTEL.NS
+Entry       : 898.40  @ 2026-12-08 09:15:00+05:30
+Exit        : 903.50  @ 2026-12-08 09:20:00+05:30
+Qty         : 400
+Trade P&L   : -2,040.00  (-0.57%)
+Total P&L   : -2,454.00  (-0.44%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SHREECEM.NS
+Entry       : 24030.00  @ 2026-12-08 11:30:00+05:30
+Exit        : 24095.00  @ 2026-12-08 11:40:00+05:30
+Qty         : 50
+Trade P&L   : -3,250.00  (-0.27%)
+Total P&L   : -5,704.00  (-0.32%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : AXISBANK.NS
+Entry       : 1434.40  @ 2026-12-08 13:00:00+05:30
+Exit        : 1432.70  @ 2026-12-08 13:20:00+05:30
+Qty         : 100
+Trade P&L   : -170.00  (-0.12%)
+Total P&L   : -5,874.00  (-0.31%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : PIIND.NS
+Entry       : 1653.80  @ 2026-12-08 14:30:00+05:30
+Exit        : 1655.10  @ 2026-12-08 14:50:00+05:30
+Qty         : 100
+Trade P&L   : 130.00  (+0.08%)
+Total P&L   : -5,744.00  (-0.28%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : UPL.NS
+Entry       : 562.25  @ 2026-12-08 15:00:00+05:30
+Exit        : 560.35  @ 2026-12-08 15:15:00+05:30
+Qty         : 400
+Trade P&L   : -760.00  (-0.34%)
+Total P&L   : -6,504.00  (-0.28%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HINDZINC.NS
+Entry       : 550.80  @ 2026-12-09 09:15:00+05:30
+Exit        : 550.00  @ 2026-12-09 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -320.00  (-0.15%)
+Total P&L   : -320.00  (-0.15%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : VEDL.NS
+Entry       : 244.94  @ 2026-12-09 09:15:00+05:30
+Exit        : 243.90  @ 2026-12-09 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -416.00  (-0.42%)
+Total P&L   : -736.00  (-0.23%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : CGPOWER.NS
+Entry       : 813.45  @ 2026-12-09 09:15:00+05:30
+Exit        : 813.65  @ 2026-12-09 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 80.00  (+0.02%)
+Total P&L   : -656.00  (-0.10%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : OBEROIRLTY.NS
+Entry       : 1940.00  @ 2026-12-09 09:15:00+05:30
+Exit        : 1933.20  @ 2026-12-09 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -680.00  (-0.35%)
+Total P&L   : -1,336.00  (-0.16%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TATACOMM.NS
+Entry       : 1774.40  @ 2026-12-09 09:15:00+05:30
+Exit        : 1772.70  @ 2026-12-09 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -170.00  (-0.10%)
+Total P&L   : -1,506.00  (-0.15%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : MOTHERSON.NS
+Entry       : 165.28  @ 2026-12-09 09:15:00+05:30
+Exit        : 165.26  @ 2026-12-09 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -8.00  (-0.01%)
+Total P&L   : -1,514.00  (-0.14%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HINDALCO.NS
+Entry       : 929.25  @ 2026-12-09 09:15:00+05:30
+Exit        : 926.50  @ 2026-12-09 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -1,100.00  (-0.30%)
+Total P&L   : -2,614.00  (-0.18%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HDFCLIFE.NS
+Entry       : 590.15  @ 2026-12-09 09:15:00+05:30
+Exit        : 591.40  @ 2026-12-09 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 500.00  (+0.21%)
+Total P&L   : -2,114.00  (-0.13%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : NAUKRI.NS
+Entry       : 1220.20  @ 2026-12-09 09:15:00+05:30
+Exit        : 1219.20  @ 2026-12-09 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -100.00  (-0.08%)
+Total P&L   : -2,214.00  (-0.12%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ICICIGI.NS
+Entry       : 1706.50  @ 2026-12-09 09:15:00+05:30
+Exit        : 1714.90  @ 2026-12-09 09:30:00+05:30
+Qty         : 100
+Trade P&L   : 840.00  (+0.49%)
+Total P&L   : -1,374.00  (-0.07%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : SHRIRAMFIN.NS
+Entry       : 922.50  @ 2026-12-09 09:15:00+05:30
+Exit        : 922.25  @ 2026-12-09 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -100.00  (-0.03%)
+Total P&L   : -1,474.00  (-0.06%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : CENTRALBK.NS
+Entry       : 34.10  @ 2026-12-09 09:15:00+05:30
+Exit        : 33.95  @ 2026-12-09 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -60.00  (-0.44%)
+Total P&L   : -1,534.00  (-0.06%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HDFCAMC.NS
+Entry       : 2643.60  @ 2026-12-09 09:15:00+05:30
+Exit        : 2697.50  @ 2026-12-09 09:35:00+05:30
+Qty         : 100
+Trade P&L   : 5,390.00  (+2.04%)
+Total P&L   : 3,856.00  (+0.15%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : UNITDSPR.NS
+Entry       : 1468.90  @ 2026-12-09 09:30:00+05:30
+Exit        : 1465.10  @ 2026-12-09 09:45:00+05:30
+Qty         : 100
+Trade P&L   : -380.00  (-0.26%)
+Total P&L   : 3,476.00  (+0.13%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ICICIAMC.NS
+Entry       : 2882.30  @ 2026-12-09 09:30:00+05:30
+Exit        : 2874.20  @ 2026-12-09 09:55:00+05:30
+Qty         : 100
+Trade P&L   : 810.00  (+0.28%)
+Total P&L   : 4,286.00  (+0.14%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIENT.NS
+Entry       : 2566.50  @ 2026-12-09 09:45:00+05:30
+Exit        : 2556.90  @ 2026-12-09 10:15:00+05:30
+Qty         : 100
+Trade P&L   : 960.00  (+0.37%)
+Total P&L   : 5,246.00  (+0.16%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DIXON.NS
+Entry       : 13452.00  @ 2026-12-09 09:45:00+05:30
+Exit        : 13461.00  @ 2026-12-09 10:15:00+05:30
+Qty         : 50
+Trade P&L   : 450.00  (+0.07%)
+Total P&L   : 5,696.00  (+0.14%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry       : 1618.40  @ 2026-12-09 10:45:00+05:30
+Exit        : 1616.60  @ 2026-12-09 11:00:00+05:30
+Qty         : 100
+Trade P&L   : -180.00  (-0.11%)
+Total P&L   : 5,516.00  (+0.13%)
+Closed trades: 18
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HINDALCO.NS
+Entry       : 926.55  @ 2026-12-09 09:15:00+05:30
+Exit        : 926.55  @ 2026-12-09 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 0.00  (+0.00%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIENT.NS
+Entry       : 2562.00  @ 2026-12-09 09:45:00+05:30
+Exit        : 2560.00  @ 2026-12-09 10:15:00+05:30
+Qty         : 100
+Trade P&L   : 200.00  (+0.08%)
+Total P&L   : 200.00  (+0.03%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HINDALCO.NS
+Entry       : 926.55  @ 2026-12-09 09:15:00+05:30
+Exit        : 926.55  @ 2026-12-09 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 0.00  (+0.00%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIENT.NS
+Entry       : 2562.00  @ 2026-12-09 09:45:00+05:30
+Exit        : 2560.00  @ 2026-12-09 10:15:00+05:30
+Qty         : 100
+Trade P&L   : 200.00  (+0.08%)
+Total P&L   : 200.00  (+0.03%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry       : 1618.40  @ 2026-12-09 10:45:00+05:30
+Exit        : 1617.10  @ 2026-12-09 11:00:00+05:30
+Qty         : 100
+Trade P&L   : -130.00  (-0.08%)
+Total P&L   : 70.00  (+0.01%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TATACOMM.NS
+Entry       : 1773.20  @ 2026-12-09 09:15:00+05:30
+Exit        : 1773.20  @ 2026-12-09 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 70.00  (+0.01%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HINDALCO.NS
+Entry       : 926.55  @ 2026-12-09 09:15:00+05:30
+Exit        : 926.55  @ 2026-12-09 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 0.00  (+0.00%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIENT.NS
+Entry       : 2562.00  @ 2026-12-09 09:45:00+05:30
+Exit        : 2560.00  @ 2026-12-09 10:15:00+05:30
+Qty         : 100
+Trade P&L   : 200.00  (+0.08%)
+Total P&L   : 200.00  (+0.03%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry       : 1618.40  @ 2026-12-09 10:45:00+05:30
+Exit        : 1617.10  @ 2026-12-09 11:00:00+05:30
+Qty         : 100
+Trade P&L   : -130.00  (-0.08%)
+Total P&L   : 70.00  (+0.01%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TATACOMM.NS
+Entry       : 1773.20  @ 2026-12-09 09:15:00+05:30
+Exit        : 1773.20  @ 2026-12-09 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 70.00  (+0.01%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HDFCLIFE.NS
+Entry       : 591.15  @ 2026-12-09 09:15:00+05:30
+Exit        : 590.10  @ 2026-12-09 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -420.00  (-0.18%)
+Total P&L   : -350.00  (-0.03%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : SHRIRAMFIN.NS
+Entry       : 923.60  @ 2026-12-09 09:15:00+05:30
+Exit        : 921.35  @ 2026-12-09 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -900.00  (-0.24%)
+Total P&L   : -1,250.00  (-0.08%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HINDZINC.NS
+Entry       : 549.25  @ 2026-12-09 09:15:00+05:30
+Exit        : 549.25  @ 2026-12-09 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -1,250.00  (-0.07%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : CENTRALBK.NS
+Entry       : 34.10  @ 2026-12-09 09:15:00+05:30
+Exit        : 33.97  @ 2026-12-09 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -52.00  (-0.38%)
+Total P&L   : -1,302.00  (-0.07%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ICICIGI.NS
+Entry       : 1715.60  @ 2026-12-09 09:15:00+05:30
+Exit        : 1713.50  @ 2026-12-09 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -210.00  (-0.12%)
+Total P&L   : -1,512.00  (-0.08%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : UNITDSPR.NS
+Entry       : 1468.30  @ 2026-12-09 09:30:00+05:30
+Exit        : 1463.30  @ 2026-12-09 09:45:00+05:30
+Qty         : 100
+Trade P&L   : -500.00  (-0.34%)
+Total P&L   : -2,012.00  (-0.09%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ICICIAMC.NS
+Entry       : 2878.30  @ 2026-12-09 09:30:00+05:30
+Exit        : 2873.00  @ 2026-12-09 10:05:00+05:30
+Qty         : 100
+Trade P&L   : 530.00  (+0.18%)
+Total P&L   : -1,482.00  (-0.06%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : POLICYBZR.NS
+Entry       : 1207.00  @ 2026-12-09 12:30:00+05:30
+Exit        : 1188.70  @ 2026-12-09 12:35:00+05:30
+Qty         : 100
+Trade P&L   : -1,830.00  (-1.52%)
+Total P&L   : -3,312.00  (-0.13%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : INDHOTEL.NS
+Entry       : 925.30  @ 2026-12-10 09:15:00+05:30
+Exit        : 923.70  @ 2026-12-10 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -640.00  (-0.17%)
+Total P&L   : -640.00  (-0.17%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : IRCON.NS
+Entry       : 108.40  @ 2026-12-10 09:15:00+05:30
+Exit        : 109.19  @ 2026-12-10 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 316.00  (+0.73%)
+Total P&L   : -324.00  (-0.08%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RELIANCE.NS
+Entry       : 1317.70  @ 2026-12-10 09:15:00+05:30
+Exit        : 1317.60  @ 2026-12-10 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 10.00  (+0.01%)
+Total P&L   : -314.00  (-0.06%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : RVNL.NS
+Entry       : 189.55  @ 2026-12-10 09:15:00+05:30
+Exit        : 189.60  @ 2026-12-10 09:35:00+05:30
+Qty         : 400
+Trade P&L   : 20.00  (+0.03%)
+Total P&L   : -294.00  (-0.05%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BEL.NS
+Entry       : 415.95  @ 2026-12-10 09:15:00+05:30
+Exit        : 420.30  @ 2026-12-10 09:40:00+05:30
+Qty         : 400
+Trade P&L   : 1,740.00  (+1.05%)
+Total P&L   : 1,446.00  (+0.18%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIENSOL.NS
+Entry       : 1308.10  @ 2026-12-10 09:30:00+05:30
+Exit        : 1309.10  @ 2026-12-10 09:45:00+05:30
+Qty         : 100
+Trade P&L   : -100.00  (-0.08%)
+Total P&L   : 1,346.00  (+0.15%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PNBHOUSING.NS
+Entry       : 1135.70  @ 2026-12-10 09:30:00+05:30
+Exit        : 1137.00  @ 2026-12-10 09:45:00+05:30
+Qty         : 100
+Trade P&L   : -130.00  (-0.11%)
+Total P&L   : 1,216.00  (+0.12%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANITOTALGAS.NS
+Entry       : 544.90  @ 2026-12-10 09:30:00+05:30
+Exit        : 544.50  @ 2026-12-10 09:45:00+05:30
+Qty         : 400
+Trade P&L   : 160.00  (+0.07%)
+Total P&L   : 1,376.00  (+0.11%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : CROMPTON.NS
+Entry       : 195.90  @ 2026-12-10 12:15:00+05:30
+Exit        : 195.65  @ 2026-12-10 12:30:00+05:30
+Qty         : 400
+Trade P&L   : 100.00  (+0.13%)
+Total P&L   : 1,476.00  (+0.11%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : EICHERMOT.NS
+Entry       : 8291.50  @ 2026-12-11 09:15:00+05:30
+Exit        : 8264.50  @ 2026-12-11 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -1,350.00  (-0.33%)
+Total P&L   : -1,350.00  (-0.33%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : NAVINFLUOR.NS
+Entry       : 11438.00  @ 2026-12-11 09:15:00+05:30
+Exit        : 11453.00  @ 2026-12-11 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 750.00  (+0.13%)
+Total P&L   : -600.00  (-0.06%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : INDUSINDBK.NS
+Entry       : 978.25  @ 2026-12-11 09:15:00+05:30
+Exit        : 972.85  @ 2026-12-11 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -2,160.00  (-0.55%)
+Total P&L   : -2,760.00  (-0.20%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : PHOENIXLTD.NS
+Entry       : 2269.10  @ 2026-12-11 09:15:00+05:30
+Exit        : 2268.90  @ 2026-12-11 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -20.00  (-0.01%)
+Total P&L   : -2,780.00  (-0.17%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : PIDILITIND.NS
+Entry       : 1612.50  @ 2026-12-11 09:15:00+05:30
+Exit        : 1607.20  @ 2026-12-11 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -530.00  (-0.33%)
+Total P&L   : -3,310.00  (-0.19%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TORNTPHARM.NS
+Entry       : 5001.50  @ 2026-12-11 09:15:00+05:30
+Exit        : 4986.50  @ 2026-12-11 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -750.00  (-0.30%)
+Total P&L   : -4,060.00  (-0.20%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : INDIGO.NS
+Entry       : 5681.00  @ 2026-12-11 09:15:00+05:30
+Exit        : 5704.00  @ 2026-12-11 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 1,150.00  (+0.40%)
+Total P&L   : -2,910.00  (-0.13%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : M&M.NS
+Entry       : 3418.10  @ 2026-12-11 09:15:00+05:30
+Exit        : 3406.30  @ 2026-12-11 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -590.00  (-0.35%)
+Total P&L   : -3,500.00  (-0.14%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : APOLLOTYRE.NS
+Entry       : 438.60  @ 2026-12-11 09:15:00+05:30
+Exit        : 438.60  @ 2026-12-11 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -3,500.00  (-0.13%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BIOCON.NS
+Entry       : 403.95  @ 2026-12-11 09:15:00+05:30
+Exit        : 403.90  @ 2026-12-11 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -20.00  (-0.01%)
+Total P&L   : -3,520.00  (-0.13%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : PETRONET.NS
+Entry       : 345.60  @ 2026-12-11 09:15:00+05:30
+Exit        : 344.50  @ 2026-12-11 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -440.00  (-0.32%)
+Total P&L   : -3,960.00  (-0.13%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BAJAJFINSV.NS
+Entry       : 1834.00  @ 2026-12-11 09:15:00+05:30
+Exit        : 1830.70  @ 2026-12-11 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -330.00  (-0.18%)
+Total P&L   : -4,290.00  (-0.14%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : EXIDEIND.NS
+Entry       : 391.15  @ 2026-12-11 09:15:00+05:30
+Exit        : 389.55  @ 2026-12-11 09:20:00+05:30
+Qty         : 400
+Trade P&L   : -640.00  (-0.41%)
+Total P&L   : -4,930.00  (-0.15%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : MARUTI.NS
+Entry       : 13661.00  @ 2026-12-11 09:15:00+05:30
+Exit        : 13670.00  @ 2026-12-11 09:35:00+05:30
+Qty         : 50
+Trade P&L   : 450.00  (+0.07%)
+Total P&L   : -4,480.00  (-0.11%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SHREECEM.NS
+Entry       : 23865.00  @ 2026-12-11 09:30:00+05:30
+Exit        : 23860.00  @ 2026-12-11 09:45:00+05:30
+Qty         : 50
+Trade P&L   : 250.00  (+0.02%)
+Total P&L   : -4,230.00  (-0.08%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : YESBANK.NS
+Entry       : 18.03  @ 2026-12-11 10:45:00+05:30
+Exit        : 17.98  @ 2026-12-11 10:55:00+05:30
+Qty         : 400
+Trade P&L   : -20.00  (-0.28%)
+Total P&L   : -4,250.00  (-0.08%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IRCTC.NS
+Entry       : 440.40  @ 2026-12-11 15:15:00+05:30
+Exit        : 442.00  @ 2026-12-11 15:20:00+05:30
+Qty         : 400
+Trade P&L   : -640.00  (-0.36%)
+Total P&L   : -4,890.00  (-0.09%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : LICHSGFIN.NS
+Entry       : 574.15  @ 2026-12-14 09:15:00+05:30
+Exit        : 573.95  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 80.00  (+0.03%)
+Total P&L   : 80.00  (+0.03%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIPORTS.NS
+Entry       : 1873.50  @ 2026-12-14 09:15:00+05:30
+Exit        : 1877.60  @ 2026-12-14 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -410.00  (-0.22%)
+Total P&L   : -330.00  (-0.08%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MAZDOCK.NS
+Entry       : 1921.20  @ 2026-12-14 09:15:00+05:30
+Exit        : 1913.80  @ 2026-12-14 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 740.00  (+0.39%)
+Total P&L   : 410.00  (+0.07%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NMDC.NS
+Entry       : 66.53  @ 2026-12-14 09:15:00+05:30
+Exit        : 66.50  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 12.00  (+0.05%)
+Total P&L   : 422.00  (+0.07%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IRCON.NS
+Entry       : 107.55  @ 2026-12-14 09:15:00+05:30
+Exit        : 107.49  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 24.00  (+0.06%)
+Total P&L   : 446.00  (+0.07%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NLCINDIA.NS
+Entry       : 224.91  @ 2026-12-14 09:15:00+05:30
+Exit        : 224.21  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 280.00  (+0.31%)
+Total P&L   : 726.00  (+0.09%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RVNL.NS
+Entry       : 187.45  @ 2026-12-14 09:15:00+05:30
+Exit        : 186.95  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 200.00  (+0.27%)
+Total P&L   : 926.00  (+0.11%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : LICI.NS
+Entry       : 404.95  @ 2026-12-14 09:15:00+05:30
+Exit        : 405.00  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -20.00  (-0.01%)
+Total P&L   : 906.00  (+0.09%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : VBL.NS
+Entry       : 418.90  @ 2026-12-14 09:15:00+05:30
+Exit        : 419.15  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -100.00  (-0.06%)
+Total P&L   : 806.00  (+0.07%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OIL.NS
+Entry       : 424.90  @ 2026-12-14 09:15:00+05:30
+Exit        : 424.90  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 806.00  (+0.06%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DIXON.NS
+Entry       : 12405.00  @ 2026-12-14 09:15:00+05:30
+Exit        : 12411.00  @ 2026-12-14 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -300.00  (-0.05%)
+Total P&L   : 506.00  (+0.03%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ESCORTS.NS
+Entry       : 2559.40  @ 2026-12-14 09:15:00+05:30
+Exit        : 2560.60  @ 2026-12-14 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -120.00  (-0.05%)
+Total P&L   : 386.00  (+0.02%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANITOTALGAS.NS
+Entry       : 539.00  @ 2026-12-14 09:15:00+05:30
+Exit        : 539.00  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 386.00  (+0.02%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IRFC.NS
+Entry       : 79.65  @ 2026-12-14 09:15:00+05:30
+Exit        : 79.58  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 28.00  (+0.09%)
+Total P&L   : 414.00  (+0.02%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : AMBUJACEM.NS
+Entry       : 365.10  @ 2026-12-14 09:15:00+05:30
+Exit        : 365.30  @ 2026-12-14 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -80.00  (-0.05%)
+Total P&L   : 334.00  (+0.01%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : JSWSTEEL.NS
+Entry       : 1307.40  @ 2026-12-14 09:15:00+05:30
+Exit        : 1308.10  @ 2026-12-14 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -70.00  (-0.05%)
+Total P&L   : 264.00  (+0.01%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUZLON.NS
+Entry       : 33.76  @ 2026-12-14 09:15:00+05:30
+Exit        : 33.85  @ 2026-12-14 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -36.00  (-0.27%)
+Total P&L   : 228.00  (+0.01%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MANAPPURAM.NS
+Entry       : 262.85  @ 2026-12-14 09:15:00+05:30
+Exit        : 263.40  @ 2026-12-14 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -220.00  (-0.21%)
+Total P&L   : 8.00  (+0.00%)
+Closed trades: 18
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NESTLEIND.NS
+Entry       : 1288.90  @ 2026-12-14 09:15:00+05:30
+Exit        : 1287.40  @ 2026-12-14 09:30:00+05:30
+Qty         : 100
+Trade P&L   : 150.00  (+0.12%)
+Total P&L   : 158.00  (+0.01%)
+Closed trades: 19
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : COLPAL.NS
+Entry       : 1715.60  @ 2026-12-14 09:15:00+05:30
+Exit        : 1707.20  @ 2026-12-14 09:35:00+05:30
+Qty         : 100
+Trade P&L   : 840.00  (+0.49%)
+Total P&L   : 998.00  (+0.03%)
+Closed trades: 20
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry       : 1619.80  @ 2026-12-14 09:30:00+05:30
+Exit        : 1616.00  @ 2026-12-14 09:45:00+05:30
+Qty         : 100
+Trade P&L   : -380.00  (-0.23%)
+Total P&L   : 618.00  (+0.02%)
+Closed trades: 21
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TRENT.NS
+Entry       : 3204.00  @ 2026-12-14 09:15:00+05:30
+Exit        : 3175.90  @ 2026-12-14 09:45:00+05:30
+Qty         : 50
+Trade P&L   : 1,405.00  (+0.88%)
+Total P&L   : 2,023.00  (+0.06%)
+Closed trades: 22
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ASTRAL.NS
+Entry       : 1236.00  @ 2026-12-14 09:30:00+05:30
+Exit        : 1238.10  @ 2026-12-14 09:45:00+05:30
+Qty         : 100
+Trade P&L   : -210.00  (-0.17%)
+Total P&L   : 1,813.00  (+0.05%)
+Closed trades: 23
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : VOLTAS.NS
+Entry       : 1218.80  @ 2026-12-14 09:45:00+05:30
+Exit        : 1221.10  @ 2026-12-14 10:05:00+05:30
+Qty         : 100
+Trade P&L   : 230.00  (+0.19%)
+Total P&L   : 2,043.00  (+0.05%)
+Closed trades: 24
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TATASTEEL.NS
+Entry       : 161.86  @ 2026-12-14 10:00:00+05:30
+Exit        : 162.18  @ 2026-12-14 10:15:00+05:30
+Qty         : 400
+Trade P&L   : -128.00  (-0.20%)
+Total P&L   : 1,915.00  (+0.05%)
+Closed trades: 25
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SBILIFE.NS
+Entry       : 1797.20  @ 2026-12-14 10:15:00+05:30
+Exit        : 1799.10  @ 2026-12-14 10:30:00+05:30
+Qty         : 100
+Trade P&L   : -190.00  (-0.11%)
+Total P&L   : 1,725.00  (+0.04%)
+Closed trades: 26
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DIXON.NS
+Entry       : 12437.00  @ 2026-12-14 10:15:00+05:30
+Exit        : 12442.00  @ 2026-12-14 10:35:00+05:30
+Qty         : 50
+Trade P&L   : -250.00  (-0.04%)
+Total P&L   : 1,475.00  (+0.03%)
+Closed trades: 27
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SJVN.NS
+Entry       : 51.77  @ 2026-12-15 09:15:00+05:30
+Exit        : 52.22  @ 2026-12-15 09:20:00+05:30
+Qty         : 400
+Trade P&L   : -180.00  (-0.87%)
+Total P&L   : -180.00  (-0.87%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TCS.NS
+Entry       : 2618.60  @ 2026-12-15 09:15:00+05:30
+Exit        : 2626.80  @ 2026-12-15 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -820.00  (-0.31%)
+Total P&L   : -1,000.00  (-0.35%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SRF.NS
+Entry       : 2634.20  @ 2026-12-15 09:15:00+05:30
+Exit        : 2638.90  @ 2026-12-15 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -470.00  (-0.18%)
+Total P&L   : -1,470.00  (-0.27%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ATUL.NS
+Entry       : 4988.00  @ 2026-12-15 09:15:00+05:30
+Exit        : 4991.50  @ 2026-12-15 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -175.00  (-0.07%)
+Total P&L   : -1,645.00  (-0.21%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RITES.NS
+Entry       : 179.80  @ 2026-12-15 09:15:00+05:30
+Exit        : 180.20  @ 2026-12-15 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -160.00  (-0.22%)
+Total P&L   : -1,805.00  (-0.21%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : AXISBANK.NS
+Entry       : 1469.00  @ 2026-12-15 09:15:00+05:30
+Exit        : 1474.10  @ 2026-12-15 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 510.00  (+0.35%)
+Total P&L   : -1,295.00  (-0.13%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DABUR.NS
+Entry       : 399.70  @ 2026-12-15 09:15:00+05:30
+Exit        : 399.70  @ 2026-12-15 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -1,295.00  (-0.11%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUZLON.NS
+Entry       : 33.48  @ 2026-12-15 09:15:00+05:30
+Exit        : 33.51  @ 2026-12-15 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -12.00  (-0.09%)
+Total P&L   : -1,307.00  (-0.11%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IDFCFIRSTB.NS
+Entry       : 83.31  @ 2026-12-15 09:15:00+05:30
+Exit        : 83.38  @ 2026-12-15 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -28.00  (-0.08%)
+Total P&L   : -1,335.00  (-0.11%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUPREMEIND.NS
+Entry       : 3032.10  @ 2026-12-15 09:15:00+05:30
+Exit        : 3024.00  @ 2026-12-15 09:30:00+05:30
+Qty         : 50
+Trade P&L   : 405.00  (+0.27%)
+Total P&L   : -930.00  (-0.07%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HINDUNILVR.NS
+Entry       : 2186.40  @ 2026-12-15 09:15:00+05:30
+Exit        : 2187.90  @ 2026-12-15 09:35:00+05:30
+Qty         : 100
+Trade P&L   : -150.00  (-0.07%)
+Total P&L   : -1,080.00  (-0.07%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MAZDOCK.NS
+Entry       : 1887.40  @ 2026-12-15 09:15:00+05:30
+Exit        : 1884.90  @ 2026-12-15 09:35:00+05:30
+Qty         : 100
+Trade P&L   : 250.00  (+0.13%)
+Total P&L   : -830.00  (-0.05%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RVNL.NS
+Entry       : 183.83  @ 2026-12-15 09:15:00+05:30
+Exit        : 183.95  @ 2026-12-15 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -48.00  (-0.07%)
+Total P&L   : -878.00  (-0.05%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIGREEN.NS
+Entry       : 1144.90  @ 2026-12-15 09:15:00+05:30
+Exit        : 1140.80  @ 2026-12-15 09:35:00+05:30
+Qty         : 100
+Trade P&L   : 410.00  (+0.36%)
+Total P&L   : -468.00  (-0.02%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : AMBUJACEM.NS
+Entry       : 363.75  @ 2026-12-15 09:15:00+05:30
+Exit        : 363.35  @ 2026-12-15 09:40:00+05:30
+Qty         : 400
+Trade P&L   : 160.00  (+0.11%)
+Total P&L   : -308.00  (-0.01%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : GODREJCP.NS
+Entry       : 900.60  @ 2026-12-15 09:15:00+05:30
+Exit        : 900.40  @ 2026-12-15 09:40:00+05:30
+Qty         : 400
+Trade P&L   : 80.00  (+0.02%)
+Total P&L   : -228.00  (-0.01%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HDFCAMC.NS
+Entry       : 2715.10  @ 2026-12-15 09:45:00+05:30
+Exit        : 2714.20  @ 2026-12-15 09:55:00+05:30
+Qty         : 100
+Trade P&L   : -90.00  (-0.03%)
+Total P&L   : -318.00  (-0.01%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : UNIONBANK.NS
+Entry       : 205.02  @ 2026-12-15 10:15:00+05:30
+Exit        : 205.01  @ 2026-12-15 10:35:00+05:30
+Qty         : 400
+Trade P&L   : 4.00  (+0.00%)
+Total P&L   : -314.00  (-0.01%)
+Closed trades: 18
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NHPC.NS
+Entry       : 76.86  @ 2026-12-15 10:45:00+05:30
+Exit        : 76.94  @ 2026-12-15 10:55:00+05:30
+Qty         : 400
+Trade P&L   : -32.00  (-0.10%)
+Total P&L   : -346.00  (-0.01%)
+Closed trades: 19
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NHPC.NS
+Entry       : 76.92  @ 2026-12-15 10:45:00+05:30
+Exit        : 76.92  @ 2026-12-15 10:55:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 0.00  (+0.00%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : AMBUJACEM.NS
+Entry       : 363.45  @ 2026-12-15 09:15:00+05:30
+Exit        : 359.55  @ 2026-12-15 10:00:00+05:30
+Qty         : 400
+Trade P&L   : 1,560.00  (+1.07%)
+Total P&L   : 1,560.00  (+0.89%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : GODREJCP.NS
+Entry       : 900.60  @ 2026-12-15 09:15:00+05:30
+Exit        : 897.00  @ 2026-12-15 10:00:00+05:30
+Qty         : 400
+Trade P&L   : 1,440.00  (+0.40%)
+Total P&L   : 3,000.00  (+0.56%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TCS.NS
+Entry       : 2615.20  @ 2026-12-15 09:15:00+05:30
+Exit        : 2622.00  @ 2026-12-15 09:35:00+05:30
+Qty         : 100
+Trade P&L   : -680.00  (-0.26%)
+Total P&L   : 2,320.00  (+0.29%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIGREEN.NS
+Entry       : 1140.40  @ 2026-12-15 09:15:00+05:30
+Exit        : 1139.30  @ 2026-12-15 09:40:00+05:30
+Qty         : 100
+Trade P&L   : 110.00  (+0.10%)
+Total P&L   : 2,430.00  (+0.27%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DABUR.NS
+Entry       : 399.35  @ 2026-12-15 09:15:00+05:30
+Exit        : 398.30  @ 2026-12-15 10:00:00+05:30
+Qty         : 400
+Trade P&L   : 420.00  (+0.26%)
+Total P&L   : 2,850.00  (+0.27%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HINDUNILVR.NS
+Entry       : 2186.20  @ 2026-12-15 09:15:00+05:30
+Exit        : 2190.00  @ 2026-12-15 09:35:00+05:30
+Qty         : 100
+Trade P&L   : -380.00  (-0.17%)
+Total P&L   : 2,470.00  (+0.19%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MAZDOCK.NS
+Entry       : 1884.40  @ 2026-12-15 09:15:00+05:30
+Exit        : 1877.90  @ 2026-12-15 10:00:00+05:30
+Qty         : 100
+Trade P&L   : 650.00  (+0.34%)
+Total P&L   : 3,120.00  (+0.21%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SRF.NS
+Entry       : 2643.00  @ 2026-12-15 09:15:00+05:30
+Exit        : 2643.00  @ 2026-12-15 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 3,120.00  (+0.18%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUPREMEIND.NS
+Entry       : 3022.10  @ 2026-12-15 09:15:00+05:30
+Exit        : 3025.10  @ 2026-12-15 09:30:00+05:30
+Qty         : 50
+Trade P&L   : -150.00  (-0.10%)
+Total P&L   : 2,970.00  (+0.16%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : UNIONBANK.NS
+Entry       : 204.95  @ 2026-12-15 10:15:00+05:30
+Exit        : 205.29  @ 2026-12-15 10:40:00+05:30
+Qty         : 400
+Trade P&L   : -136.00  (-0.17%)
+Total P&L   : 2,834.00  (+0.14%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RVNL.NS
+Entry       : 183.89  @ 2026-12-15 09:15:00+05:30
+Exit        : 183.92  @ 2026-12-15 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -12.00  (-0.02%)
+Total P&L   : 2,822.00  (+0.14%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RITES.NS
+Entry       : 180.29  @ 2026-12-15 09:15:00+05:30
+Exit        : 180.29  @ 2026-12-15 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 2,822.00  (+0.13%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUZLON.NS
+Entry       : 33.45  @ 2026-12-15 09:15:00+05:30
+Exit        : 33.51  @ 2026-12-15 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -24.00  (-0.18%)
+Total P&L   : 2,798.00  (+0.13%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ATUL.NS
+Entry       : 4990.00  @ 2026-12-15 09:15:00+05:30
+Exit        : 4990.00  @ 2026-12-15 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 2,798.00  (+0.12%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : JINDALSTEL.NS
+Entry       : 1102.00  @ 2026-12-15 13:30:00+05:30
+Exit        : 1103.40  @ 2026-12-15 13:45:00+05:30
+Qty         : 100
+Trade P&L   : -140.00  (-0.13%)
+Total P&L   : 2,658.00  (+0.11%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NLCINDIA.NS
+Entry       : 223.48  @ 2026-12-15 15:00:00+05:30
+Exit        : 223.59  @ 2026-12-15 15:10:00+05:30
+Qty         : 400
+Trade P&L   : -44.00  (-0.05%)
+Total P&L   : 2,614.00  (+0.10%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : COFORGE.NS
+Entry       : 2284.20  @ 2026-12-16 09:15:00+05:30
+Exit        : 2247.50  @ 2026-12-16 09:20:00+05:30
+Qty         : 100
+Trade P&L   : -3,670.00  (-1.61%)
+Total P&L   : -3,670.00  (-1.61%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : NAVINFLUOR.NS
+Entry       : 11808.00  @ 2026-12-16 09:15:00+05:30
+Exit        : 11816.00  @ 2026-12-16 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 400.00  (+0.07%)
+Total P&L   : -3,270.00  (-0.40%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : POLYCAB.NS
+Entry       : 7474.00  @ 2026-12-16 09:15:00+05:30
+Exit        : 7455.00  @ 2026-12-16 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -950.00  (-0.25%)
+Total P&L   : -4,220.00  (-0.35%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : PHOENIXLTD.NS
+Entry       : 2327.30  @ 2026-12-16 09:15:00+05:30
+Exit        : 2327.30  @ 2026-12-16 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -4,220.00  (-0.30%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : AARTIIND.NS
+Entry       : 447.70  @ 2026-12-16 09:15:00+05:30
+Exit        : 445.50  @ 2026-12-16 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -880.00  (-0.49%)
+Total P&L   : -5,100.00  (-0.32%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BAJAJ-AUTO.NS
+Entry       : 10696.00  @ 2026-12-16 09:15:00+05:30
+Exit        : 10693.00  @ 2026-12-16 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -150.00  (-0.03%)
+Total P&L   : -5,250.00  (-0.25%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : PIDILITIND.NS
+Entry       : 1642.50  @ 2026-12-16 09:15:00+05:30
+Exit        : 1639.00  @ 2026-12-16 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -350.00  (-0.21%)
+Total P&L   : -5,600.00  (-0.24%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : JSWSTEEL.NS
+Entry       : 1324.30  @ 2026-12-16 09:15:00+05:30
+Exit        : 1321.30  @ 2026-12-16 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -300.00  (-0.23%)
+Total P&L   : -5,900.00  (-0.24%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : EXIDEIND.NS
+Entry       : 394.00  @ 2026-12-16 09:30:00+05:30
+Exit        : 394.50  @ 2026-12-16 09:50:00+05:30
+Qty         : 400
+Trade P&L   : 200.00  (+0.13%)
+Total P&L   : -5,700.00  (-0.22%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIGREEN.NS
+Entry       : 1147.80  @ 2026-12-16 09:30:00+05:30
+Exit        : 1144.40  @ 2026-12-16 09:50:00+05:30
+Qty         : 100
+Trade P&L   : 340.00  (+0.30%)
+Total P&L   : -5,360.00  (-0.20%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PAYTM.NS
+Entry       : 1650.60  @ 2026-12-16 09:30:00+05:30
+Exit        : 1645.90  @ 2026-12-16 09:50:00+05:30
+Qty         : 100
+Trade P&L   : 470.00  (+0.28%)
+Total P&L   : -4,890.00  (-0.17%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : VBL.NS
+Entry       : 417.25  @ 2026-12-16 09:30:00+05:30
+Exit        : 416.30  @ 2026-12-16 09:55:00+05:30
+Qty         : 400
+Trade P&L   : 380.00  (+0.23%)
+Total P&L   : -4,510.00  (-0.15%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : INDUSTOWER.NS
+Entry       : 378.15  @ 2026-12-16 10:00:00+05:30
+Exit        : 379.00  @ 2026-12-16 10:10:00+05:30
+Qty         : 400
+Trade P&L   : 340.00  (+0.22%)
+Total P&L   : -4,170.00  (-0.13%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : CONCOR.NS
+Entry       : 405.10  @ 2026-12-16 10:00:00+05:30
+Exit        : 408.75  @ 2026-12-16 10:05:00+05:30
+Qty         : 400
+Trade P&L   : -1,460.00  (-0.90%)
+Total P&L   : -5,630.00  (-0.17%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : JSWENERGY.NS
+Entry       : 493.35  @ 2026-12-16 10:30:00+05:30
+Exit        : 493.00  @ 2026-12-16 10:50:00+05:30
+Qty         : 400
+Trade P&L   : -140.00  (-0.07%)
+Total P&L   : -5,770.00  (-0.16%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ITC.NS
+Entry       : 300.10  @ 2026-12-16 11:15:00+05:30
+Exit        : 300.75  @ 2026-12-16 11:20:00+05:30
+Qty         : 400
+Trade P&L   : -260.00  (-0.22%)
+Total P&L   : -6,030.00  (-0.16%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OIL.NS
+Entry       : 421.30  @ 2026-12-16 11:15:00+05:30
+Exit        : 420.90  @ 2026-12-16 11:30:00+05:30
+Qty         : 400
+Trade P&L   : 160.00  (+0.09%)
+Total P&L   : -5,870.00  (-0.15%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MANAPPURAM.NS
+Entry       : 257.60  @ 2026-12-16 15:15:00+05:30
+Exit        : 257.30  @ 2026-12-16 15:30:00+05:30
+Qty         : 400
+Trade P&L   : 120.00  (+0.12%)
+Total P&L   : -5,750.00  (-0.15%)
+Closed trades: 18
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIPORTS.NS
+Entry       : 1825.20  @ 2026-12-17 09:15:00+05:30
+Exit        : 1828.60  @ 2026-12-17 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -340.00  (-0.19%)
+Total P&L   : -340.00  (-0.19%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PAYTM.NS
+Entry       : 1642.10  @ 2026-12-17 09:15:00+05:30
+Exit        : 1647.80  @ 2026-12-17 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -570.00  (-0.35%)
+Total P&L   : -910.00  (-0.26%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BAJAJHLDNG.NS
+Entry       : 11640.00  @ 2026-12-17 09:15:00+05:30
+Exit        : 11674.00  @ 2026-12-17 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -1,700.00  (-0.29%)
+Total P&L   : -2,610.00  (-0.28%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PNB.NS
+Entry       : 144.07  @ 2026-12-17 09:30:00+05:30
+Exit        : 144.59  @ 2026-12-17 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -208.00  (-0.36%)
+Total P&L   : -2,818.00  (-0.29%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : APOLLOHOSP.NS
+Entry       : 9566.00  @ 2026-12-17 10:00:00+05:30
+Exit        : 9576.50  @ 2026-12-17 10:25:00+05:30
+Qty         : 50
+Trade P&L   : 525.00  (+0.11%)
+Total P&L   : -2,293.00  (-0.16%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PETRONET.NS
+Entry       : 330.65  @ 2026-12-18 09:15:00+05:30
+Exit        : 330.80  @ 2026-12-18 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -60.00  (-0.05%)
+Total P&L   : -60.00  (-0.05%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INDHOTEL.NS
+Entry       : 887.00  @ 2026-12-18 09:15:00+05:30
+Exit        : 887.00  @ 2026-12-18 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -60.00  (-0.01%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : UNITDSPR.NS
+Entry       : 1403.80  @ 2026-12-18 09:15:00+05:30
+Exit        : 1393.60  @ 2026-12-18 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 1,020.00  (+0.73%)
+Total P&L   : 960.00  (+0.15%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BAJAJHLDNG.NS
+Entry       : 11631.00  @ 2026-12-18 09:15:00+05:30
+Exit        : 11631.00  @ 2026-12-18 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 960.00  (+0.08%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ASHOKLEY.NS
+Entry       : 147.45  @ 2026-12-18 09:15:00+05:30
+Exit        : 147.28  @ 2026-12-18 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 68.00  (+0.12%)
+Total P&L   : 1,028.00  (+0.08%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ESCORTS.NS
+Entry       : 2426.70  @ 2026-12-18 09:15:00+05:30
+Exit        : 2426.40  @ 2026-12-18 09:30:00+05:30
+Qty         : 100
+Trade P&L   : 30.00  (+0.01%)
+Total P&L   : 1,058.00  (+0.07%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HEROMOTOCO.NS
+Entry       : 5246.50  @ 2026-12-18 09:15:00+05:30
+Exit        : 5241.00  @ 2026-12-18 09:30:00+05:30
+Qty         : 50
+Trade P&L   : 275.00  (+0.10%)
+Total P&L   : 1,333.00  (+0.08%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IRCTC.NS
+Entry       : 437.20  @ 2026-12-18 09:15:00+05:30
+Exit        : 436.55  @ 2026-12-18 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 260.00  (+0.15%)
+Total P&L   : 1,593.00  (+0.08%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IOB.NS
+Entry       : 29.33  @ 2026-12-18 09:15:00+05:30
+Exit        : 29.26  @ 2026-12-18 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 28.00  (+0.24%)
+Total P&L   : 1,621.00  (+0.08%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SHREECEM.NS
+Entry       : 23190.00  @ 2026-12-18 09:15:00+05:30
+Exit        : 23190.00  @ 2026-12-18 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 1,621.00  (+0.05%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SHRIRAMFIN.NS
+Entry       : 875.70  @ 2026-12-18 09:15:00+05:30
+Exit        : 876.50  @ 2026-12-18 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -320.00  (-0.09%)
+Total P&L   : 1,301.00  (+0.04%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PERSISTENT.NS
+Entry       : 6247.00  @ 2026-12-18 09:30:00+05:30
+Exit        : 6231.00  @ 2026-12-18 09:50:00+05:30
+Qty         : 50
+Trade P&L   : 800.00  (+0.26%)
+Total P&L   : 2,101.00  (+0.06%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TVSMOTOR.NS
+Entry       : 4331.00  @ 2026-12-18 11:15:00+05:30
+Exit        : 4326.20  @ 2026-12-18 11:35:00+05:30
+Qty         : 50
+Trade P&L   : 240.00  (+0.11%)
+Total P&L   : 2,341.00  (+0.06%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IEX.NS
+Entry       : 109.44  @ 2026-12-18 13:15:00+05:30
+Exit        : 109.39  @ 2026-12-18 13:30:00+05:30
+Qty         : 400
+Trade P&L   : 20.00  (+0.05%)
+Total P&L   : 2,361.00  (+0.06%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TORNTPOWER.NS
+Entry       : 1145.50  @ 2026-12-18 14:45:00+05:30
+Exit        : 1150.70  @ 2026-12-18 14:50:00+05:30
+Qty         : 100
+Trade P&L   : -520.00  (-0.45%)
+Total P&L   : 1,841.00  (+0.04%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IGL.NS
+Entry       : 145.46  @ 2026-12-18 15:00:00+05:30
+Exit        : 145.69  @ 2026-12-18 15:10:00+05:30
+Qty         : 400
+Trade P&L   : -92.00  (-0.16%)
+Total P&L   : 1,749.00  (+0.04%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PFC.NS
+Entry       : 310.60  @ 2026-12-21 09:15:00+05:30
+Exit        : 310.60  @ 2026-12-21 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 0.00  (+0.00%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RITES.NS
+Entry       : 177.72  @ 2026-12-21 09:15:00+05:30
+Exit        : 177.70  @ 2026-12-21 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 8.00  (+0.01%)
+Total P&L   : 8.00  (+0.00%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUZLON.NS
+Entry       : 33.20  @ 2026-12-21 09:15:00+05:30
+Exit        : 33.19  @ 2026-12-21 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 4.00  (+0.03%)
+Total P&L   : 12.00  (+0.01%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TCS.NS
+Entry       : 2510.10  @ 2026-12-21 09:15:00+05:30
+Exit        : 2511.00  @ 2026-12-21 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -90.00  (-0.04%)
+Total P&L   : -78.00  (-0.02%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HINDUNILVR.NS
+Entry       : 2160.70  @ 2026-12-21 09:15:00+05:30
+Exit        : 2160.90  @ 2026-12-21 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -20.00  (-0.01%)
+Total P&L   : -98.00  (-0.01%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BHEL.NS
+Entry       : 458.05  @ 2026-12-21 09:15:00+05:30
+Exit        : 457.20  @ 2026-12-21 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -340.00  (-0.19%)
+Total P&L   : -438.00  (-0.05%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ULTRACEMCO.NS
+Entry       : 11950.00  @ 2026-12-21 09:15:00+05:30
+Exit        : 11951.00  @ 2026-12-21 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -50.00  (-0.01%)
+Total P&L   : -488.00  (-0.03%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TVSMOTOR.NS
+Entry       : 4306.20  @ 2026-12-21 09:15:00+05:30
+Exit        : 4306.20  @ 2026-12-21 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -488.00  (-0.03%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : KOTAKBANK.NS
+Entry       : 522.85  @ 2026-12-21 09:15:00+05:30
+Exit        : 522.80  @ 2026-12-21 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -20.00  (-0.01%)
+Total P&L   : -508.00  (-0.03%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIENSOL.NS
+Entry       : 1303.30  @ 2026-12-21 09:15:00+05:30
+Exit        : 1302.80  @ 2026-12-21 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 50.00  (+0.04%)
+Total P&L   : -458.00  (-0.02%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SAIL.NS
+Entry       : 154.79  @ 2026-12-21 09:15:00+05:30
+Exit        : 154.96  @ 2026-12-21 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -68.00  (-0.11%)
+Total P&L   : -526.00  (-0.03%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : COLPAL.NS
+Entry       : 1692.00  @ 2026-12-21 09:15:00+05:30
+Exit        : 1687.20  @ 2026-12-21 09:30:00+05:30
+Qty         : 100
+Trade P&L   : 480.00  (+0.28%)
+Total P&L   : -46.00  (-0.00%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DABUR.NS
+Entry       : 385.85  @ 2026-12-21 09:15:00+05:30
+Exit        : 387.55  @ 2026-12-21 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -680.00  (-0.44%)
+Total P&L   : -726.00  (-0.03%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : GAIL.NS
+Entry       : 187.09  @ 2026-12-21 09:15:00+05:30
+Exit        : 187.40  @ 2026-12-21 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -124.00  (-0.17%)
+Total P&L   : -850.00  (-0.03%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : GODREJCP.NS
+Entry       : 870.75  @ 2026-12-21 09:15:00+05:30
+Exit        : 872.00  @ 2026-12-21 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -500.00  (-0.14%)
+Total P&L   : -1,350.00  (-0.05%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : NAVINFLUOR.NS
+Entry       : 11970.00  @ 2026-12-21 09:30:00+05:30
+Exit        : 11938.00  @ 2026-12-21 09:35:00+05:30
+Qty         : 50
+Trade P&L   : -1,600.00  (-0.27%)
+Total P&L   : -2,950.00  (-0.09%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : APOLLOHOSP.NS
+Entry       : 9574.00  @ 2026-12-21 09:30:00+05:30
+Exit        : 9577.00  @ 2026-12-21 09:50:00+05:30
+Qty         : 50
+Trade P&L   : 150.00  (+0.03%)
+Total P&L   : -2,800.00  (-0.07%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TORNTPHARM.NS
+Entry       : 5188.00  @ 2026-12-21 09:30:00+05:30
+Exit        : 5186.50  @ 2026-12-21 09:55:00+05:30
+Qty         : 50
+Trade P&L   : -75.00  (-0.03%)
+Total P&L   : -2,875.00  (-0.07%)
+Closed trades: 18
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : LT.NS
+Entry       : 4330.90  @ 2026-12-21 09:45:00+05:30
+Exit        : 4324.10  @ 2026-12-21 10:00:00+05:30
+Qty         : 50
+Trade P&L   : -340.00  (-0.16%)
+Total P&L   : -3,215.00  (-0.07%)
+Closed trades: 19
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BPCL.NS
+Entry       : 296.75  @ 2026-12-21 14:45:00+05:30
+Exit        : 296.50  @ 2026-12-21 15:00:00+05:30
+Qty         : 400
+Trade P&L   : -100.00  (-0.08%)
+Total P&L   : -3,315.00  (-0.07%)
+Closed trades: 20
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TATACONSUM.NS
+Entry       : 1143.50  @ 2026-12-22 09:15:00+05:30
+Exit        : 1143.70  @ 2026-12-22 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -20.00  (-0.02%)
+Total P&L   : -20.00  (-0.02%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIPORTS.NS
+Entry       : 1818.50  @ 2026-12-22 09:15:00+05:30
+Exit        : 1812.20  @ 2026-12-22 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 630.00  (+0.35%)
+Total P&L   : 610.00  (+0.21%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DEEPAKNTR.NS
+Entry       : 1610.10  @ 2026-12-22 09:15:00+05:30
+Exit        : 1607.10  @ 2026-12-22 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 300.00  (+0.19%)
+Total P&L   : 910.00  (+0.20%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ABBOTINDIA.NS
+Entry       : 26635.00  @ 2026-12-22 09:15:00+05:30
+Exit        : 26645.00  @ 2026-12-22 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -500.00  (-0.04%)
+Total P&L   : 410.00  (+0.02%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ANGELONE.NS
+Entry       : 400.90  @ 2026-12-22 09:15:00+05:30
+Exit        : 394.80  @ 2026-12-22 09:20:00+05:30
+Qty         : 400
+Trade P&L   : -2,440.00  (-1.52%)
+Total P&L   : -2,030.00  (-0.10%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INDIGO.NS
+Entry       : 5507.00  @ 2026-12-22 09:15:00+05:30
+Exit        : 5510.00  @ 2026-12-22 09:30:00+05:30
+Qty         : 50
+Trade P&L   : -150.00  (-0.05%)
+Total P&L   : -2,180.00  (-0.10%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : CHOLAFIN.NS
+Entry       : 1730.80  @ 2026-12-22 09:15:00+05:30
+Exit        : 1732.30  @ 2026-12-22 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -150.00  (-0.09%)
+Total P&L   : -2,330.00  (-0.10%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BANDHANBNK.NS
+Entry       : 150.85  @ 2026-12-22 09:15:00+05:30
+Exit        : 150.80  @ 2026-12-22 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 20.00  (+0.03%)
+Total P&L   : -2,310.00  (-0.09%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BAJFINANCE.NS
+Entry       : 1087.20  @ 2026-12-22 09:15:00+05:30
+Exit        : 1083.70  @ 2026-12-22 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -350.00  (-0.32%)
+Total P&L   : -2,660.00  (-0.10%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DLF.NS
+Entry       : 779.85  @ 2026-12-22 09:15:00+05:30
+Exit        : 779.50  @ 2026-12-22 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 140.00  (+0.04%)
+Total P&L   : -2,520.00  (-0.09%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : WIPRO.NS
+Entry       : 188.02  @ 2026-12-22 09:15:00+05:30
+Exit        : 188.82  @ 2026-12-22 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -320.00  (-0.43%)
+Total P&L   : -2,840.00  (-0.10%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MPHASIS.NS
+Entry       : 2386.00  @ 2026-12-22 09:15:00+05:30
+Exit        : 2378.90  @ 2026-12-22 09:35:00+05:30
+Qty         : 100
+Trade P&L   : 710.00  (+0.30%)
+Total P&L   : -2,130.00  (-0.07%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NAUKRI.NS
+Entry       : 1228.90  @ 2026-12-22 09:15:00+05:30
+Exit        : 1230.00  @ 2026-12-22 09:35:00+05:30
+Qty         : 100
+Trade P&L   : -110.00  (-0.09%)
+Total P&L   : -2,240.00  (-0.07%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : OFSS.NS
+Entry       : 9465.00  @ 2026-12-22 09:30:00+05:30
+Exit        : 9429.50  @ 2026-12-22 09:35:00+05:30
+Qty         : 50
+Trade P&L   : -1,775.00  (-0.38%)
+Total P&L   : -4,015.00  (-0.11%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : VOLTAS.NS
+Entry       : 1184.50  @ 2026-12-22 09:30:00+05:30
+Exit        : 1183.00  @ 2026-12-22 09:55:00+05:30
+Qty         : 100
+Trade P&L   : 150.00  (+0.13%)
+Total P&L   : -3,865.00  (-0.10%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : LODHA.NS
+Entry       : 1242.90  @ 2026-12-22 10:15:00+05:30
+Exit        : 1241.90  @ 2026-12-22 10:30:00+05:30
+Qty         : 100
+Trade P&L   : -100.00  (-0.08%)
+Total P&L   : -3,965.00  (-0.10%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : YESBANK.NS
+Entry       : 18.18  @ 2026-12-22 10:30:00+05:30
+Exit        : 18.05  @ 2026-12-22 10:35:00+05:30
+Qty         : 400
+Trade P&L   : -52.00  (-0.72%)
+Total P&L   : -4,017.00  (-0.10%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : JSWSTEEL.NS
+Entry       : 1309.30  @ 2026-12-22 11:00:00+05:30
+Exit        : 1309.70  @ 2026-12-22 11:15:00+05:30
+Qty         : 100
+Trade P&L   : -40.00  (-0.03%)
+Total P&L   : -4,057.00  (-0.10%)
+Closed trades: 18
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : JINDALSTEL.NS
+Entry       : 1100.80  @ 2026-12-22 11:00:00+05:30
+Exit        : 1100.90  @ 2026-12-22 11:25:00+05:30
+Qty         : 100
+Trade P&L   : -10.00  (-0.01%)
+Total P&L   : -4,067.00  (-0.10%)
+Closed trades: 19
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NHPC.NS
+Entry       : 76.15  @ 2026-12-22 11:45:00+05:30
+Exit        : 76.16  @ 2026-12-22 12:05:00+05:30
+Qty         : 400
+Trade P&L   : -4.00  (-0.01%)
+Total P&L   : -4,071.00  (-0.09%)
+Closed trades: 20
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ICICIGI.NS
+Entry       : 1651.70  @ 2026-12-22 11:45:00+05:30
+Exit        : 1651.90  @ 2026-12-22 12:05:00+05:30
+Qty         : 100
+Trade P&L   : -20.00  (-0.01%)
+Total P&L   : -4,091.00  (-0.09%)
+Closed trades: 21
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIPOWER.NS
+Entry       : 187.13  @ 2026-12-22 14:00:00+05:30
+Exit        : 188.38  @ 2026-12-22 14:05:00+05:30
+Qty         : 400
+Trade P&L   : -500.00  (-0.67%)
+Total P&L   : -4,591.00  (-0.10%)
+Closed trades: 22
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HUDCO.NS
+Entry       : 148.81  @ 2026-12-22 14:30:00+05:30
+Exit        : 149.83  @ 2026-12-22 14:35:00+05:30
+Qty         : 400
+Trade P&L   : -408.00  (-0.69%)
+Total P&L   : -4,999.00  (-0.11%)
+Closed trades: 23
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TORNTPHARM.NS
+Entry       : 5079.00  @ 2026-12-22 14:45:00+05:30
+Exit        : 5082.50  @ 2026-12-22 15:05:00+05:30
+Qty         : 50
+Trade P&L   : -175.00  (-0.07%)
+Total P&L   : -5,174.00  (-0.11%)
+Closed trades: 24
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BAJAJHLDNG.NS
+Entry       : 11495.00  @ 2026-12-22 15:15:00+05:30
+Exit        : 11547.00  @ 2026-12-22 15:20:00+05:30
+Qty         : 50
+Trade P&L   : -2,600.00  (-0.45%)
+Total P&L   : -7,774.00  (-0.14%)
+Closed trades: 25
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TECHM.NS
+Entry       : 927.45  @ 2026-12-23 09:15:00+05:30
+Exit        : 928.25  @ 2026-12-23 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -320.00  (-0.09%)
+Total P&L   : -320.00  (-0.09%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INFY.NS
+Entry       : 1108.00  @ 2026-12-23 09:15:00+05:30
+Exit        : 1110.70  @ 2026-12-23 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -270.00  (-0.24%)
+Total P&L   : -590.00  (-0.12%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RELIANCE.NS
+Entry       : 1231.00  @ 2026-12-23 09:15:00+05:30
+Exit        : 1230.90  @ 2026-12-23 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 10.00  (+0.01%)
+Total P&L   : -580.00  (-0.10%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BAJAJ-AUTO.NS
+Entry       : 10308.00  @ 2026-12-23 09:15:00+05:30
+Exit        : 10336.00  @ 2026-12-23 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -1,400.00  (-0.27%)
+Total P&L   : -1,980.00  (-0.18%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ULTRACEMCO.NS
+Entry       : 11794.00  @ 2026-12-23 09:15:00+05:30
+Exit        : 11810.00  @ 2026-12-23 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -800.00  (-0.14%)
+Total P&L   : -2,780.00  (-0.16%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SRF.NS
+Entry       : 2546.90  @ 2026-12-23 09:15:00+05:30
+Exit        : 2507.30  @ 2026-12-23 09:25:00+05:30
+Qty         : 100
+Trade P&L   : 3,960.00  (+1.55%)
+Total P&L   : 1,180.00  (+0.06%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUPREMEIND.NS
+Entry       : 2927.70  @ 2026-12-23 09:15:00+05:30
+Exit        : 2926.70  @ 2026-12-23 09:30:00+05:30
+Qty         : 100
+Trade P&L   : 100.00  (+0.03%)
+Total P&L   : 1,280.00  (+0.06%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : WIPRO.NS
+Entry       : 188.67  @ 2026-12-23 09:15:00+05:30
+Exit        : 188.00  @ 2026-12-23 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 268.00  (+0.36%)
+Total P&L   : 1,548.00  (+0.07%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MPHASIS.NS
+Entry       : 2375.70  @ 2026-12-23 09:15:00+05:30
+Exit        : 2378.70  @ 2026-12-23 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -300.00  (-0.13%)
+Total P&L   : 1,248.00  (+0.05%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NAVINFLUOR.NS
+Entry       : 11592.00  @ 2026-12-23 09:15:00+05:30
+Exit        : 11613.00  @ 2026-12-23 09:30:00+05:30
+Qty         : 50
+Trade P&L   : -1,050.00  (-0.18%)
+Total P&L   : 198.00  (+0.01%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BOSCHLTD.NS
+Entry       : 2850.00  @ 2026-12-23 09:30:00+05:30
+Exit        : 2900.00  @ 2026-12-23 09:40:00+05:30
+Qty         : 100
+Trade P&L   : -5,000.00  (-1.75%)
+Total P&L   : -4,802.00  (-0.14%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SONACOMS.NS
+Entry       : 970.65  @ 2026-12-23 09:30:00+05:30
+Exit        : 970.65  @ 2026-12-23 09:40:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -4,802.00  (-0.13%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : HINDPETRO.NS
+Entry       : 392.65  @ 2026-12-23 09:30:00+05:30
+Exit        : 390.90  @ 2026-12-23 09:45:00+05:30
+Qty         : 400
+Trade P&L   : -700.00  (-0.45%)
+Total P&L   : -5,502.00  (-0.14%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DLF.NS
+Entry       : 783.25  @ 2026-12-23 09:45:00+05:30
+Exit        : 783.70  @ 2026-12-23 10:00:00+05:30
+Qty         : 400
+Trade P&L   : -180.00  (-0.06%)
+Total P&L   : -5,682.00  (-0.13%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : UCOBANK.NS
+Entry       : 22.63  @ 2026-12-23 09:45:00+05:30
+Exit        : 22.64  @ 2026-12-23 10:05:00+05:30
+Qty         : 400
+Trade P&L   : -4.00  (-0.04%)
+Total P&L   : -5,686.00  (-0.13%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : JUBLFOOD.NS
+Entry       : 419.35  @ 2026-12-23 09:45:00+05:30
+Exit        : 416.50  @ 2026-12-23 10:10:00+05:30
+Qty         : 400
+Trade P&L   : 1,140.00  (+0.68%)
+Total P&L   : -4,546.00  (-0.10%)
+Closed trades: 16
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PFC.NS
+Entry       : 306.65  @ 2026-12-23 10:00:00+05:30
+Exit        : 306.60  @ 2026-12-23 10:25:00+05:30
+Qty         : 400
+Trade P&L   : 20.00  (+0.02%)
+Total P&L   : -4,526.00  (-0.10%)
+Closed trades: 17
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ASTRAL.NS
+Entry       : 1170.60  @ 2026-12-23 10:45:00+05:30
+Exit        : 1173.20  @ 2026-12-23 11:00:00+05:30
+Qty         : 100
+Trade P&L   : -260.00  (-0.22%)
+Total P&L   : -4,786.00  (-0.10%)
+Closed trades: 18
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HINDZINC.NS
+Entry       : 527.95  @ 2026-12-23 11:00:00+05:30
+Exit        : 528.25  @ 2026-12-23 11:15:00+05:30
+Qty         : 400
+Trade P&L   : -120.00  (-0.06%)
+Total P&L   : -4,906.00  (-0.10%)
+Closed trades: 19
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : LUPIN.NS
+Entry       : 2145.60  @ 2026-12-23 11:00:00+05:30
+Exit        : 2143.60  @ 2026-12-23 11:25:00+05:30
+Qty         : 100
+Trade P&L   : 200.00  (+0.09%)
+Total P&L   : -4,706.00  (-0.09%)
+Closed trades: 20
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : PAGEIND.NS
+Entry       : 29825.00  @ 2026-12-23 11:45:00+05:30
+Exit        : 29585.00  @ 2026-12-23 12:10:00+05:30
+Qty         : 50
+Trade P&L   : 12,000.00  (+0.80%)
+Total P&L   : 7,294.00  (+0.11%)
+Closed trades: 21
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIGREEN.NS
+Entry       : 1042.60  @ 2026-12-24 09:15:00+05:30
+Exit        : 1066.70  @ 2026-12-24 09:20:00+05:30
+Qty         : 100
+Trade P&L   : -2,410.00  (-2.31%)
+Total P&L   : -2,410.00  (-2.31%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RELIANCE.NS
+Entry       : 1230.40  @ 2026-12-24 09:15:00+05:30
+Exit        : 1231.80  @ 2026-12-24 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -140.00  (-0.11%)
+Total P&L   : -2,550.00  (-1.12%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NMDC.NS
+Entry       : 65.12  @ 2026-12-24 09:15:00+05:30
+Exit        : 65.22  @ 2026-12-24 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -40.00  (-0.15%)
+Total P&L   : -2,590.00  (-1.02%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TORNTPHARM.NS
+Entry       : 5136.00  @ 2026-12-24 09:15:00+05:30
+Exit        : 5125.50  @ 2026-12-24 09:25:00+05:30
+Qty         : 50
+Trade P&L   : -525.00  (-0.20%)
+Total P&L   : -3,115.00  (-0.61%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : EICHERMOT.NS
+Entry       : 8352.50  @ 2026-12-24 09:15:00+05:30
+Exit        : 8380.00  @ 2026-12-24 09:30:00+05:30
+Qty         : 50
+Trade P&L   : -1,375.00  (-0.33%)
+Total P&L   : -4,490.00  (-0.48%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INDUSTOWER.NS
+Entry       : 366.65  @ 2026-12-24 09:15:00+05:30
+Exit        : 366.95  @ 2026-12-24 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -120.00  (-0.08%)
+Total P&L   : -4,610.00  (-0.43%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MARUTI.NS
+Entry       : 13382.00  @ 2026-12-24 09:15:00+05:30
+Exit        : 13401.00  @ 2026-12-24 09:30:00+05:30
+Qty         : 50
+Trade P&L   : -950.00  (-0.14%)
+Total P&L   : -5,560.00  (-0.32%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUPREMEIND.NS
+Entry       : 2916.70  @ 2026-12-24 09:15:00+05:30
+Exit        : 2922.70  @ 2026-12-24 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -600.00  (-0.21%)
+Total P&L   : -6,160.00  (-0.30%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HDFCAMC.NS
+Entry       : 2654.10  @ 2026-12-24 09:30:00+05:30
+Exit        : 2663.70  @ 2026-12-24 09:35:00+05:30
+Qty         : 100
+Trade P&L   : -960.00  (-0.36%)
+Total P&L   : -7,120.00  (-0.31%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIPORTS.NS
+Entry       : 1812.70  @ 2026-12-24 09:30:00+05:30
+Exit        : 1802.50  @ 2026-12-24 10:00:00+05:30
+Qty         : 100
+Trade P&L   : 1,020.00  (+0.56%)
+Total P&L   : -6,100.00  (-0.25%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TATAPOWER.NS
+Entry       : 320.10  @ 2026-12-24 09:30:00+05:30
+Exit        : 316.75  @ 2026-12-24 10:10:00+05:30
+Qty         : 400
+Trade P&L   : 1,340.00  (+1.05%)
+Total P&L   : -4,760.00  (-0.18%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SBICARD.NS
+Entry       : 541.30  @ 2026-12-24 10:45:00+05:30
+Exit        : 541.90  @ 2026-12-24 11:00:00+05:30
+Qty         : 400
+Trade P&L   : -240.00  (-0.11%)
+Total P&L   : -5,000.00  (-0.18%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUZLON.NS
+Entry       : 31.30  @ 2026-12-24 11:30:00+05:30
+Exit        : 31.27  @ 2026-12-24 11:45:00+05:30
+Qty         : 400
+Trade P&L   : 12.00  (+0.10%)
+Total P&L   : -4,988.00  (-0.18%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : RELIANCE.NS
+Entry       : 1230.80  @ 2026-12-24 09:30:00+05:30
+Exit        : 1231.20  @ 2026-12-24 09:50:00+05:30
+Qty         : 100
+Trade P&L   : -40.00  (-0.03%)
+Total P&L   : -40.00  (-0.03%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ADANIPORTS.NS
+Entry       : 1810.80  @ 2026-12-24 09:30:00+05:30
+Exit        : 1802.50  @ 2026-12-24 10:00:00+05:30
+Qty         : 100
+Trade P&L   : 830.00  (+0.46%)
+Total P&L   : 790.00  (+0.26%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INDUSTOWER.NS
+Entry       : 366.85  @ 2026-12-24 09:15:00+05:30
+Exit        : 366.75  @ 2026-12-24 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 40.00  (+0.03%)
+Total P&L   : 830.00  (+0.18%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NMDC.NS
+Entry       : 65.24  @ 2026-12-24 09:15:00+05:30
+Exit        : 65.24  @ 2026-12-24 09:25:00+05:30
+Qty         : 400
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : 830.00  (+0.17%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUPREMEIND.NS
+Entry       : 2918.00  @ 2026-12-24 09:15:00+05:30
+Exit        : 2905.50  @ 2026-12-24 10:05:00+05:30
+Qty         : 100
+Trade P&L   : 1,250.00  (+0.43%)
+Total P&L   : 2,080.00  (+0.27%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : TATAPOWER.NS
+Entry       : 318.80  @ 2026-12-24 09:30:00+05:30
+Exit        : 316.75  @ 2026-12-24 10:10:00+05:30
+Qty         : 400
+Trade P&L   : 820.00  (+0.64%)
+Total P&L   : 2,900.00  (+0.32%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : TORNTPHARM.NS
+Entry       : 5135.50  @ 2026-12-24 09:15:00+05:30
+Exit        : 5127.50  @ 2026-12-24 09:30:00+05:30
+Qty         : 50
+Trade P&L   : -400.00  (-0.16%)
+Total P&L   : 2,500.00  (+0.22%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SUZLON.NS
+Entry       : 31.24  @ 2026-12-24 11:30:00+05:30
+Exit        : 31.22  @ 2026-12-24 12:00:00+05:30
+Qty         : 400
+Trade P&L   : 8.00  (+0.06%)
+Total P&L   : 2,508.00  (+0.22%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SBICARD.NS
+Entry       : 541.30  @ 2026-12-24 10:45:00+05:30
+Exit        : 542.10  @ 2026-12-24 11:00:00+05:30
+Qty         : 400
+Trade P&L   : -320.00  (-0.15%)
+Total P&L   : 2,188.00  (+0.16%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HDFCAMC.NS
+Entry       : 2654.10  @ 2026-12-24 09:30:00+05:30
+Exit        : 2663.70  @ 2026-12-24 09:35:00+05:30
+Qty         : 100
+Trade P&L   : -960.00  (-0.36%)
+Total P&L   : 1,228.00  (+0.07%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : COALINDIA.NS
+Entry       : 380.60  @ 2026-12-28 09:15:00+05:30
+Exit        : 381.25  @ 2026-12-28 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -260.00  (-0.17%)
+Total P&L   : -260.00  (-0.17%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : SONACOMS.NS
+Entry       : 986.00  @ 2026-12-28 09:15:00+05:30
+Exit        : 978.40  @ 2026-12-28 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -3,040.00  (-0.77%)
+Total P&L   : -3,300.00  (-0.60%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SHRIRAMFIN.NS
+Entry       : 865.35  @ 2026-12-28 09:15:00+05:30
+Exit        : 863.85  @ 2026-12-28 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 600.00  (+0.17%)
+Total P&L   : -2,700.00  (-0.30%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INFY.NS
+Entry       : 1084.60  @ 2026-12-28 09:15:00+05:30
+Exit        : 1091.40  @ 2026-12-28 09:20:00+05:30
+Qty         : 100
+Trade P&L   : -680.00  (-0.63%)
+Total P&L   : -3,380.00  (-0.34%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : AMBUJACEM.NS
+Entry       : 322.90  @ 2026-12-28 09:15:00+05:30
+Exit        : 322.50  @ 2026-12-28 09:35:00+05:30
+Qty         : 400
+Trade P&L   : 160.00  (+0.12%)
+Total P&L   : -3,220.00  (-0.28%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : ASIANPAINT.NS
+Entry       : 2481.00  @ 2026-12-28 10:30:00+05:30
+Exit        : 2481.40  @ 2026-12-28 10:45:00+05:30
+Qty         : 100
+Trade P&L   : -40.00  (-0.02%)
+Total P&L   : -3,260.00  (-0.24%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HAVELLS.NS
+Entry       : 1023.30  @ 2026-12-28 10:45:00+05:30
+Exit        : 1027.00  @ 2026-12-28 10:55:00+05:30
+Qty         : 100
+Trade P&L   : -370.00  (-0.36%)
+Total P&L   : -3,630.00  (-0.25%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : VOLTAS.NS
+Entry       : 1141.20  @ 2026-12-28 10:45:00+05:30
+Exit        : 1139.00  @ 2026-12-28 11:10:00+05:30
+Qty         : 100
+Trade P&L   : 220.00  (+0.19%)
+Total P&L   : -3,410.00  (-0.21%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HDFCLIFE.NS
+Entry       : 586.60  @ 2026-12-28 11:30:00+05:30
+Exit        : 586.85  @ 2026-12-28 11:45:00+05:30
+Qty         : 400
+Trade P&L   : -100.00  (-0.04%)
+Total P&L   : -3,510.00  (-0.19%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BHARTIARTL.NS
+Entry       : 1951.50  @ 2026-12-28 11:30:00+05:30
+Exit        : 1942.70  @ 2026-12-28 12:05:00+05:30
+Qty         : 100
+Trade P&L   : 880.00  (+0.45%)
+Total P&L   : -2,630.00  (-0.13%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OIL.NS
+Entry       : 415.85  @ 2026-12-28 12:15:00+05:30
+Exit        : 416.50  @ 2026-12-28 12:25:00+05:30
+Qty         : 400
+Trade P&L   : -260.00  (-0.16%)
+Total P&L   : -2,890.00  (-0.13%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : VEDL.NS
+Entry       : 222.41  @ 2026-12-28 12:30:00+05:30
+Exit        : 221.88  @ 2026-12-28 12:50:00+05:30
+Qty         : 400
+Trade P&L   : 212.00  (+0.24%)
+Total P&L   : -2,678.00  (-0.12%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : POLYCAB.NS
+Entry       : 7097.00  @ 2026-12-29 09:15:00+05:30
+Exit        : 7095.00  @ 2026-12-29 09:25:00+05:30
+Qty         : 50
+Trade P&L   : 100.00  (+0.03%)
+Total P&L   : 100.00  (+0.03%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : NMDC.NS
+Entry       : 64.86  @ 2026-12-29 09:15:00+05:30
+Exit        : 64.97  @ 2026-12-29 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -44.00  (-0.17%)
+Total P&L   : 56.00  (+0.01%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : INFY.NS
+Entry       : 1082.90  @ 2026-12-29 09:15:00+05:30
+Exit        : 1083.00  @ 2026-12-29 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -10.00  (-0.01%)
+Total P&L   : 46.00  (+0.01%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : CANBK.NS
+Entry       : 122.67  @ 2026-12-29 09:15:00+05:30
+Exit        : 122.58  @ 2026-12-29 09:30:00+05:30
+Qty         : 400
+Trade P&L   : 36.00  (+0.07%)
+Total P&L   : 82.00  (+0.02%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : WIPRO.NS
+Entry       : 181.56  @ 2026-12-29 09:15:00+05:30
+Exit        : 181.68  @ 2026-12-29 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -48.00  (-0.07%)
+Total P&L   : 34.00  (+0.01%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HCLTECH.NS
+Entry       : 1396.90  @ 2026-12-29 09:15:00+05:30
+Exit        : 1399.20  @ 2026-12-29 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -230.00  (-0.16%)
+Total P&L   : -196.00  (-0.03%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BSE.NS
+Entry       : 4179.00  @ 2026-12-29 09:15:00+05:30
+Exit        : 4187.90  @ 2026-12-29 09:30:00+05:30
+Qty         : 50
+Trade P&L   : -445.00  (-0.21%)
+Total P&L   : -641.00  (-0.07%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DIXON.NS
+Entry       : 12195.00  @ 2026-12-29 09:15:00+05:30
+Exit        : 12206.00  @ 2026-12-29 09:30:00+05:30
+Qty         : 50
+Trade P&L   : -550.00  (-0.09%)
+Total P&L   : -1,191.00  (-0.08%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : COFORGE.NS
+Entry       : 2206.30  @ 2026-12-29 09:15:00+05:30
+Exit        : 2207.40  @ 2026-12-29 09:30:00+05:30
+Qty         : 100
+Trade P&L   : -110.00  (-0.05%)
+Total P&L   : -1,301.00  (-0.07%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : CGPOWER.NS
+Entry       : 781.45  @ 2026-12-29 09:45:00+05:30
+Exit        : 781.90  @ 2026-12-29 10:00:00+05:30
+Qty         : 400
+Trade P&L   : -180.00  (-0.06%)
+Total P&L   : -1,481.00  (-0.07%)
+Closed trades: 10
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : DEEPAKNTR.NS
+Entry       : 1559.20  @ 2026-12-29 09:45:00+05:30
+Exit        : 1555.30  @ 2026-12-29 10:25:00+05:30
+Qty         : 100
+Trade P&L   : 390.00  (+0.25%)
+Total P&L   : -1,091.00  (-0.05%)
+Closed trades: 11
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ALKEM.NS
+Entry       : 5297.00  @ 2026-12-29 13:45:00+05:30
+Exit        : 5288.50  @ 2026-12-29 13:50:00+05:30
+Qty         : 50
+Trade P&L   : -425.00  (-0.16%)
+Total P&L   : -1,516.00  (-0.06%)
+Closed trades: 12
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : ICICIBANK.NS
+Entry       : 1642.60  @ 2026-12-29 15:00:00+05:30
+Exit        : 1640.20  @ 2026-12-29 15:15:00+05:30
+Qty         : 100
+Trade P&L   : -240.00  (-0.15%)
+Total P&L   : -1,756.00  (-0.07%)
+Closed trades: 13
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : IEX.NS
+Entry       : 106.00  @ 2026-12-29 15:15:00+05:30
+Exit        : 106.33  @ 2026-12-29 15:20:00+05:30
+Qty         : 400
+Trade P&L   : -132.00  (-0.31%)
+Total P&L   : -1,888.00  (-0.07%)
+Closed trades: 14
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : COLPAL.NS
+Entry       : 1600.00  @ 2026-12-29 15:15:00+05:30
+Exit        : 1600.50  @ 2026-12-29 15:25:00+05:30
+Qty         : 100
+Trade P&L   : -50.00  (-0.03%)
+Total P&L   : -1,938.00  (-0.07%)
+Closed trades: 15
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : HAVELLS.NS
+Entry       : 1028.00  @ 2026-12-30 09:15:00+05:30
+Exit        : 1034.00  @ 2026-12-30 09:20:00+05:30
+Qty         : 100
+Trade P&L   : -600.00  (-0.58%)
+Total P&L   : -600.00  (-0.58%)
+Closed trades: 1
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MANAPPURAM.NS
+Entry       : 250.35  @ 2026-12-30 09:15:00+05:30
+Exit        : 251.10  @ 2026-12-30 09:25:00+05:30
+Qty         : 400
+Trade P&L   : -300.00  (-0.30%)
+Total P&L   : -900.00  (-0.44%)
+Closed trades: 2
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : SONACOMS.NS
+Entry       : 1010.35  @ 2026-12-30 09:15:00+05:30
+Exit        : 1009.75  @ 2026-12-30 09:25:00+05:30
+Qty         : 100
+Trade P&L   : -60.00  (-0.06%)
+Total P&L   : -960.00  (-0.32%)
+Closed trades: 3
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MCX.NS
+Entry       : 3844.00  @ 2026-12-30 09:15:00+05:30
+Exit        : 3861.00  @ 2026-12-30 09:20:00+05:30
+Qty         : 50
+Trade P&L   : -850.00  (-0.44%)
+Total P&L   : -1,810.00  (-0.36%)
+Closed trades: 4
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : VEDL.NS
+Entry       : 225.66  @ 2026-12-30 09:15:00+05:30
+Exit        : 225.06  @ 2026-12-30 09:30:00+05:30
+Qty         : 400
+Trade P&L   : -240.00  (-0.27%)
+Total P&L   : -2,050.00  (-0.35%)
+Closed trades: 5
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : BEL.NS
+Entry       : 403.25  @ 2026-12-30 09:30:00+05:30
+Exit        : 405.10  @ 2026-12-30 09:35:00+05:30
+Qty         : 400
+Trade P&L   : -740.00  (-0.46%)
+Total P&L   : -2,790.00  (-0.37%)
+Closed trades: 6
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : MARUTI.NS
+Entry       : 13155.00  @ 2026-12-30 09:45:00+05:30
+Exit        : 13224.00  @ 2026-12-30 09:50:00+05:30
+Qty         : 50
+Trade P&L   : -3,450.00  (-0.52%)
+Total P&L   : -6,240.00  (-0.44%)
+Closed trades: 7
+Daily Strategy : True
+
+EXIT [BUY]
+Symbol      : BHEL.NS
+Entry       : 451.20  @ 2026-12-30 10:00:00+05:30
+Exit        : 448.45  @ 2026-12-30 10:05:00+05:30
+Qty         : 400
+Trade P&L   : -1,100.00  (-0.61%)
+Total P&L   : -7,340.00  (-0.46%)
+Closed trades: 8
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : SBICARD.NS
+Entry       : 533.00  @ 2026-12-30 10:00:00+05:30
+Exit        : 531.50  @ 2026-12-30 10:25:00+05:30
+Qty         : 400
+Trade P&L   : 600.00  (+0.28%)
+Total P&L   : -6,740.00  (-0.37%)
+Closed trades: 9
+Daily Strategy : True
+
+EXIT [SELL]
+Symbol      : OBEROIRLTY.NS
+Entry       : 1715.40  @ 2026-12-30 11:00:00+05:30
+Exit        : 1715.40  @ 2026-12-30 11:20:00+05:30
+Qty         : 100
+Trade P&L   : 0.00  (+0.00%)
+Total P&L   : -6,740.00  (-0.34%)
+Closed trades: 10
+Daily Strategy : True
+

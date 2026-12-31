@@ -1,0 +1,160 @@
+ENTRY [SELL]
+Symbol      : MPHASIS.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 2428.00
+Qty         : 100
+Value       : 242,800.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ICICIGI.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 1759.40
+Qty         : 100
+Value       : 175,940.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : NAVINFLUOR.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 10509.00
+Qty         : 50
+Value       : 525,450.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : AXISBANK.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 1407.50
+Qty         : 100
+Value       : 140,750.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ESCORTS.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 2629.40
+Qty         : 100
+Value       : 262,940.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : TRENT.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 3344.50
+Qty         : 50
+Value       : 167,225.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : IRCON.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 110.90
+Qty         : 400
+Value       : 44,360.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : UNITDSPR.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 1463.40
+Qty         : 100
+Value       : 146,340.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : DIXON.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 13278.00
+Qty         : 50
+Value       : 663,900.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BEL.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 415.20
+Qty         : 400
+Value       : 166,080.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : GLENMARK.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 2838.10
+Qty         : 100
+Value       : 283,810.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ASIANPAINT.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 2576.00
+Qty         : 100
+Value       : 257,600.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : TITAN.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 4717.40
+Qty         : 50
+Value       : 235,870.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : LICHSGFIN.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 607.50
+Qty         : 400
+Value       : 243,000.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : POONAWALLA.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 514.70
+Qty         : 400
+Value       : 205,880.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : RELIANCE.NS
+Entry Time  : 2026-12-01 09:15:00+05:30
+Entry Price : 1385.80
+Qty         : 100
+Value       : 138,580.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BAJFINANCE.NS
+Entry Time  : 2026-12-01 09:45:00+05:30
+Entry Price : 1094.40
+Qty         : 100
+Value       : 109,440.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ATUL.NS
+Entry Time  : 2026-12-01 10:15:00+05:30
+Entry Price : 5090.00
+Qty         : 50
+Value       : 254,500.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ITC.NS
+Entry Time  : 2026-12-01 11:15:00+05:30
+Entry Price : 308.50
+Qty         : 400
+Value       : 123,400.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : TIINDIA.NS
+Entry Time  : 2026-12-01 11:45:00+05:30
+Entry Price : 2283.70
+Qty         : 100
+Value       : 228,370.00
+Daily Strategy : True
+

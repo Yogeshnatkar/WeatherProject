@@ -1,0 +1,126 @@
+ENTRY [SELL]
+Symbol      : IRFC.NS
+Candle Time : 2026-12-07 09:15:00+05:30
+Signal Time : 2026-12-07 09:30:00.846819+05:30
+Signal LTP  : ₹79.12
+Qty         : 400
+Value       : ₹31,648.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ZYDUSLIFE.NS
+Candle Time : 2026-12-07 09:15:00+05:30
+Signal Time : 2026-12-07 09:30:04.956371+05:30
+Signal LTP  : ₹1185.40
+Qty         : 100
+Value       : ₹118,540.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : IRFC.NS
+Entry       : ₹79.12 @ 2026-12-07 09:30:00.846819+05:30
+Exit        : ₹79.26 @ 2026-12-07 09:40:10.286352+05:30
+Qty         : 400
+Trade P&L   : ₹-56.00 (-0.18%)
+Total P&L   : ₹-56.00 (-0.18%)
+Closed      : 1
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ZYDUSLIFE.NS
+Entry       : ₹1185.40 @ 2026-12-07 09:30:04.956371+05:30
+Exit        : ₹1182.60 @ 2026-12-07 09:40:22.105205+05:30
+Qty         : 100
+Trade P&L   : ₹280.00 (+0.24%)
+Total P&L   : ₹224.00 (+0.15%)
+Closed      : 2
+
+ENTRY [BUY]
+Symbol      : INDIGO.NS
+Candle Time : 2026-12-07 09:30:00+05:30
+Signal Time : 2026-12-07 09:45:08.117503+05:30
+Signal LTP  : ₹5544.00
+Qty         : 25
+Value       : ₹138,600.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : INDIGO.NS
+Entry       : ₹5544.00 @ 2026-12-07 09:45:08.117503+05:30
+Exit        : ₹5544.00 @ 2026-12-07 09:55:35.354990+05:30
+Qty         : 25
+Trade P&L   : ₹0.00 (+0.00%)
+Total P&L   : ₹224.00 (+0.08%)
+Closed      : 3
+
+ENTRY [SELL]
+Symbol      : OIL.NS
+Candle Time : 2026-12-07 09:45:00+05:30
+Signal Time : 2026-12-07 10:00:00.337556+05:30
+Signal LTP  : ₹432.55
+Qty         : 400
+Value       : ₹173,020.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : APOLLOTYRE.NS
+Candle Time : 2026-12-07 10:00:00+05:30
+Signal Time : 2026-12-07 10:15:04.204060+05:30
+Signal LTP  : ₹414.45
+Qty         : 400
+Value       : ₹165,780.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : OIL.NS
+Entry       : ₹432.55 @ 2026-12-07 10:00:00.337556+05:30
+Exit        : ₹432.10 @ 2026-12-07 10:15:55.553586+05:30
+Qty         : 400
+Trade P&L   : ₹180.00 (+0.10%)
+Total P&L   : ₹404.00 (+0.09%)
+Closed      : 4
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : APOLLOTYRE.NS
+Entry       : ₹414.45 @ 2026-12-07 10:15:04.204060+05:30
+Exit        : ₹414.30 @ 2026-12-07 10:25:06.674801+05:30
+Qty         : 400
+Trade P&L   : ₹60.00 (+0.04%)
+Total P&L   : ₹464.00 (+0.07%)
+Closed      : 5
+
+ENTRY [SELL]
+Symbol      : HDFCLIFE.NS
+Candle Time : 2026-12-07 10:30:00+05:30
+Signal Time : 2026-12-07 10:45:04.065825+05:30
+Signal LTP  : ₹580.40
+Qty         : 400
+Value       : ₹232,160.00
+Mode        : PAPER
+
+EXIT [SELL] (MAX LOSS SL)
+Symbol      : HDFCLIFE.NS
+Entry       : ₹580.40 @ 2026-12-07 10:45:04.065825+05:30
+Exit        : ₹583.50 @ 2026-12-07 11:07:14.924269+05:30
+Qty         : 400
+Trade P&L   : ₹-1,240.00 (-0.53%)
+Total P&L   : ₹-776.00 (-0.09%)
+Closed      : 6
+
+ENTRY [BUY]
+Symbol      : DIVISLAB.NS
+Candle Time : 2026-12-07 12:15:00+05:30
+Signal Time : 2026-12-07 12:30:06.761503+05:30
+Signal LTP  : ₹12759.00
+Qty         : 25
+Value       : ₹318,975.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : DIVISLAB.NS
+Entry       : ₹12759.00 @ 2026-12-07 12:30:06.761503+05:30
+Exit        : ₹12789.00 @ 2026-12-07 12:45:03.402846+05:30
+Qty         : 25
+Trade P&L   : ₹750.00 (+0.24%)
+Total P&L   : ₹-26.00 (-0.00%)
+Closed      : 7
+

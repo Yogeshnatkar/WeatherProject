@@ -1,0 +1,80 @@
+ENTRY [SELL]
+Symbol      : HAVELLS.NS
+Entry Time  : 2026-12-30 09:15:00+05:30
+Entry Price : 1028.00
+Qty         : 100
+Value       : 102,800.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MANAPPURAM.NS
+Entry Time  : 2026-12-30 09:15:00+05:30
+Entry Price : 250.35
+Qty         : 400
+Value       : 100,140.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : SONACOMS.NS
+Entry Time  : 2026-12-30 09:15:00+05:30
+Entry Price : 1010.35
+Qty         : 100
+Value       : 101,035.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : VEDL.NS
+Entry Time  : 2026-12-30 09:15:00+05:30
+Entry Price : 225.66
+Qty         : 400
+Value       : 90,264.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MCX.NS
+Entry Time  : 2026-12-30 09:15:00+05:30
+Entry Price : 3844.00
+Qty         : 50
+Value       : 192,200.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BEL.NS
+Entry Time  : 2026-12-30 09:30:00+05:30
+Entry Price : 403.25
+Qty         : 400
+Value       : 161,300.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MARUTI.NS
+Entry Time  : 2026-12-30 09:45:00+05:30
+Entry Price : 13155.00
+Qty         : 50
+Value       : 657,750.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SBICARD.NS
+Entry Time  : 2026-12-30 10:00:00+05:30
+Entry Price : 533.00
+Qty         : 400
+Value       : 213,200.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BHEL.NS
+Entry Time  : 2026-12-30 10:00:00+05:30
+Entry Price : 451.20
+Qty         : 400
+Value       : 180,480.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OBEROIRLTY.NS
+Entry Time  : 2026-12-30 11:00:00+05:30
+Entry Price : 1715.40
+Qty         : 100
+Value       : 171,540.00
+Daily Strategy : True
+

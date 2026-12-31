@@ -1,0 +1,378 @@
+ENTRY [SELL]
+Symbol      : RITES.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:00.226260+05:30
+Signal LTP  : ₹187.23
+Qty         : 400
+Value       : ₹74,892.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ETERNAL.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:00.640119+05:30
+Signal LTP  : ₹362.60
+Qty         : 400
+Value       : ₹145,040.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : HUDCO.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:00.973320+05:30
+Signal LTP  : ₹160.83
+Qty         : 400
+Value       : ₹64,332.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : MAZDOCK.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:01.407050+05:30
+Signal LTP  : ₹1822.30
+Qty         : 100
+Value       : ₹182,230.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : BSE.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:02.425595+05:30
+Signal LTP  : ₹3763.90
+Qty         : 25
+Value       : ₹94,097.50
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : TATACOMM.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:02.999691+05:30
+Signal LTP  : ₹1747.80
+Qty         : 100
+Value       : ₹174,780.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : RVNL.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:03.059414+05:30
+Signal LTP  : ₹190.00
+Qty         : 400
+Value       : ₹76,000.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ADANITOTALGAS.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:03.272143+05:30
+Signal LTP  : ₹560.55
+Qty         : 400
+Value       : ₹224,220.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : NMDC.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:05.062113+05:30
+Signal LTP  : ₹67.98
+Qty         : 400
+Value       : ₹27,192.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ALKEM.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:06.053301+05:30
+Signal LTP  : ₹5125.00
+Qty         : 25
+Value       : ₹128,125.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : CIPLA.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:06.950128+05:30
+Signal LTP  : ₹1403.90
+Qty         : 100
+Value       : ₹140,390.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : IPCALAB.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:07.078981+05:30
+Signal LTP  : ₹1835.20
+Qty         : 100
+Value       : ₹183,520.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : INDUSTOWER.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:07.243242+05:30
+Signal LTP  : ₹384.40
+Qty         : 400
+Value       : ₹153,760.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : INFY.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:08.124324+05:30
+Signal LTP  : ₹1107.20
+Qty         : 100
+Value       : ₹110,720.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : MANAPPURAM.NS
+Candle Time : 2026-11-23 09:15:00+05:30
+Signal Time : 2026-11-23 09:30:08.529086+05:30
+Signal LTP  : ₹277.45
+Qty         : 400
+Value       : ₹110,980.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : INDUSTOWER.NS
+Entry       : ₹384.40 @ 2026-11-23 09:30:07.243242+05:30
+Exit        : ₹385.45 @ 2026-11-23 09:40:06.059486+05:30
+Qty         : 400
+Trade P&L   : ₹-420.00 (-0.27%)
+Total P&L   : ₹-420.00 (-0.27%)
+Closed      : 1
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : IPCALAB.NS
+Entry       : ₹1835.20 @ 2026-11-23 09:30:07.078981+05:30
+Exit        : ₹1844.10 @ 2026-11-23 09:40:07.064340+05:30
+Qty         : 100
+Trade P&L   : ₹-890.00 (-0.48%)
+Total P&L   : ₹-1,310.00 (-0.39%)
+Closed      : 2
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : MANAPPURAM.NS
+Entry       : ₹277.45 @ 2026-11-23 09:30:08.529086+05:30
+Exit        : ₹278.20 @ 2026-11-23 09:40:07.548946+05:30
+Qty         : 400
+Trade P&L   : ₹-300.00 (-0.27%)
+Total P&L   : ₹-1,610.00 (-0.36%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : INFY.NS
+Entry       : ₹1107.20 @ 2026-11-23 09:30:08.124324+05:30
+Exit        : ₹1117.50 @ 2026-11-23 09:40:08.898422+05:30
+Qty         : 100
+Trade P&L   : ₹-1,030.00 (-0.93%)
+Total P&L   : ₹-2,640.00 (-0.47%)
+Closed      : 4
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : TATACOMM.NS
+Entry       : ₹1747.80 @ 2026-11-23 09:30:02.999691+05:30
+Exit        : ₹1755.40 @ 2026-11-23 09:40:32.184669+05:30
+Qty         : 100
+Trade P&L   : ₹-760.00 (-0.43%)
+Total P&L   : ₹-3,400.00 (-0.46%)
+Closed      : 5
+
+ENTRY [BUY]
+Symbol      : SBICARD.NS
+Candle Time : 2026-11-23 09:30:00+05:30
+Signal Time : 2026-11-23 09:45:02.335621+05:30
+Signal LTP  : ₹575.00
+Qty         : 400
+Value       : ₹230,000.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : SIEMENS.NS
+Candle Time : 2026-11-23 09:30:00+05:30
+Signal Time : 2026-11-23 09:45:03.325591+05:30
+Signal LTP  : ₹3603.50
+Qty         : 25
+Value       : ₹90,087.50
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : FEDERALBNK.NS
+Candle Time : 2026-11-23 09:30:00+05:30
+Signal Time : 2026-11-23 09:45:04.058028+05:30
+Signal LTP  : ₹368.30
+Qty         : 400
+Value       : ₹147,320.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : RITES.NS
+Entry       : ₹187.23 @ 2026-11-23 09:30:00.226260+05:30
+Exit        : ₹187.57 @ 2026-11-23 09:45:05.071859+05:30
+Qty         : 400
+Trade P&L   : ₹-136.00 (-0.18%)
+Total P&L   : ₹-3,536.00 (-0.44%)
+Closed      : 6
+
+ENTRY [BUY]
+Symbol      : HEROMOTOCO.NS
+Candle Time : 2026-11-23 09:30:00+05:30
+Signal Time : 2026-11-23 09:45:05.961985+05:30
+Signal LTP  : ₹5518.00
+Qty         : 25
+Value       : ₹137,950.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ETERNAL.NS
+Entry       : ₹362.60 @ 2026-11-23 09:30:00.640119+05:30
+Exit        : ₹363.45 @ 2026-11-23 09:45:06.083681+05:30
+Qty         : 400
+Trade P&L   : ₹-340.00 (-0.23%)
+Total P&L   : ₹-3,876.00 (-0.41%)
+Closed      : 7
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : CIPLA.NS
+Entry       : ₹1403.90 @ 2026-11-23 09:30:06.950128+05:30
+Exit        : ₹1404.40 @ 2026-11-23 09:45:06.339137+05:30
+Qty         : 100
+Trade P&L   : ₹-50.00 (-0.04%)
+Total P&L   : ₹-3,926.00 (-0.36%)
+Closed      : 8
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ALKEM.NS
+Entry       : ₹5125.00 @ 2026-11-23 09:30:06.053301+05:30
+Exit        : ₹5140.00 @ 2026-11-23 09:45:09.847849+05:30
+Qty         : 25
+Trade P&L   : ₹-375.00 (-0.29%)
+Total P&L   : ₹-4,301.00 (-0.35%)
+Closed      : 9
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : HUDCO.NS
+Entry       : ₹160.83 @ 2026-11-23 09:30:00.973320+05:30
+Exit        : ₹160.42 @ 2026-11-23 09:50:00.625437+05:30
+Qty         : 400
+Trade P&L   : ₹164.00 (+0.25%)
+Total P&L   : ₹-4,137.00 (-0.32%)
+Closed      : 10
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BSE.NS
+Entry       : ₹3763.90 @ 2026-11-23 09:30:02.425595+05:30
+Exit        : ₹3736.60 @ 2026-11-23 09:50:13.084012+05:30
+Qty         : 25
+Trade P&L   : ₹682.50 (+0.73%)
+Total P&L   : ₹-3,454.50 (-0.25%)
+Closed      : 11
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : RVNL.NS
+Entry       : ₹190.00 @ 2026-11-23 09:30:03.059414+05:30
+Exit        : ₹190.10 @ 2026-11-23 09:51:27.626079+05:30
+Qty         : 400
+Trade P&L   : ₹-40.00 (-0.05%)
+Total P&L   : ₹-3,494.50 (-0.24%)
+Closed      : 12
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : MAZDOCK.NS
+Entry       : ₹1822.30 @ 2026-11-23 09:30:01.407050+05:30
+Exit        : ₹1815.00 @ 2026-11-23 09:55:01.220214+05:30
+Qty         : 100
+Trade P&L   : ₹730.00 (+0.40%)
+Total P&L   : ₹-2,764.50 (-0.17%)
+Closed      : 13
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ADANITOTALGAS.NS
+Entry       : ₹560.55 @ 2026-11-23 09:30:03.272143+05:30
+Exit        : ₹559.85 @ 2026-11-23 09:55:04.721844+05:30
+Qty         : 400
+Trade P&L   : ₹280.00 (+0.12%)
+Total P&L   : ₹-2,484.50 (-0.13%)
+Closed      : 14
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : FEDERALBNK.NS
+Entry       : ₹368.30 @ 2026-11-23 09:45:04.058028+05:30
+Exit        : ₹367.45 @ 2026-11-23 10:00:05.617666+05:30
+Qty         : 400
+Trade P&L   : ₹-340.00 (-0.23%)
+Total P&L   : ₹-2,824.50 (-0.14%)
+Closed      : 15
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : SBICARD.NS
+Entry       : ₹575.00 @ 2026-11-23 09:45:02.335621+05:30
+Exit        : ₹574.40 @ 2026-11-23 10:05:10.467302+05:30
+Qty         : 400
+Trade P&L   : ₹-240.00 (-0.10%)
+Total P&L   : ₹-3,064.50 (-0.14%)
+Closed      : 16
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : SIEMENS.NS
+Entry       : ₹3603.50 @ 2026-11-23 09:45:03.325591+05:30
+Exit        : ₹3608.50 @ 2026-11-23 10:05:11.314223+05:30
+Qty         : 25
+Trade P&L   : ₹125.00 (+0.14%)
+Total P&L   : ₹-2,939.50 (-0.13%)
+Closed      : 17
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : HEROMOTOCO.NS
+Entry       : ₹5518.00 @ 2026-11-23 09:45:05.961985+05:30
+Exit        : ₹5533.00 @ 2026-11-23 10:10:11.738118+05:30
+Qty         : 25
+Trade P&L   : ₹375.00 (+0.27%)
+Total P&L   : ₹-2,564.50 (-0.10%)
+Closed      : 18
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : NMDC.NS
+Entry       : ₹67.98 @ 2026-11-23 09:30:05.062113+05:30
+Exit        : ₹67.49 @ 2026-11-23 10:16:22.582216+05:30
+Qty         : 400
+Trade P&L   : ₹196.00 (+0.72%)
+Total P&L   : ₹-2,368.50 (-0.09%)
+Closed      : 19
+
+ENTRY [BUY]
+Symbol      : KOTAKBANK.NS
+Candle Time : 2026-11-23 11:00:00+05:30
+Signal Time : 2026-11-23 11:15:00.140963+05:30
+Signal LTP  : ₹508.75
+Qty         : 400
+Value       : ₹203,500.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : ASIANPAINT.NS
+Candle Time : 2026-11-23 11:00:00+05:30
+Signal Time : 2026-11-23 11:15:06.637287+05:30
+Signal LTP  : ₹2586.20
+Qty         : 100
+Value       : ₹258,620.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : KOTAKBANK.NS
+Entry       : ₹508.75 @ 2026-11-23 11:15:00.140963+05:30
+Exit        : ₹507.70 @ 2026-11-23 11:20:03.286951+05:30
+Qty         : 400
+Trade P&L   : ₹-420.00 (-0.21%)
+Total P&L   : ₹-2,788.50 (-0.10%)
+Closed      : 20
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : ASIANPAINT.NS
+Entry       : ₹2586.20 @ 2026-11-23 11:15:06.637287+05:30
+Exit        : ₹2590.60 @ 2026-11-23 11:35:01.687380+05:30
+Qty         : 100
+Trade P&L   : ₹440.00 (+0.17%)
+Total P&L   : ₹-2,348.50 (-0.08%)
+Closed      : 21
+

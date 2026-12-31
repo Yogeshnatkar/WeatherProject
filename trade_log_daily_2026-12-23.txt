@@ -1,0 +1,168 @@
+ENTRY [SELL]
+Symbol      : SRF.NS
+Entry Time  : 2026-12-23 09:15:00+05:30
+Entry Price : 2546.90
+Qty         : 100
+Value       : 254,690.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : WIPRO.NS
+Entry Time  : 2026-12-23 09:15:00+05:30
+Entry Price : 188.67
+Qty         : 400
+Value       : 75,468.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : INFY.NS
+Entry Time  : 2026-12-23 09:15:00+05:30
+Entry Price : 1108.00
+Qty         : 100
+Value       : 110,800.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TECHM.NS
+Entry Time  : 2026-12-23 09:15:00+05:30
+Entry Price : 927.45
+Qty         : 400
+Value       : 370,980.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUPREMEIND.NS
+Entry Time  : 2026-12-23 09:15:00+05:30
+Entry Price : 2927.70
+Qty         : 100
+Value       : 292,770.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BAJAJ-AUTO.NS
+Entry Time  : 2026-12-23 09:15:00+05:30
+Entry Price : 10308.00
+Qty         : 50
+Value       : 515,400.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RELIANCE.NS
+Entry Time  : 2026-12-23 09:15:00+05:30
+Entry Price : 1231.00
+Qty         : 100
+Value       : 123,100.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ULTRACEMCO.NS
+Entry Time  : 2026-12-23 09:15:00+05:30
+Entry Price : 11794.00
+Qty         : 50
+Value       : 589,700.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NAVINFLUOR.NS
+Entry Time  : 2026-12-23 09:15:00+05:30
+Entry Price : 11592.00
+Qty         : 50
+Value       : 579,600.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MPHASIS.NS
+Entry Time  : 2026-12-23 09:15:00+05:30
+Entry Price : 2375.70
+Qty         : 100
+Value       : 237,570.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BOSCHLTD.NS
+Entry Time  : 2026-12-23 09:30:00+05:30
+Entry Price : 2850.00
+Qty         : 100
+Value       : 285,000.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SONACOMS.NS
+Entry Time  : 2026-12-23 09:30:00+05:30
+Entry Price : 970.65
+Qty         : 400
+Value       : 388,260.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HINDPETRO.NS
+Entry Time  : 2026-12-23 09:30:00+05:30
+Entry Price : 392.65
+Qty         : 400
+Value       : 157,060.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : JUBLFOOD.NS
+Entry Time  : 2026-12-23 09:45:00+05:30
+Entry Price : 419.35
+Qty         : 400
+Value       : 167,740.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DLF.NS
+Entry Time  : 2026-12-23 09:45:00+05:30
+Entry Price : 783.25
+Qty         : 400
+Value       : 313,300.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : UCOBANK.NS
+Entry Time  : 2026-12-23 09:45:00+05:30
+Entry Price : 22.63
+Qty         : 400
+Value       : 9,052.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : PFC.NS
+Entry Time  : 2026-12-23 10:00:00+05:30
+Entry Price : 306.65
+Qty         : 400
+Value       : 122,660.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ASTRAL.NS
+Entry Time  : 2026-12-23 10:45:00+05:30
+Entry Price : 1170.60
+Qty         : 100
+Value       : 117,060.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : LUPIN.NS
+Entry Time  : 2026-12-23 11:00:00+05:30
+Entry Price : 2145.60
+Qty         : 100
+Value       : 214,560.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HINDZINC.NS
+Entry Time  : 2026-12-23 11:00:00+05:30
+Entry Price : 527.95
+Qty         : 400
+Value       : 211,180.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : PAGEIND.NS
+Entry Time  : 2026-12-23 11:45:00+05:30
+Entry Price : 29825.00
+Qty         : 50
+Value       : 1,491,250.00
+Daily Strategy : True
+

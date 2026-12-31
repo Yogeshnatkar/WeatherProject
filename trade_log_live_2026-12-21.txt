@@ -1,0 +1,162 @@
+ENTRY [SELL]
+Symbol      : SAIL.NS
+Candle Time : 2026-12-21 09:15:00+05:30
+Signal Time : 2026-12-21 09:30:00.221284+05:30
+Signal LTP  : ₹154.86
+Qty         : 400
+Value       : ₹61,944.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : GAIL.NS
+Candle Time : 2026-12-21 09:15:00+05:30
+Signal Time : 2026-12-21 09:30:00.937245+05:30
+Signal LTP  : ₹187.18
+Qty         : 400
+Value       : ₹74,872.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : HINDUNILVR.NS
+Candle Time : 2026-12-21 09:15:00+05:30
+Signal Time : 2026-12-21 09:30:04.657571+05:30
+Signal LTP  : ₹2161.40
+Qty         : 100
+Value       : ₹216,140.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : RITES.NS
+Candle Time : 2026-12-21 09:15:00+05:30
+Signal Time : 2026-12-21 09:30:04.657528+05:30
+Signal LTP  : ₹177.52
+Qty         : 400
+Value       : ₹71,008.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : BHEL.NS
+Candle Time : 2026-12-21 09:15:00+05:30
+Signal Time : 2026-12-21 09:30:06.810558+05:30
+Signal LTP  : ₹457.75
+Qty         : 400
+Value       : ₹183,100.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : GODREJCP.NS
+Candle Time : 2026-12-21 09:15:00+05:30
+Signal Time : 2026-12-21 09:30:07.170035+05:30
+Signal LTP  : ₹870.75
+Qty         : 400
+Value       : ₹348,300.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ULTRACEMCO.NS
+Candle Time : 2026-12-21 09:15:00+05:30
+Signal Time : 2026-12-21 09:30:07.449766+05:30
+Signal LTP  : ₹11919.00
+Qty         : 25
+Value       : ₹297,975.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : GAIL.NS
+Entry       : ₹187.18 @ 2026-12-21 09:30:00.937245+05:30
+Exit        : ₹187.23 @ 2026-12-21 09:35:24.703613+05:30
+Qty         : 400
+Trade P&L   : ₹-20.00 (-0.03%)
+Total P&L   : ₹-20.00 (-0.03%)
+Closed      : 1
+
+EXIT [SELL] (MAX LOSS SL)
+Symbol      : GODREJCP.NS
+Entry       : ₹870.75 @ 2026-12-21 09:30:07.170035+05:30
+Exit        : ₹874.25 @ 2026-12-21 09:37:16.264821+05:30
+Qty         : 400
+Trade P&L   : ₹-1,400.00 (-0.40%)
+Total P&L   : ₹-1,420.00 (-0.34%)
+Closed      : 2
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : BHEL.NS
+Entry       : ₹457.75 @ 2026-12-21 09:30:06.810558+05:30
+Exit        : ₹454.60 @ 2026-12-21 09:39:31.207589+05:30
+Qty         : 400
+Trade P&L   : ₹-1,260.00 (-0.69%)
+Total P&L   : ₹-2,680.00 (-0.44%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : RITES.NS
+Entry       : ₹177.52 @ 2026-12-21 09:30:04.657528+05:30
+Exit        : ₹177.77 @ 2026-12-21 09:41:00.340315+05:30
+Qty         : 400
+Trade P&L   : ₹-100.00 (-0.14%)
+Total P&L   : ₹-2,780.00 (-0.41%)
+Closed      : 4
+
+ENTRY [BUY]
+Symbol      : APOLLOHOSP.NS
+Candle Time : 2026-12-21 09:30:00+05:30
+Signal Time : 2026-12-21 09:45:01.034756+05:30
+Signal LTP  : ₹9588.50
+Qty         : 25
+Value       : ₹239,712.50
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : HINDUNILVR.NS
+Entry       : ₹2161.40 @ 2026-12-21 09:30:04.657571+05:30
+Exit        : ₹2164.70 @ 2026-12-21 09:45:04.560397+05:30
+Qty         : 100
+Trade P&L   : ₹-330.00 (-0.15%)
+Total P&L   : ₹-3,110.00 (-0.35%)
+Closed      : 5
+
+ENTRY [BUY]
+Symbol      : TORNTPHARM.NS
+Candle Time : 2026-12-21 09:30:00+05:30
+Signal Time : 2026-12-21 09:45:13.901234+05:30
+Signal LTP  : ₹5186.50
+Qty         : 25
+Value       : ₹129,662.50
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ULTRACEMCO.NS
+Entry       : ₹11919.00 @ 2026-12-21 09:30:07.449766+05:30
+Exit        : ₹11890.00 @ 2026-12-21 09:50:00.685256+05:30
+Qty         : 25
+Trade P&L   : ₹725.00 (+0.24%)
+Total P&L   : ₹-2,385.00 (-0.20%)
+Closed      : 6
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SAIL.NS
+Entry       : ₹154.86 @ 2026-12-21 09:30:00.221284+05:30
+Exit        : ₹154.36 @ 2026-12-21 09:55:06.483811+05:30
+Qty         : 400
+Trade P&L   : ₹200.00 (+0.32%)
+Total P&L   : ₹-2,185.00 (-0.17%)
+Closed      : 7
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : APOLLOHOSP.NS
+Entry       : ₹9588.50 @ 2026-12-21 09:45:01.034756+05:30
+Exit        : ₹9580.00 @ 2026-12-21 10:00:01.774273+05:30
+Qty         : 25
+Trade P&L   : ₹-212.50 (-0.09%)
+Total P&L   : ₹-2,397.50 (-0.16%)
+Closed      : 8
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : TORNTPHARM.NS
+Entry       : ₹5186.50 @ 2026-12-21 09:45:13.901234+05:30
+Exit        : ₹5190.00 @ 2026-12-21 10:00:06.184222+05:30
+Qty         : 25
+Trade P&L   : ₹87.50 (+0.07%)
+Total P&L   : ₹-2,310.00 (-0.14%)
+Closed      : 9
+

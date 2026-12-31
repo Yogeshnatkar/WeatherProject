@@ -1,0 +1,234 @@
+ENTRY [BUY]
+Symbol      : MCX.NS
+Candle Time : 2026-11-17 09:15:00+05:30
+Signal Time : 2026-11-17 09:15:33.909848+05:30
+Signal LTP  : ₹3697.20
+Qty         : 25
+Value       : ₹92,430.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : NAVINFLUOR.NS
+Candle Time : 2026-11-17 09:15:00+05:30
+Signal Time : 2026-11-17 09:21:07.259546+05:30
+Signal LTP  : ₹9921.50
+Qty         : 25
+Value       : ₹248,037.50
+Mode        : PAPER
+
+EXIT [BUY] (5m RULE)
+Symbol      : MCX.NS
+Entry       : ₹3697.20 @ 2026-11-17 09:15:33.909848+05:30
+Exit        : ₹3706.30 @ 2026-11-17 09:30:02.683546+05:30
+Qty         : 25
+Trade P&L   : ₹227.50 (+0.25%)
+Total P&L   : ₹227.50 (+0.25%)
+Closed      : 1
+
+EXIT [BUY] (5m RULE)
+Symbol      : NAVINFLUOR.NS
+Entry       : ₹9921.50 @ 2026-11-17 09:21:07.259546+05:30
+Exit        : ₹9899.00 @ 2026-11-17 09:30:03.463775+05:30
+Qty         : 25
+Trade P&L   : ₹-562.50 (-0.23%)
+Total P&L   : ₹-335.00 (-0.10%)
+Closed      : 2
+
+ENTRY [SELL]
+Symbol      : RVNL.NS
+Candle Time : 2026-11-17 09:30:00+05:30
+Signal Time : 2026-11-17 09:34:29.525016+05:30
+Signal LTP  : ₹197.43
+Qty         : 400
+Value       : ₹78,972.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ADANIENT.NS
+Candle Time : 2026-11-17 09:30:00+05:30
+Signal Time : 2026-11-17 09:36:32.591369+05:30
+Signal LTP  : ₹2686.00
+Qty         : 100
+Value       : ₹268,600.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ASTRAL.NS
+Candle Time : 2026-11-17 09:30:00+05:30
+Signal Time : 2026-11-17 09:37:09.228627+05:30
+Signal LTP  : ₹1259.70
+Qty         : 100
+Value       : ₹125,970.00
+Mode        : PAPER
+
+EXIT [SELL] (5m RULE)
+Symbol      : ADANIENT.NS
+Entry       : ₹2686.00 @ 2026-11-17 09:36:32.591369+05:30
+Exit        : ₹2694.40 @ 2026-11-17 09:40:00.760498+05:30
+Qty         : 100
+Trade P&L   : ₹-840.00 (-0.31%)
+Total P&L   : ₹-1,175.00 (-0.19%)
+Closed      : 3
+
+EXIT [SELL] (5m RULE)
+Symbol      : ASTRAL.NS
+Entry       : ₹1259.70 @ 2026-11-17 09:37:09.228627+05:30
+Exit        : ₹1263.20 @ 2026-11-17 09:40:01.226751+05:30
+Qty         : 100
+Trade P&L   : ₹-350.00 (-0.28%)
+Total P&L   : ₹-1,525.00 (-0.21%)
+Closed      : 4
+
+EXIT [SELL] (5m RULE)
+Symbol      : RVNL.NS
+Entry       : ₹197.43 @ 2026-11-17 09:34:29.525016+05:30
+Exit        : ₹198.11 @ 2026-11-17 09:40:09.854053+05:30
+Qty         : 400
+Trade P&L   : ₹-272.00 (-0.34%)
+Total P&L   : ₹-1,797.00 (-0.22%)
+Closed      : 5
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Candle Time : 2026-11-17 09:30:00+05:30
+Signal Time : 2026-11-17 09:40:47.193724+05:30
+Signal LTP  : ₹37.58
+Qty         : 400
+Value       : ₹15,032.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : KPITTECH.NS
+Candle Time : 2026-11-17 09:30:00+05:30
+Signal Time : 2026-11-17 09:42:14.704106+05:30
+Signal LTP  : ₹539.65
+Qty         : 400
+Value       : ₹215,860.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ATUL.NS
+Candle Time : 2026-11-17 09:30:00+05:30
+Signal Time : 2026-11-17 09:43:52.877340+05:30
+Signal LTP  : ₹5127.50
+Qty         : 25
+Value       : ₹128,187.50
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : BHARATFORG.NS
+Candle Time : 2026-11-17 09:45:00+05:30
+Signal Time : 2026-11-17 09:52:04.119805+05:30
+Signal LTP  : ₹1721.20
+Qty         : 100
+Value       : ₹172,120.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : RITES.NS
+Candle Time : 2026-11-17 09:45:00+05:30
+Signal Time : 2026-11-17 09:52:32.031936+05:30
+Signal LTP  : ₹193.61
+Qty         : 400
+Value       : ₹77,444.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : IRCTC.NS
+Candle Time : 2026-11-17 09:45:00+05:30
+Signal Time : 2026-11-17 09:52:34.717742+05:30
+Signal LTP  : ₹453.85
+Qty         : 400
+Value       : ₹181,540.00
+Mode        : PAPER
+
+EXIT [SELL] (5m RULE)
+Symbol      : KPITTECH.NS
+Entry       : ₹539.65 @ 2026-11-17 09:42:14.704106+05:30
+Exit        : ₹541.45 @ 2026-11-17 09:55:07.674346+05:30
+Qty         : 400
+Trade P&L   : ₹-720.00 (-0.33%)
+Total P&L   : ₹-2,517.00 (-0.24%)
+Closed      : 6
+
+EXIT [SELL] (5m RULE)
+Symbol      : IRCTC.NS
+Entry       : ₹453.85 @ 2026-11-17 09:52:34.717742+05:30
+Exit        : ₹454.15 @ 2026-11-17 10:05:01.497003+05:30
+Qty         : 400
+Trade P&L   : ₹-120.00 (-0.07%)
+Total P&L   : ₹-2,637.00 (-0.22%)
+Closed      : 7
+
+EXIT [SELL] (5m RULE)
+Symbol      : ATUL.NS
+Entry       : ₹5127.50 @ 2026-11-17 09:43:52.877340+05:30
+Exit        : ₹5111.00 @ 2026-11-17 10:05:10.059454+05:30
+Qty         : 25
+Trade P&L   : ₹412.50 (+0.32%)
+Total P&L   : ₹-2,224.50 (-0.17%)
+Closed      : 8
+
+EXIT [SELL] (5m RULE)
+Symbol      : SUZLON.NS
+Entry       : ₹37.58 @ 2026-11-17 09:40:47.193724+05:30
+Exit        : ₹37.64 @ 2026-11-17 10:15:38.894157+05:30
+Qty         : 400
+Trade P&L   : ₹-24.00 (-0.16%)
+Total P&L   : ₹-2,248.50 (-0.17%)
+Closed      : 9
+
+EXIT [SELL] (5m RULE)
+Symbol      : BHARATFORG.NS
+Entry       : ₹1721.20 @ 2026-11-17 09:52:04.119805+05:30
+Exit        : ₹1726.40 @ 2026-11-17 10:15:41.031309+05:30
+Qty         : 100
+Trade P&L   : ₹-520.00 (-0.30%)
+Total P&L   : ₹-2,768.50 (-0.18%)
+Closed      : 10
+
+EXIT [SELL] (5m RULE)
+Symbol      : RITES.NS
+Entry       : ₹193.61 @ 2026-11-17 09:52:32.031936+05:30
+Exit        : ₹194.09 @ 2026-11-17 10:15:41.136929+05:30
+Qty         : 400
+Trade P&L   : ₹-192.00 (-0.25%)
+Total P&L   : ₹-2,960.50 (-0.18%)
+Closed      : 11
+
+ENTRY [SELL]
+Symbol      : KPITTECH.NS
+Candle Time : 2026-11-17 11:00:00+05:30
+Signal Time : 2026-11-17 11:14:22.265074+05:30
+Signal LTP  : ₹542.10
+Qty         : 400
+Value       : ₹216,840.00
+Mode        : PAPER
+
+EXIT [SELL] (5m RULE)
+Symbol      : KPITTECH.NS
+Entry       : ₹542.10 @ 2026-11-17 11:14:22.265074+05:30
+Exit        : ₹542.55 @ 2026-11-17 11:20:17.296837+05:30
+Qty         : 400
+Trade P&L   : ₹-180.00 (-0.08%)
+Total P&L   : ₹-3,140.50 (-0.17%)
+Closed      : 12
+
+ENTRY [BUY]
+Symbol      : POONAWALLA.NS
+Candle Time : 2026-11-17 13:45:00+05:30
+Signal Time : 2026-11-17 13:54:12.323458+05:30
+Signal LTP  : ₹488.10
+Qty         : 400
+Value       : ₹195,240.00
+Mode        : PAPER
+
+EXIT [BUY] (5m RULE)
+Symbol      : POONAWALLA.NS
+Entry       : ₹488.10 @ 2026-11-17 13:54:12.323458+05:30
+Exit        : ₹487.50 @ 2026-11-17 14:00:04.503721+05:30
+Qty         : 400
+Trade P&L   : ₹-240.00 (-0.12%)
+Total P&L   : ₹-3,380.50 (-0.17%)
+Closed      : 13
+

@@ -1,0 +1,96 @@
+ENTRY [SELL]
+Symbol      : MPHASIS.NS
+Entry Time  : 2026-11-16 09:15:00+05:30
+Entry Price : 2440.00
+Qty         : 100
+Value       : 244,000.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : MANKIND.NS
+Entry Time  : 2026-11-16 09:15:00+05:30
+Entry Price : 2663.50
+Qty         : 100
+Value       : 266,350.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HCLTECH.NS
+Entry Time  : 2026-11-16 09:15:00+05:30
+Entry Price : 1382.10
+Qty         : 100
+Value       : 138,210.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : UCOBANK.NS
+Entry Time  : 2026-11-16 09:15:00+05:30
+Entry Price : 25.09
+Qty         : 400
+Value       : 10,036.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BANKBARODA.NS
+Entry Time  : 2026-11-16 09:45:00+05:30
+Entry Price : 273.05
+Qty         : 400
+Value       : 109,220.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : CDSL.NS
+Entry Time  : 2026-11-16 09:45:00+05:30
+Entry Price : 1441.00
+Qty         : 100
+Value       : 144,100.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BANKBARODA.NS
+Entry Time  : 2026-11-16 09:45:00+05:30
+Entry Price : 273.72
+Qty         : 400
+Value       : 109,488.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : MANKIND.NS
+Entry Time  : 2026-11-16 09:15:00+05:30
+Entry Price : 2661.00
+Qty         : 100
+Value       : 266,100.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HCLTECH.NS
+Entry Time  : 2026-11-16 09:15:00+05:30
+Entry Price : 1380.70
+Qty         : 100
+Value       : 138,070.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MPHASIS.NS
+Entry Time  : 2026-11-16 09:15:00+05:30
+Entry Price : 2424.10
+Qty         : 100
+Value       : 242,410.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HCLTECH.NS
+Entry Time  : 2026-11-16 09:15:00+05:30
+Entry Price : 1380.70
+Qty         : 100
+Value       : 138,070.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BANKBARODA.NS
+Entry Time  : 2026-11-16 09:45:00+05:30
+Entry Price : 273.72
+Qty         : 400
+Value       : 109,488.00
+Daily Strategy : True
+

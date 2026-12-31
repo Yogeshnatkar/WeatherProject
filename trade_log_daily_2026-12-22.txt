@@ -1,0 +1,208 @@
+ENTRY [SELL]
+Symbol      : ADANIPORTS.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 1818.50
+Qty         : 100
+Value       : 181,850.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : CHOLAFIN.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 1730.80
+Qty         : 100
+Value       : 173,080.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DEEPAKNTR.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 1610.10
+Qty         : 100
+Value       : 161,010.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ABBOTINDIA.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 26635.00
+Qty         : 50
+Value       : 1,331,750.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BANDHANBNK.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 150.85
+Qty         : 400
+Value       : 60,340.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MPHASIS.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 2386.00
+Qty         : 100
+Value       : 238,600.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TATACONSUM.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 1143.50
+Qty         : 100
+Value       : 114,350.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ANGELONE.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 400.90
+Qty         : 400
+Value       : 160,360.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BAJFINANCE.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 1087.20
+Qty         : 100
+Value       : 108,720.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DLF.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 779.85
+Qty         : 400
+Value       : 311,940.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : INDIGO.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 5507.00
+Qty         : 50
+Value       : 275,350.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NAUKRI.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 1228.90
+Qty         : 100
+Value       : 122,890.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : WIPRO.NS
+Entry Time  : 2026-12-22 09:15:00+05:30
+Entry Price : 188.02
+Qty         : 400
+Value       : 75,208.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : OFSS.NS
+Entry Time  : 2026-12-22 09:30:00+05:30
+Entry Price : 9465.00
+Qty         : 50
+Value       : 473,250.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : VOLTAS.NS
+Entry Time  : 2026-12-22 09:30:00+05:30
+Entry Price : 1184.50
+Qty         : 100
+Value       : 118,450.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : LODHA.NS
+Entry Time  : 2026-12-22 10:15:00+05:30
+Entry Price : 1242.90
+Qty         : 100
+Value       : 124,290.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : YESBANK.NS
+Entry Time  : 2026-12-22 10:30:00+05:30
+Entry Price : 18.18
+Qty         : 400
+Value       : 7,272.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : JSWSTEEL.NS
+Entry Time  : 2026-12-22 11:00:00+05:30
+Entry Price : 1309.30
+Qty         : 100
+Value       : 130,930.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : JINDALSTEL.NS
+Entry Time  : 2026-12-22 11:00:00+05:30
+Entry Price : 1100.80
+Qty         : 100
+Value       : 110,080.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NHPC.NS
+Entry Time  : 2026-12-22 11:45:00+05:30
+Entry Price : 76.15
+Qty         : 400
+Value       : 30,460.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ICICIGI.NS
+Entry Time  : 2026-12-22 11:45:00+05:30
+Entry Price : 1651.70
+Qty         : 100
+Value       : 165,170.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIPOWER.NS
+Entry Time  : 2026-12-22 14:00:00+05:30
+Entry Price : 187.13
+Qty         : 400
+Value       : 74,852.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HUDCO.NS
+Entry Time  : 2026-12-22 14:30:00+05:30
+Entry Price : 148.81
+Qty         : 400
+Value       : 59,524.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TORNTPHARM.NS
+Entry Time  : 2026-12-22 14:45:00+05:30
+Entry Price : 5079.00
+Qty         : 50
+Value       : 253,950.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BAJAJHLDNG.NS
+Entry Time  : 2026-12-22 15:15:00+05:30
+Entry Price : 11495.00
+Qty         : 50
+Value       : 574,750.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IPCALAB.NS
+Entry Time  : 2026-12-22 15:15:00+05:30
+Entry Price : 1803.00
+Qty         : 100
+Value       : 180,300.00
+Daily Strategy : True
+

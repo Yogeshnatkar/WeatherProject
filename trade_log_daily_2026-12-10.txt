@@ -1,0 +1,72 @@
+ENTRY [BUY]
+Symbol      : IRCON.NS
+Entry Time  : 2026-12-10 09:15:00+05:30
+Entry Price : 108.40
+Qty         : 400
+Value       : 43,360.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : RVNL.NS
+Entry Time  : 2026-12-10 09:15:00+05:30
+Entry Price : 189.55
+Qty         : 400
+Value       : 75,820.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : INDHOTEL.NS
+Entry Time  : 2026-12-10 09:15:00+05:30
+Entry Price : 925.30
+Qty         : 400
+Value       : 370,120.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BEL.NS
+Entry Time  : 2026-12-10 09:15:00+05:30
+Entry Price : 415.95
+Qty         : 400
+Value       : 166,380.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RELIANCE.NS
+Entry Time  : 2026-12-10 09:15:00+05:30
+Entry Price : 1317.70
+Qty         : 100
+Value       : 131,770.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANITOTALGAS.NS
+Entry Time  : 2026-12-10 09:30:00+05:30
+Entry Price : 544.90
+Qty         : 400
+Value       : 217,960.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : PNBHOUSING.NS
+Entry Time  : 2026-12-10 09:30:00+05:30
+Entry Price : 1135.70
+Qty         : 100
+Value       : 113,570.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIENSOL.NS
+Entry Time  : 2026-12-10 09:30:00+05:30
+Entry Price : 1308.10
+Qty         : 100
+Value       : 130,810.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : CROMPTON.NS
+Entry Time  : 2026-12-10 12:15:00+05:30
+Entry Price : 195.90
+Qty         : 400
+Value       : 78,360.00
+Daily Strategy : True
+

@@ -1,0 +1,120 @@
+ENTRY [SELL]
+Symbol      : NLCINDIA.NS
+Entry Time  : 2026-11-25 09:15:00+05:30
+Entry Price : 226.78
+Qty         : 400
+Value       : 90,712.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MCX.NS
+Entry Time  : 2026-11-25 09:15:00+05:30
+Entry Price : 3526.30
+Qty         : 50
+Value       : 176,315.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NMDC.NS
+Entry Time  : 2026-11-25 09:15:00+05:30
+Entry Price : 66.95
+Qty         : 400
+Value       : 26,780.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : AARTIIND.NS
+Entry Time  : 2026-11-25 09:15:00+05:30
+Entry Price : 447.50
+Qty         : 400
+Value       : 179,000.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : INDUSTOWER.NS
+Entry Time  : 2026-11-25 09:15:00+05:30
+Entry Price : 383.40
+Qty         : 400
+Value       : 153,360.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DRREDDY.NS
+Entry Time  : 2026-11-25 09:15:00+05:30
+Entry Price : 1377.70
+Qty         : 100
+Value       : 137,770.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : POWERGRID.NS
+Entry Time  : 2026-11-25 09:15:00+05:30
+Entry Price : 264.20
+Qty         : 400
+Value       : 105,680.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SJVN.NS
+Entry Time  : 2026-11-25 09:30:00+05:30
+Entry Price : 55.49
+Qty         : 400
+Value       : 22,196.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : DLF.NS
+Entry Time  : 2026-11-25 09:30:00+05:30
+Entry Price : 791.20
+Qty         : 400
+Value       : 316,480.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ANGELONE.NS
+Entry Time  : 2026-11-25 09:30:00+05:30
+Entry Price : 340.45
+Qty         : 400
+Value       : 136,180.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : SIEMENS.NS
+Entry Time  : 2026-11-25 10:00:00+05:30
+Entry Price : 3587.30
+Qty         : 50
+Value       : 179,365.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : MPHASIS.NS
+Entry Time  : 2026-11-25 10:00:00+05:30
+Entry Price : 2483.80
+Qty         : 100
+Value       : 248,380.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RVNL.NS
+Entry Time  : 2026-11-25 10:45:00+05:30
+Entry Price : 189.34
+Qty         : 400
+Value       : 75,736.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ASTRAL.NS
+Entry Time  : 2026-11-25 11:00:00+05:30
+Entry Price : 1241.00
+Qty         : 100
+Value       : 124,100.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : LTTS.NS
+Entry Time  : 2026-11-25 15:15:00+05:30
+Entry Price : 4209.00
+Qty         : 50
+Value       : 210,450.00
+Daily Strategy : True
+

@@ -1,0 +1,252 @@
+ENTRY [SELL]
+Symbol      : TECHM.NS
+Candle Time : 2026-12-23 09:15:00+05:30
+Signal Time : 2026-12-23 09:30:01.331213+05:30
+Signal LTP  : ₹930.60
+Qty         : 400
+Value       : ₹372,240.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : WIPRO.NS
+Candle Time : 2026-12-23 09:15:00+05:30
+Signal Time : 2026-12-23 09:30:06.145768+05:30
+Signal LTP  : ₹187.90
+Qty         : 400
+Value       : ₹75,160.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SRF.NS
+Candle Time : 2026-12-23 09:15:00+05:30
+Signal Time : 2026-12-23 09:30:06.997170+05:30
+Signal LTP  : ₹2511.20
+Qty         : 100
+Value       : ₹251,120.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : INFY.NS
+Candle Time : 2026-12-23 09:15:00+05:30
+Signal Time : 2026-12-23 09:30:08.741686+05:30
+Signal LTP  : ₹1112.10
+Qty         : 100
+Value       : ₹111,210.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : MPHASIS.NS
+Candle Time : 2026-12-23 09:15:00+05:30
+Signal Time : 2026-12-23 09:30:13.853609+05:30
+Signal LTP  : ₹2376.60
+Qty         : 100
+Value       : ₹237,660.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SUPREMEIND.NS
+Candle Time : 2026-12-23 09:15:00+05:30
+Signal Time : 2026-12-23 09:30:16.924688+05:30
+Signal LTP  : ₹2928.30
+Qty         : 100
+Value       : ₹292,830.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : MPHASIS.NS
+Entry       : ₹2376.60 @ 2026-12-23 09:30:13.853609+05:30
+Exit        : ₹2380.70 @ 2026-12-23 09:40:01.340221+05:30
+Qty         : 100
+Trade P&L   : ₹-410.00 (-0.17%)
+Total P&L   : ₹-410.00 (-0.17%)
+Closed      : 1
+
+EXIT [SELL] (MAX LOSS SL)
+Symbol      : TECHM.NS
+Entry       : ₹930.60 @ 2026-12-23 09:30:01.331213+05:30
+Exit        : ₹934.85 @ 2026-12-23 09:42:35.031313+05:30
+Qty         : 400
+Trade P&L   : ₹-1,700.00 (-0.46%)
+Total P&L   : ₹-2,110.00 (-0.35%)
+Closed      : 2
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SUPREMEIND.NS
+Entry       : ₹2928.30 @ 2026-12-23 09:30:16.924688+05:30
+Exit        : ₹2921.80 @ 2026-12-23 09:45:03.832099+05:30
+Qty         : 100
+Trade P&L   : ₹650.00 (+0.22%)
+Total P&L   : ₹-1,460.00 (-0.16%)
+Closed      : 3
+
+ENTRY [SELL]
+Symbol      : SONACOMS.NS
+Candle Time : 2026-12-23 09:30:00+05:30
+Signal Time : 2026-12-23 09:45:04.331926+05:30
+Signal LTP  : ₹970.75
+Qty         : 400
+Value       : ₹388,300.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : INFY.NS
+Entry       : ₹1112.10 @ 2026-12-23 09:30:08.741686+05:30
+Exit        : ₹1111.70 @ 2026-12-23 09:45:10.495268+05:30
+Qty         : 100
+Trade P&L   : ₹40.00 (+0.04%)
+Total P&L   : ₹-1,420.00 (-0.14%)
+Closed      : 4
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SRF.NS
+Entry       : ₹2511.20 @ 2026-12-23 09:30:06.997170+05:30
+Exit        : ₹2509.50 @ 2026-12-23 09:45:11.308078+05:30
+Qty         : 100
+Trade P&L   : ₹170.00 (+0.07%)
+Total P&L   : ₹-1,250.00 (-0.10%)
+Closed      : 5
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : WIPRO.NS
+Entry       : ₹187.90 @ 2026-12-23 09:30:06.145768+05:30
+Exit        : ₹187.88 @ 2026-12-23 09:45:13.112103+05:30
+Qty         : 400
+Trade P&L   : ₹8.00 (+0.01%)
+Total P&L   : ₹-1,242.00 (-0.09%)
+Closed      : 6
+
+EXIT [SELL] (MAX LOSS SL)
+Symbol      : SONACOMS.NS
+Entry       : ₹970.75 @ 2026-12-23 09:45:04.331926+05:30
+Exit        : ₹973.85 @ 2026-12-23 09:58:24.833873+05:30
+Qty         : 400
+Trade P&L   : ₹-1,240.00 (-0.32%)
+Total P&L   : ₹-2,482.00 (-0.14%)
+Closed      : 7
+
+ENTRY [SELL]
+Symbol      : JUBLFOOD.NS
+Candle Time : 2026-12-23 09:45:00+05:30
+Signal Time : 2026-12-23 10:00:04.558969+05:30
+Signal LTP  : ₹417.40
+Qty         : 400
+Value       : ₹166,960.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : BANDHANBNK.NS
+Candle Time : 2026-12-23 09:45:00+05:30
+Signal Time : 2026-12-23 10:00:05.099752+05:30
+Signal LTP  : ₹151.49
+Qty         : 400
+Value       : ₹60,596.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : UCOBANK.NS
+Candle Time : 2026-12-23 09:45:00+05:30
+Signal Time : 2026-12-23 10:00:06.398174+05:30
+Signal LTP  : ₹22.62
+Qty         : 400
+Value       : ₹9,048.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : PFC.NS
+Candle Time : 2026-12-23 10:00:00+05:30
+Signal Time : 2026-12-23 10:15:04.378873+05:30
+Signal LTP  : ₹306.75
+Qty         : 400
+Value       : ₹122,700.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BANDHANBNK.NS
+Entry       : ₹151.49 @ 2026-12-23 10:00:05.099752+05:30
+Exit        : ₹151.49 @ 2026-12-23 10:15:10.125626+05:30
+Qty         : 400
+Trade P&L   : ₹0.00 (+0.00%)
+Total P&L   : ₹-2,482.00 (-0.14%)
+Closed      : 8
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : JUBLFOOD.NS
+Entry       : ₹417.40 @ 2026-12-23 10:00:04.558969+05:30
+Exit        : ₹416.40 @ 2026-12-23 10:15:16.707092+05:30
+Qty         : 400
+Trade P&L   : ₹400.00 (+0.24%)
+Total P&L   : ₹-2,082.00 (-0.11%)
+Closed      : 9
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : UCOBANK.NS
+Entry       : ₹22.62 @ 2026-12-23 10:00:06.398174+05:30
+Exit        : ₹22.60 @ 2026-12-23 10:20:03.393293+05:30
+Qty         : 400
+Trade P&L   : ₹8.00 (+0.09%)
+Total P&L   : ₹-2,074.00 (-0.11%)
+Closed      : 10
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : PFC.NS
+Entry       : ₹306.75 @ 2026-12-23 10:15:04.378873+05:30
+Exit        : ₹306.20 @ 2026-12-23 10:30:16.371368+05:30
+Qty         : 400
+Trade P&L   : ₹220.00 (+0.18%)
+Total P&L   : ₹-1,854.00 (-0.09%)
+Closed      : 11
+
+ENTRY [SELL]
+Symbol      : LUPIN.NS
+Candle Time : 2026-12-23 11:00:00+05:30
+Signal Time : 2026-12-23 11:15:00.877136+05:30
+Signal LTP  : ₹2145.60
+Qty         : 100
+Value       : ₹214,560.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : MFSL.NS
+Candle Time : 2026-12-23 11:00:00+05:30
+Signal Time : 2026-12-23 11:15:03.047383+05:30
+Signal LTP  : ₹1405.40
+Qty         : 100
+Value       : ₹140,540.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : MFSL.NS
+Entry       : ₹1405.40 @ 2026-12-23 11:15:03.047383+05:30
+Exit        : ₹1410.40 @ 2026-12-23 11:25:20.333617+05:30
+Qty         : 100
+Trade P&L   : ₹-500.00 (-0.36%)
+Total P&L   : ₹-2,354.00 (-0.11%)
+Closed      : 12
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : LUPIN.NS
+Entry       : ₹2145.60 @ 2026-12-23 11:15:00.877136+05:30
+Exit        : ₹2141.10 @ 2026-12-23 11:35:22.548385+05:30
+Qty         : 100
+Trade P&L   : ₹450.00 (+0.21%)
+Total P&L   : ₹-1,904.00 (-0.08%)
+Closed      : 13
+
+ENTRY [SELL]
+Symbol      : PAGEIND.NS
+Candle Time : 2026-12-23 11:45:00+05:30
+Signal Time : 2026-12-23 12:00:07.927915+05:30
+Signal LTP  : ₹29695.00
+Qty         : 25
+Value       : ₹742,375.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : PAGEIND.NS
+Entry       : ₹29695.00 @ 2026-12-23 12:00:07.927915+05:30
+Exit        : ₹29595.00 @ 2026-12-23 12:15:10.955745+05:30
+Qty         : 25
+Trade P&L   : ₹2,500.00 (+0.34%)
+Total P&L   : ₹596.00 (+0.02%)
+Closed      : 14
+

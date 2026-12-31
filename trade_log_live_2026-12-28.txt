@@ -1,0 +1,162 @@
+ENTRY [SELL]
+Symbol      : INFY.NS
+Candle Time : 2026-12-28 09:15:00+05:30
+Signal Time : 2026-12-28 09:30:06.636656+05:30
+Signal LTP  : ₹1085.30
+Qty         : 100
+Value       : ₹108,530.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : IPCALAB.NS
+Candle Time : 2026-12-28 09:15:00+05:30
+Signal Time : 2026-12-28 09:30:08.384852+05:30
+Signal LTP  : ₹1787.80
+Qty         : 100
+Value       : ₹178,780.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : SONACOMS.NS
+Candle Time : 2026-12-28 09:15:00+05:30
+Signal Time : 2026-12-28 09:30:08.497002+05:30
+Signal LTP  : ₹980.00
+Qty         : 400
+Value       : ₹392,000.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : INFY.NS
+Entry       : ₹1085.30 @ 2026-12-28 09:30:06.636656+05:30
+Exit        : ₹1085.90 @ 2026-12-28 09:40:00.934930+05:30
+Qty         : 100
+Trade P&L   : ₹-60.00 (-0.06%)
+Total P&L   : ₹-60.00 (-0.06%)
+Closed      : 1
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : SONACOMS.NS
+Entry       : ₹980.00 @ 2026-12-28 09:30:08.497002+05:30
+Exit        : ₹980.20 @ 2026-12-28 09:40:51.760568+05:30
+Qty         : 400
+Trade P&L   : ₹80.00 (+0.02%)
+Total P&L   : ₹20.00 (+0.00%)
+Closed      : 2
+
+EXIT [SELL] (MAX LOSS SL)
+Symbol      : IPCALAB.NS
+Entry       : ₹1787.80 @ 2026-12-28 09:30:08.384852+05:30
+Exit        : ₹1800.00 @ 2026-12-28 09:45:05.194715+05:30
+Qty         : 100
+Trade P&L   : ₹-1,220.00 (-0.68%)
+Total P&L   : ₹-1,200.00 (-0.18%)
+Closed      : 3
+
+ENTRY [SELL]
+Symbol      : ASIANPAINT.NS
+Candle Time : 2026-12-28 10:30:00+05:30
+Signal Time : 2026-12-28 10:45:15.319574+05:30
+Signal LTP  : ₹2480.40
+Qty         : 100
+Value       : ₹248,040.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ASIANPAINT.NS
+Entry       : ₹2480.40 @ 2026-12-28 10:45:15.319574+05:30
+Exit        : ₹2487.20 @ 2026-12-28 10:55:00.389799+05:30
+Qty         : 100
+Trade P&L   : ₹-680.00 (-0.27%)
+Total P&L   : ₹-1,880.00 (-0.20%)
+Closed      : 4
+
+ENTRY [SELL]
+Symbol      : VOLTAS.NS
+Candle Time : 2026-12-28 10:45:00+05:30
+Signal Time : 2026-12-28 11:00:00.885842+05:30
+Signal LTP  : ₹1139.70
+Qty         : 100
+Value       : ₹113,970.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : VOLTAS.NS
+Entry       : ₹1139.70 @ 2026-12-28 11:00:00.885842+05:30
+Exit        : ₹1139.00 @ 2026-12-28 11:15:06.030977+05:30
+Qty         : 100
+Trade P&L   : ₹70.00 (+0.06%)
+Total P&L   : ₹-1,810.00 (-0.17%)
+Closed      : 5
+
+ENTRY [SELL]
+Symbol      : BHARTIARTL.NS
+Candle Time : 2026-12-28 11:30:00+05:30
+Signal Time : 2026-12-28 11:45:02.954559+05:30
+Signal LTP  : ₹1951.50
+Qty         : 100
+Value       : ₹195,150.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : PAYTM.NS
+Candle Time : 2026-12-28 11:30:00+05:30
+Signal Time : 2026-12-28 11:45:03.106417+05:30
+Signal LTP  : ₹1626.40
+Qty         : 100
+Value       : ₹162,640.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : HDFCLIFE.NS
+Candle Time : 2026-12-28 11:30:00+05:30
+Signal Time : 2026-12-28 11:45:03.288255+05:30
+Signal LTP  : ₹586.15
+Qty         : 400
+Value       : ₹234,460.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : HDFCLIFE.NS
+Entry       : ₹586.15 @ 2026-12-28 11:45:03.288255+05:30
+Exit        : ₹586.60 @ 2026-12-28 12:00:05.761248+05:30
+Qty         : 400
+Trade P&L   : ₹-180.00 (-0.08%)
+Total P&L   : ₹-1,990.00 (-0.16%)
+Closed      : 6
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : PAYTM.NS
+Entry       : ₹1626.40 @ 2026-12-28 11:45:03.106417+05:30
+Exit        : ₹1616.30 @ 2026-12-28 12:16:03.122907+05:30
+Qty         : 100
+Trade P&L   : ₹1,010.00 (+0.62%)
+Total P&L   : ₹-980.00 (-0.07%)
+Closed      : 7
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BHARTIARTL.NS
+Entry       : ₹1951.50 @ 2026-12-28 11:45:02.954559+05:30
+Exit        : ₹1941.90 @ 2026-12-28 12:20:24.915035+05:30
+Qty         : 100
+Trade P&L   : ₹960.00 (+0.49%)
+Total P&L   : ₹-20.00 (-0.00%)
+Closed      : 8
+
+ENTRY [SELL]
+Symbol      : VEDL.NS
+Candle Time : 2026-12-28 12:30:00+05:30
+Signal Time : 2026-12-28 12:45:04.802031+05:30
+Signal LTP  : ₹221.86
+Qty         : 400
+Value       : ₹88,744.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : VEDL.NS
+Entry       : ₹221.86 @ 2026-12-28 12:45:04.802031+05:30
+Exit        : ₹221.69 @ 2026-12-28 13:06:22.403240+05:30
+Qty         : 400
+Trade P&L   : ₹68.00 (+0.08%)
+Total P&L   : ₹48.00 (+0.00%)
+Closed      : 9
+

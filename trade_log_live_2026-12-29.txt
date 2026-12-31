@@ -1,0 +1,144 @@
+ENTRY [SELL]
+Symbol      : POLYCAB.NS
+Candle Time : 2026-12-29 09:15:00+05:30
+Signal Time : 2026-12-29 09:30:00.784774+05:30
+Signal LTP  : ₹7097.50
+Qty         : 25
+Value       : ₹177,437.50
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : BSE.NS
+Candle Time : 2026-12-29 09:15:00+05:30
+Signal Time : 2026-12-29 09:30:03.104079+05:30
+Signal LTP  : ₹4187.70
+Qty         : 25
+Value       : ₹104,692.50
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : CANBK.NS
+Candle Time : 2026-12-29 09:15:00+05:30
+Signal Time : 2026-12-29 09:30:03.415093+05:30
+Signal LTP  : ₹122.58
+Qty         : 400
+Value       : ₹49,032.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : WIPRO.NS
+Candle Time : 2026-12-29 09:15:00+05:30
+Signal Time : 2026-12-29 09:30:05.170072+05:30
+Signal LTP  : ₹181.68
+Qty         : 400
+Value       : ₹72,672.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : COFORGE.NS
+Candle Time : 2026-12-29 09:15:00+05:30
+Signal Time : 2026-12-29 09:30:09.769778+05:30
+Signal LTP  : ₹2207.60
+Qty         : 100
+Value       : ₹220,760.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BSE.NS
+Entry       : ₹4187.70 @ 2026-12-29 09:30:03.104079+05:30
+Exit        : ₹4215.10 @ 2026-12-29 09:36:09.352166+05:30
+Qty         : 25
+Trade P&L   : ₹-685.00 (-0.65%)
+Total P&L   : ₹-685.00 (-0.65%)
+Closed      : 1
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : CANBK.NS
+Entry       : ₹122.58 @ 2026-12-29 09:30:03.415093+05:30
+Exit        : ₹122.83 @ 2026-12-29 09:40:03.456624+05:30
+Qty         : 400
+Trade P&L   : ₹-100.00 (-0.20%)
+Total P&L   : ₹-785.00 (-0.51%)
+Closed      : 2
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : COFORGE.NS
+Entry       : ₹2207.60 @ 2026-12-29 09:30:09.769778+05:30
+Exit        : ₹2213.80 @ 2026-12-29 09:40:17.572742+05:30
+Qty         : 100
+Trade P&L   : ₹-620.00 (-0.28%)
+Total P&L   : ₹-1,405.00 (-0.38%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : POLYCAB.NS
+Entry       : ₹7097.50 @ 2026-12-29 09:30:00.784774+05:30
+Exit        : ₹7106.00 @ 2026-12-29 09:45:09.258473+05:30
+Qty         : 25
+Trade P&L   : ₹-212.50 (-0.12%)
+Total P&L   : ₹-1,617.50 (-0.29%)
+Closed      : 4
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : WIPRO.NS
+Entry       : ₹181.68 @ 2026-12-29 09:30:05.170072+05:30
+Exit        : ₹182.20 @ 2026-12-29 09:49:38.662775+05:30
+Qty         : 400
+Trade P&L   : ₹-208.00 (-0.29%)
+Total P&L   : ₹-1,825.50 (-0.29%)
+Closed      : 5
+
+ENTRY [SELL]
+Symbol      : CGPOWER.NS
+Candle Time : 2026-12-29 09:45:00+05:30
+Signal Time : 2026-12-29 10:00:06.518430+05:30
+Signal LTP  : ₹782.25
+Qty         : 400
+Value       : ₹312,900.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : DEEPAKNTR.NS
+Candle Time : 2026-12-29 09:45:00+05:30
+Signal Time : 2026-12-29 10:00:06.681266+05:30
+Signal LTP  : ₹1559.00
+Qty         : 100
+Value       : ₹155,900.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : TATACHEM.NS
+Candle Time : 2026-12-29 09:45:00+05:30
+Signal Time : 2026-12-29 10:00:40.531400+05:30
+Signal LTP  : ₹643.35
+Qty         : 400
+Value       : ₹257,340.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : CGPOWER.NS
+Entry       : ₹782.25 @ 2026-12-29 10:00:06.518430+05:30
+Exit        : ₹780.60 @ 2026-12-29 10:15:06.806717+05:30
+Qty         : 400
+Trade P&L   : ₹660.00 (+0.21%)
+Total P&L   : ₹-1,165.50 (-0.12%)
+Closed      : 6
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : DEEPAKNTR.NS
+Entry       : ₹1559.00 @ 2026-12-29 10:00:06.681266+05:30
+Exit        : ₹1555.00 @ 2026-12-29 10:15:09.468463+05:30
+Qty         : 100
+Trade P&L   : ₹400.00 (+0.26%)
+Total P&L   : ₹-765.50 (-0.07%)
+Closed      : 7
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : TATACHEM.NS
+Entry       : ₹643.35 @ 2026-12-29 10:00:40.531400+05:30
+Exit        : ₹640.55 @ 2026-12-29 10:35:30.189906+05:30
+Qty         : 400
+Trade P&L   : ₹1,120.00 (+0.44%)
+Total P&L   : ₹354.50 (+0.03%)
+Closed      : 8
+

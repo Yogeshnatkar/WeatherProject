@@ -1,0 +1,136 @@
+ENTRY [SELL]
+Symbol      : APOLLOHOSP.NS
+Entry Time  : 2026-12-02 09:15:00+05:30
+Entry Price : 9064.00
+Qty         : 50
+Value       : 453,200.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : WIPRO.NS
+Entry Time  : 2026-12-02 09:15:00+05:30
+Entry Price : 193.79
+Qty         : 400
+Value       : 77,516.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HINDALCO.NS
+Entry Time  : 2026-12-02 09:15:00+05:30
+Entry Price : 918.85
+Qty         : 400
+Value       : 367,540.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : MCX.NS
+Entry Time  : 2026-12-02 09:15:00+05:30
+Entry Price : 4046.50
+Qty         : 50
+Value       : 202,325.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : UCOBANK.NS
+Entry Time  : 2026-12-02 09:15:00+05:30
+Entry Price : 24.69
+Qty         : 400
+Value       : 9,876.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ANGELONE.NS
+Entry Time  : 2026-12-02 09:15:00+05:30
+Entry Price : 385.55
+Qty         : 400
+Value       : 154,220.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : EICHERMOT.NS
+Entry Time  : 2026-12-02 09:15:00+05:30
+Entry Price : 8077.50
+Qty         : 50
+Value       : 403,875.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : LTTS.NS
+Entry Time  : 2026-12-02 09:30:00+05:30
+Entry Price : 4366.40
+Qty         : 50
+Value       : 218,320.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : PETRONET.NS
+Entry Time  : 2026-12-02 09:30:00+05:30
+Entry Price : 331.40
+Qty         : 400
+Value       : 132,560.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : JINDALSTEL.NS
+Entry Time  : 2026-12-02 09:45:00+05:30
+Entry Price : 1136.40
+Qty         : 100
+Value       : 113,640.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : OBEROIRLTY.NS
+Entry Time  : 2026-12-02 10:15:00+05:30
+Entry Price : 1961.60
+Qty         : 100
+Value       : 196,160.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : OBEROIRLTY.NS
+Entry Time  : 2026-12-02 10:15:00+05:30
+Entry Price : 1961.60
+Qty         : 100
+Value       : 196,160.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : PETRONET.NS
+Entry Time  : 2026-12-02 09:30:00+05:30
+Entry Price : 331.10
+Qty         : 400
+Value       : 132,440.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : EICHERMOT.NS
+Entry Time  : 2026-12-02 09:15:00+05:30
+Entry Price : 8090.00
+Qty         : 50
+Value       : 404,500.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : APOLLOHOSP.NS
+Entry Time  : 2026-12-02 09:15:00+05:30
+Entry Price : 9015.50
+Qty         : 50
+Value       : 450,775.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : LTTS.NS
+Entry Time  : 2026-12-02 09:30:00+05:30
+Entry Price : 4364.20
+Qty         : 50
+Value       : 218,210.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HINDALCO.NS
+Entry Time  : 2026-12-02 09:15:00+05:30
+Entry Price : 921.80
+Qty         : 400
+Value       : 368,720.00
+Daily Strategy : True
+

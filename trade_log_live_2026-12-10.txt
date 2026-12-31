@@ -1,0 +1,108 @@
+ENTRY [BUY]
+Symbol      : MUTHOOTFIN.NS
+Candle Time : 2026-12-10 09:15:00+05:30
+Signal Time : 2026-12-10 09:30:03.316056+05:30
+Signal LTP  : ₹2590.60
+Qty         : 100
+Value       : ₹259,060.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : TECHM.NS
+Candle Time : 2026-12-10 09:15:00+05:30
+Signal Time : 2026-12-10 09:30:09.057719+05:30
+Signal LTP  : ₹958.55
+Qty         : 400
+Value       : ₹383,420.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : RELIANCE.NS
+Candle Time : 2026-12-10 09:15:00+05:30
+Signal Time : 2026-12-10 09:30:16.678720+05:30
+Signal LTP  : ₹1318.70
+Qty         : 100
+Value       : ₹131,870.00
+Mode        : PAPER
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : MUTHOOTFIN.NS
+Entry       : ₹2590.60 @ 2026-12-10 09:30:03.316056+05:30
+Exit        : ₹2577.00 @ 2026-12-10 09:38:38.484896+05:30
+Qty         : 100
+Trade P&L   : ₹-1,360.00 (-0.52%)
+Total P&L   : ₹-1,360.00 (-0.52%)
+Closed      : 1
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : TECHM.NS
+Entry       : ₹958.55 @ 2026-12-10 09:30:09.057719+05:30
+Exit        : ₹957.25 @ 2026-12-10 09:40:00.762024+05:30
+Qty         : 400
+Trade P&L   : ₹-520.00 (-0.14%)
+Total P&L   : ₹-1,880.00 (-0.29%)
+Closed      : 2
+
+ENTRY [SELL]
+Symbol      : PNBHOUSING.NS
+Candle Time : 2026-12-10 09:30:00+05:30
+Signal Time : 2026-12-10 09:45:00.801400+05:30
+Signal LTP  : ₹1137.00
+Qty         : 100
+Value       : ₹113,700.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ADANITOTALGAS.NS
+Candle Time : 2026-12-10 09:30:00+05:30
+Signal Time : 2026-12-10 09:45:04.930429+05:30
+Signal LTP  : ₹544.35
+Qty         : 400
+Value       : ₹217,740.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ADANITOTALGAS.NS
+Entry       : ₹544.35 @ 2026-12-10 09:45:04.930429+05:30
+Exit        : ₹545.05 @ 2026-12-10 09:51:41.091666+05:30
+Qty         : 400
+Trade P&L   : ₹-280.00 (-0.13%)
+Total P&L   : ₹-2,160.00 (-0.25%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : PNBHOUSING.NS
+Entry       : ₹1137.00 @ 2026-12-10 09:45:00.801400+05:30
+Exit        : ₹1134.50 @ 2026-12-10 10:00:11.305360+05:30
+Qty         : 100
+Trade P&L   : ₹250.00 (+0.22%)
+Total P&L   : ₹-1,910.00 (-0.20%)
+Closed      : 4
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : RELIANCE.NS
+Entry       : ₹1318.70 @ 2026-12-10 09:30:16.678720+05:30
+Exit        : ₹1309.80 @ 2026-12-10 10:15:16.348544+05:30
+Qty         : 100
+Trade P&L   : ₹890.00 (+0.67%)
+Total P&L   : ₹-1,020.00 (-0.09%)
+Closed      : 5
+
+ENTRY [SELL]
+Symbol      : CROMPTON.NS
+Candle Time : 2026-12-10 12:15:00+05:30
+Signal Time : 2026-12-10 12:30:06.110532+05:30
+Signal LTP  : ₹195.44
+Qty         : 400
+Value       : ₹78,176.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : CROMPTON.NS
+Entry       : ₹195.44 @ 2026-12-10 12:30:06.110532+05:30
+Exit        : ₹195.24 @ 2026-12-10 13:01:39.101062+05:30
+Qty         : 400
+Trade P&L   : ₹80.00 (+0.10%)
+Total P&L   : ₹-940.00 (-0.08%)
+Closed      : 6
+

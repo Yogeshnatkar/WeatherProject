@@ -1,0 +1,72 @@
+ENTRY [BUY]
+Symbol      : TCS.NS
+Candle Time : 2026-12-08 09:15:00+05:30
+Signal Time : 2026-12-08 09:30:05.053310+05:30
+Signal LTP  : ₹2631.00
+Qty         : 100
+Value       : ₹263,100.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : INDHOTEL.NS
+Candle Time : 2026-12-08 09:15:00+05:30
+Signal Time : 2026-12-08 09:30:16.548519+05:30
+Signal LTP  : ₹898.25
+Qty         : 400
+Value       : ₹359,300.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : TCS.NS
+Entry       : ₹2631.00 @ 2026-12-08 09:30:05.053310+05:30
+Exit        : ₹2630.00 @ 2026-12-08 09:40:09.437647+05:30
+Qty         : 100
+Trade P&L   : ₹-100.00 (-0.04%)
+Total P&L   : ₹-100.00 (-0.04%)
+Closed      : 1
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : INDHOTEL.NS
+Entry       : ₹898.25 @ 2026-12-08 09:30:16.548519+05:30
+Exit        : ₹898.00 @ 2026-12-08 09:46:51.665995+05:30
+Qty         : 400
+Trade P&L   : ₹100.00 (+0.03%)
+Total P&L   : ₹0.00 (+0.00%)
+Closed      : 2
+
+ENTRY [BUY]
+Symbol      : AXISBANK.NS
+Candle Time : 2026-12-08 13:00:00+05:30
+Signal Time : 2026-12-08 13:15:00.532109+05:30
+Signal LTP  : ₹1434.20
+Qty         : 100
+Value       : ₹143,420.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : AXISBANK.NS
+Entry       : ₹1434.20 @ 2026-12-08 13:15:00.532109+05:30
+Exit        : ₹1434.10 @ 2026-12-08 13:28:30.904470+05:30
+Qty         : 100
+Trade P&L   : ₹-10.00 (-0.01%)
+Total P&L   : ₹-10.00 (-0.00%)
+Closed      : 3
+
+ENTRY [BUY]
+Symbol      : PIIND.NS
+Candle Time : 2026-12-08 14:30:00+05:30
+Signal Time : 2026-12-08 14:45:01.914475+05:30
+Signal LTP  : ₹1655.70
+Qty         : 100
+Value       : ₹165,570.00
+Mode        : PAPER
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : PIIND.NS
+Entry       : ₹1655.70 @ 2026-12-08 14:45:01.914475+05:30
+Exit        : ₹1641.00 @ 2026-12-08 14:46:58.701603+05:30
+Qty         : 100
+Trade P&L   : ₹-1,470.00 (-0.89%)
+Total P&L   : ₹-1,480.00 (-0.16%)
+Closed      : 4
+

@@ -1,0 +1,96 @@
+ENTRY [SELL]
+Symbol      : NMDC.NS
+Entry Time  : 2026-11-26 09:15:00+05:30
+Entry Price : 67.09
+Qty         : 400
+Value       : 26,836.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : GLENMARK.NS
+Entry Time  : 2026-11-26 09:15:00+05:30
+Entry Price : 2728.30
+Qty         : 100
+Value       : 272,830.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ICICIGI.NS
+Entry Time  : 2026-11-26 09:15:00+05:30
+Entry Price : 1745.60
+Qty         : 100
+Value       : 174,560.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BPCL.NS
+Entry Time  : 2026-11-26 09:15:00+05:30
+Entry Price : 307.50
+Qty         : 400
+Value       : 123,000.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BOSCHLTD.NS
+Entry Time  : 2026-11-26 09:15:00+05:30
+Entry Price : 49040.00
+Qty         : 50
+Value       : 2,452,000.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : PIIND.NS
+Entry Time  : 2026-11-26 09:30:00+05:30
+Entry Price : 1589.90
+Qty         : 100
+Value       : 158,990.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NLCINDIA.NS
+Entry Time  : 2026-11-26 09:30:00+05:30
+Entry Price : 227.60
+Qty         : 400
+Value       : 91,040.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DEEPAKNTR.NS
+Entry Time  : 2026-11-26 09:30:00+05:30
+Entry Price : 1505.20
+Qty         : 100
+Value       : 150,520.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MAZDOCK.NS
+Entry Time  : 2026-11-26 10:00:00+05:30
+Entry Price : 1813.60
+Qty         : 100
+Value       : 181,360.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Entry Time  : 2026-11-26 10:00:00+05:30
+Entry Price : 36.36
+Qty         : 400
+Value       : 14,544.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : MAHABANK.NS
+Entry Time  : 2026-11-26 11:00:00+05:30
+Entry Price : 97.95
+Qty         : 400
+Value       : 39,180.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TATACOMM.NS
+Entry Time  : 2026-11-26 12:00:00+05:30
+Entry Price : 1732.80
+Qty         : 100
+Value       : 173,280.00
+Daily Strategy : True
+

@@ -1,0 +1,128 @@
+ENTRY [SELL]
+Symbol      : IOB.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 29.33
+Qty         : 400
+Value       : 11,732.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : UNITDSPR.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 1403.80
+Qty         : 100
+Value       : 140,380.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : INDHOTEL.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 887.00
+Qty         : 400
+Value       : 354,800.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ASHOKLEY.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 147.45
+Qty         : 400
+Value       : 58,980.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ESCORTS.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 2426.70
+Qty         : 100
+Value       : 242,670.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HEROMOTOCO.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 5246.50
+Qty         : 50
+Value       : 262,325.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IRCTC.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 437.20
+Qty         : 400
+Value       : 174,880.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : PETRONET.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 330.65
+Qty         : 400
+Value       : 132,260.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SHRIRAMFIN.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 875.70
+Qty         : 400
+Value       : 350,280.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BAJAJHLDNG.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 11631.00
+Qty         : 50
+Value       : 581,550.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SHREECEM.NS
+Entry Time  : 2026-12-18 09:15:00+05:30
+Entry Price : 23190.00
+Qty         : 50
+Value       : 1,159,500.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : PERSISTENT.NS
+Entry Time  : 2026-12-18 09:30:00+05:30
+Entry Price : 6247.00
+Qty         : 50
+Value       : 312,350.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TVSMOTOR.NS
+Entry Time  : 2026-12-18 11:15:00+05:30
+Entry Price : 4331.00
+Qty         : 50
+Value       : 216,550.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IEX.NS
+Entry Time  : 2026-12-18 13:15:00+05:30
+Entry Price : 109.44
+Qty         : 400
+Value       : 43,776.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TORNTPOWER.NS
+Entry Time  : 2026-12-18 14:45:00+05:30
+Entry Price : 1145.50
+Qty         : 100
+Value       : 114,550.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IGL.NS
+Entry Time  : 2026-12-18 15:00:00+05:30
+Entry Price : 145.46
+Qty         : 400
+Value       : 58,184.00
+Daily Strategy : True
+

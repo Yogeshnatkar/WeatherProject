@@ -1,0 +1,144 @@
+ENTRY [BUY]
+Symbol      : ABB.NS
+Candle Time : 2026-11-20 09:15:00+05:30
+Signal Time : 2026-11-20 09:30:00.517470+05:30
+Signal LTP  : ₹6945.50
+Qty         : 25
+Value       : ₹173,637.50
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : BALKRISIND.NS
+Candle Time : 2026-11-20 09:15:00+05:30
+Signal Time : 2026-11-20 09:30:04.421684+05:30
+Signal LTP  : ₹2323.40
+Qty         : 100
+Value       : ₹232,340.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : DLF.NS
+Candle Time : 2026-11-20 09:15:00+05:30
+Signal Time : 2026-11-20 09:30:05.019955+05:30
+Signal LTP  : ₹768.75
+Qty         : 400
+Value       : ₹307,500.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : ADANIENT.NS
+Candle Time : 2026-11-20 09:15:00+05:30
+Signal Time : 2026-11-20 09:30:06.388678+05:30
+Signal LTP  : ₹2693.90
+Qty         : 100
+Value       : ₹269,390.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : RBLBANK.NS
+Candle Time : 2026-11-20 09:15:00+05:30
+Signal Time : 2026-11-20 09:30:12.324740+05:30
+Signal LTP  : ₹385.70
+Qty         : 400
+Value       : ₹154,280.00
+Mode        : PAPER
+
+EXIT [BUY] (5m RULE)
+Symbol      : ADANIENT.NS
+Entry       : ₹2693.90 @ 2026-11-20 09:30:06.388678+05:30
+Exit        : ₹2692.50 @ 2026-11-20 09:40:00.480968+05:30
+Qty         : 100
+Trade P&L   : ₹-140.00 (-0.05%)
+Total P&L   : ₹-140.00 (-0.05%)
+Closed      : 1
+
+EXIT [BUY] (5m RULE)
+Symbol      : DLF.NS
+Entry       : ₹768.75 @ 2026-11-20 09:30:05.019955+05:30
+Exit        : ₹769.30 @ 2026-11-20 09:40:02.760628+05:30
+Qty         : 400
+Trade P&L   : ₹220.00 (+0.07%)
+Total P&L   : ₹80.00 (+0.01%)
+Closed      : 2
+
+EXIT [BUY] (5m RULE)
+Symbol      : RBLBANK.NS
+Entry       : ₹385.70 @ 2026-11-20 09:30:12.324740+05:30
+Exit        : ₹386.30 @ 2026-11-20 09:40:02.810960+05:30
+Qty         : 400
+Trade P&L   : ₹240.00 (+0.16%)
+Total P&L   : ₹320.00 (+0.04%)
+Closed      : 3
+
+EXIT [BUY] (5m RULE)
+Symbol      : ABB.NS
+Entry       : ₹6945.50 @ 2026-11-20 09:30:00.517470+05:30
+Exit        : ₹6928.00 @ 2026-11-20 09:40:05.185236+05:30
+Qty         : 25
+Trade P&L   : ₹-437.50 (-0.25%)
+Total P&L   : ₹-117.50 (-0.01%)
+Closed      : 4
+
+ENTRY [SELL]
+Symbol      : KPITTECH.NS
+Candle Time : 2026-11-20 09:30:00+05:30
+Signal Time : 2026-11-20 09:45:01.360346+05:30
+Signal LTP  : ₹524.40
+Qty         : 400
+Value       : ₹209,760.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : WIPRO.NS
+Candle Time : 2026-11-20 09:30:00+05:30
+Signal Time : 2026-11-20 09:45:04.262826+05:30
+Signal LTP  : ₹185.40
+Qty         : 400
+Value       : ₹74,160.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : HUDCO.NS
+Candle Time : 2026-11-20 09:30:00+05:30
+Signal Time : 2026-11-20 09:45:04.891623+05:30
+Signal LTP  : ₹164.40
+Qty         : 400
+Value       : ₹65,760.00
+Mode        : PAPER
+
+EXIT [SELL] (5m RULE)
+Symbol      : WIPRO.NS
+Entry       : ₹185.40 @ 2026-11-20 09:45:04.262826+05:30
+Exit        : ₹185.83 @ 2026-11-20 09:50:02.124158+05:30
+Qty         : 400
+Trade P&L   : ₹-172.00 (-0.23%)
+Total P&L   : ₹-289.50 (-0.03%)
+Closed      : 5
+
+EXIT [SELL] (5m RULE)
+Symbol      : KPITTECH.NS
+Entry       : ₹524.40 @ 2026-11-20 09:45:01.360346+05:30
+Exit        : ₹525.95 @ 2026-11-20 09:50:14.525611+05:30
+Qty         : 400
+Trade P&L   : ₹-620.00 (-0.30%)
+Total P&L   : ₹-909.50 (-0.08%)
+Closed      : 6
+
+EXIT [BUY] (5m RULE)
+Symbol      : HUDCO.NS
+Entry       : ₹164.40 @ 2026-11-20 09:45:04.891623+05:30
+Exit        : ₹163.94 @ 2026-11-20 09:50:16.231683+05:30
+Qty         : 400
+Trade P&L   : ₹-184.00 (-0.28%)
+Total P&L   : ₹-1,093.50 (-0.09%)
+Closed      : 7
+
+EXIT [BUY] (5m RULE)
+Symbol      : BALKRISIND.NS
+Entry       : ₹2323.40 @ 2026-11-20 09:30:04.421684+05:30
+Exit        : ₹2343.10 @ 2026-11-20 09:55:15.538266+05:30
+Qty         : 100
+Trade P&L   : ₹1,970.00 (+0.85%)
+Total P&L   : ₹876.50 (+0.06%)
+Closed      : 8
+

@@ -1,0 +1,288 @@
+ENTRY [BUY]
+Symbol      : HDFCAMC.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 2643.60
+Qty         : 100
+Value       : 264,360.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : OBEROIRLTY.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 1940.00
+Qty         : 100
+Value       : 194,000.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : TATACOMM.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 1774.40
+Qty         : 100
+Value       : 177,440.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HINDZINC.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 550.80
+Qty         : 400
+Value       : 220,320.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ICICIGI.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 1706.50
+Qty         : 100
+Value       : 170,650.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : VEDL.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 244.94
+Qty         : 400
+Value       : 97,976.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HINDALCO.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 929.25
+Qty         : 400
+Value       : 371,700.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : CGPOWER.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 813.45
+Qty         : 400
+Value       : 325,380.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : MOTHERSON.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 165.28
+Qty         : 400
+Value       : 66,112.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : NAUKRI.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 1220.20
+Qty         : 100
+Value       : 122,020.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HDFCLIFE.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 590.15
+Qty         : 400
+Value       : 236,060.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : SHRIRAMFIN.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 922.50
+Qty         : 400
+Value       : 369,000.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : CENTRALBK.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 34.10
+Qty         : 400
+Value       : 13,640.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ICICIAMC.NS
+Entry Time  : 2026-12-09 09:30:00+05:30
+Entry Price : 2882.30
+Qty         : 100
+Value       : 288,230.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : UNITDSPR.NS
+Entry Time  : 2026-12-09 09:30:00+05:30
+Entry Price : 1468.90
+Qty         : 100
+Value       : 146,890.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIENT.NS
+Entry Time  : 2026-12-09 09:45:00+05:30
+Entry Price : 2566.50
+Qty         : 100
+Value       : 256,650.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : DIXON.NS
+Entry Time  : 2026-12-09 09:45:00+05:30
+Entry Price : 13452.00
+Qty         : 50
+Value       : 672,600.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry Time  : 2026-12-09 10:45:00+05:30
+Entry Price : 1618.40
+Qty         : 100
+Value       : 161,840.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HINDALCO.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 926.55
+Qty         : 400
+Value       : 370,620.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIENT.NS
+Entry Time  : 2026-12-09 09:45:00+05:30
+Entry Price : 2562.00
+Qty         : 100
+Value       : 256,200.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HINDALCO.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 926.55
+Qty         : 400
+Value       : 370,620.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIENT.NS
+Entry Time  : 2026-12-09 09:45:00+05:30
+Entry Price : 2562.00
+Qty         : 100
+Value       : 256,200.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry Time  : 2026-12-09 10:45:00+05:30
+Entry Price : 1618.40
+Qty         : 100
+Value       : 161,840.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : TATACOMM.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 1773.20
+Qty         : 100
+Value       : 177,320.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HINDALCO.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 926.55
+Qty         : 400
+Value       : 370,620.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIENT.NS
+Entry Time  : 2026-12-09 09:45:00+05:30
+Entry Price : 2562.00
+Qty         : 100
+Value       : 256,200.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry Time  : 2026-12-09 10:45:00+05:30
+Entry Price : 1618.40
+Qty         : 100
+Value       : 161,840.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : TATACOMM.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 1773.20
+Qty         : 100
+Value       : 177,320.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HDFCLIFE.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 591.15
+Qty         : 400
+Value       : 236,460.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : SHRIRAMFIN.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 923.60
+Qty         : 400
+Value       : 369,440.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : HINDZINC.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 549.25
+Qty         : 400
+Value       : 219,700.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : CENTRALBK.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 34.10
+Qty         : 400
+Value       : 13,640.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : ICICIGI.NS
+Entry Time  : 2026-12-09 09:15:00+05:30
+Entry Price : 1715.60
+Qty         : 100
+Value       : 171,560.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : UNITDSPR.NS
+Entry Time  : 2026-12-09 09:30:00+05:30
+Entry Price : 1468.30
+Qty         : 100
+Value       : 146,830.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ICICIAMC.NS
+Entry Time  : 2026-12-09 09:30:00+05:30
+Entry Price : 2878.30
+Qty         : 100
+Value       : 287,830.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : POLICYBZR.NS
+Entry Time  : 2026-12-09 12:30:00+05:30
+Entry Price : 1207.00
+Qty         : 100
+Value       : 120,700.00
+Daily Strategy : True
+

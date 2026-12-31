@@ -1,0 +1,40 @@
+ENTRY [SELL]
+Symbol      : PAYTM.NS
+Entry Time  : 2026-12-17 09:15:00+05:30
+Entry Price : 1642.10
+Qty         : 100
+Value       : 164,210.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIPORTS.NS
+Entry Time  : 2026-12-17 09:15:00+05:30
+Entry Price : 1825.20
+Qty         : 100
+Value       : 182,520.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : BAJAJHLDNG.NS
+Entry Time  : 2026-12-17 09:15:00+05:30
+Entry Price : 11640.00
+Qty         : 50
+Value       : 582,000.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : PNB.NS
+Entry Time  : 2026-12-17 09:30:00+05:30
+Entry Price : 144.07
+Qty         : 400
+Value       : 57,628.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : APOLLOHOSP.NS
+Entry Time  : 2026-12-17 10:00:00+05:30
+Entry Price : 9566.00
+Qty         : 50
+Value       : 478,300.00
+Daily Strategy : True
+

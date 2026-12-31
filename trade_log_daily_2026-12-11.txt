@@ -1,0 +1,136 @@
+ENTRY [BUY]
+Symbol      : NAVINFLUOR.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 11438.00
+Qty         : 50
+Value       : 571,900.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : INDIGO.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 5681.00
+Qty         : 50
+Value       : 284,050.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : INDUSINDBK.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 978.25
+Qty         : 400
+Value       : 391,300.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : PHOENIXLTD.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 2269.10
+Qty         : 100
+Value       : 226,910.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : PIDILITIND.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 1612.50
+Qty         : 100
+Value       : 161,250.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : TORNTPHARM.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 5001.50
+Qty         : 50
+Value       : 250,075.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : EICHERMOT.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 8291.50
+Qty         : 50
+Value       : 414,575.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : M&M.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 3418.10
+Qty         : 50
+Value       : 170,905.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : APOLLOTYRE.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 438.60
+Qty         : 400
+Value       : 175,440.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BIOCON.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 403.95
+Qty         : 400
+Value       : 161,580.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : PETRONET.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 345.60
+Qty         : 400
+Value       : 138,240.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : MARUTI.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 13661.00
+Qty         : 50
+Value       : 683,050.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BAJAJFINSV.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 1834.00
+Qty         : 100
+Value       : 183,400.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : EXIDEIND.NS
+Entry Time  : 2026-12-11 09:15:00+05:30
+Entry Price : 391.15
+Qty         : 400
+Value       : 156,460.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SHREECEM.NS
+Entry Time  : 2026-12-11 09:30:00+05:30
+Entry Price : 23865.00
+Qty         : 50
+Value       : 1,193,250.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : YESBANK.NS
+Entry Time  : 2026-12-11 10:45:00+05:30
+Entry Price : 18.03
+Qty         : 400
+Value       : 7,212.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IRCTC.NS
+Entry Time  : 2026-12-11 15:15:00+05:30
+Entry Price : 440.40
+Qty         : 400
+Value       : 176,160.00
+Daily Strategy : True
+

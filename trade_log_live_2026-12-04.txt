@@ -1,0 +1,126 @@
+ENTRY [SELL]
+Symbol      : ULTRACEMCO.NS
+Candle Time : 2026-12-04 09:15:00+05:30
+Signal Time : 2026-12-04 09:30:00.133804+05:30
+Signal LTP  : ₹12070.00
+Qty         : 25
+Value       : ₹301,750.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : DLF.NS
+Candle Time : 2026-12-04 09:15:00+05:30
+Signal Time : 2026-12-04 09:30:00.370530+05:30
+Signal LTP  : ₹789.50
+Qty         : 400
+Value       : ₹315,800.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : BAJFINANCE.NS
+Candle Time : 2026-12-04 09:15:00+05:30
+Signal Time : 2026-12-04 09:30:02.430405+05:30
+Signal LTP  : ₹1079.70
+Qty         : 100
+Value       : ₹107,970.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SHREECEM.NS
+Candle Time : 2026-12-04 09:15:00+05:30
+Signal Time : 2026-12-04 09:30:02.985989+05:30
+Signal LTP  : ₹24615.00
+Qty         : 25
+Value       : ₹615,375.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Candle Time : 2026-12-04 09:15:00+05:30
+Signal Time : 2026-12-04 09:30:04.162143+05:30
+Signal LTP  : ₹35.09
+Qty         : 400
+Value       : ₹14,036.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : DLF.NS
+Entry       : ₹789.50 @ 2026-12-04 09:30:00.370530+05:30
+Exit        : ₹787.20 @ 2026-12-04 09:44:07.222886+05:30
+Qty         : 400
+Trade P&L   : ₹920.00 (+0.29%)
+Total P&L   : ₹920.00 (+0.29%)
+Closed      : 1
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ULTRACEMCO.NS
+Entry       : ₹12070.00 @ 2026-12-04 09:30:00.133804+05:30
+Exit        : ₹12044.00 @ 2026-12-04 09:44:45.311592+05:30
+Qty         : 25
+Trade P&L   : ₹650.00 (+0.22%)
+Total P&L   : ₹1,570.00 (+0.25%)
+Closed      : 2
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BAJFINANCE.NS
+Entry       : ₹1079.70 @ 2026-12-04 09:30:02.430405+05:30
+Exit        : ₹1077.80 @ 2026-12-04 09:45:06.411816+05:30
+Qty         : 100
+Trade P&L   : ₹190.00 (+0.18%)
+Total P&L   : ₹1,760.00 (+0.24%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SUZLON.NS
+Entry       : ₹35.09 @ 2026-12-04 09:30:04.162143+05:30
+Exit        : ₹35.03 @ 2026-12-04 09:46:51.303265+05:30
+Qty         : 400
+Trade P&L   : ₹24.00 (+0.17%)
+Total P&L   : ₹1,784.00 (+0.24%)
+Closed      : 4
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SHREECEM.NS
+Entry       : ₹24615.00 @ 2026-12-04 09:30:02.985989+05:30
+Exit        : ₹24500.00 @ 2026-12-04 09:50:02.582618+05:30
+Qty         : 25
+Trade P&L   : ₹2,875.00 (+0.47%)
+Total P&L   : ₹4,659.00 (+0.34%)
+Closed      : 5
+
+ENTRY [BUY]
+Symbol      : GLENMARK.NS
+Candle Time : 2026-12-04 10:00:00+05:30
+Signal Time : 2026-12-04 10:15:00.421488+05:30
+Signal LTP  : ₹2918.60
+Qty         : 100
+Value       : ₹291,860.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : GLENMARK.NS
+Entry       : ₹2918.60 @ 2026-12-04 10:15:00.421488+05:30
+Exit        : ₹2922.20 @ 2026-12-04 10:24:07.046512+05:30
+Qty         : 100
+Trade P&L   : ₹360.00 (+0.12%)
+Total P&L   : ₹5,019.00 (+0.30%)
+Closed      : 6
+
+ENTRY [BUY]
+Symbol      : DEEPAKNTR.NS
+Candle Time : 2026-12-04 11:45:00+05:30
+Signal Time : 2026-12-04 12:00:41.711125+05:30
+Signal LTP  : ₹1584.80
+Qty         : 100
+Value       : ₹158,480.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : DEEPAKNTR.NS
+Entry       : ₹1584.80 @ 2026-12-04 12:00:41.711125+05:30
+Exit        : ₹1582.80 @ 2026-12-04 12:08:29.939382+05:30
+Qty         : 100
+Trade P&L   : ₹-200.00 (-0.13%)
+Total P&L   : ₹-200.00 (-0.13%)
+Closed      : 1
+

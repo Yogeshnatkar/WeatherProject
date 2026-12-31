@@ -1,0 +1,216 @@
+ENTRY [BUY]
+Symbol      : UNITDSPR.NS
+Candle Time : 2026-11-16 09:15:00+05:30
+Signal Time : 2026-11-16 09:16:38.434947+05:30
+Signal LTP  : ₹1430.10
+Qty         : 100
+Value       : ₹143,010.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : CGPOWER.NS
+Candle Time : 2026-11-16 09:15:00+05:30
+Signal Time : 2026-11-16 09:18:25.359158+05:30
+Signal LTP  : ₹822.70
+Qty         : 400
+Value       : ₹329,080.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : ABB.NS
+Candle Time : 2026-11-16 09:15:00+05:30
+Signal Time : 2026-11-16 09:20:04.366069+05:30
+Signal LTP  : ₹6991.00
+Qty         : 25
+Value       : ₹174,775.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : MPHASIS.NS
+Candle Time : 2026-11-16 09:15:00+05:30
+Signal Time : 2026-11-16 09:20:29.307379+05:30
+Signal LTP  : ₹2440.50
+Qty         : 100
+Value       : ₹244,050.00
+Mode        : PAPER
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : ABB.NS
+Entry       : ₹6991.00 @ 2026-11-16 09:20:04.366069+05:30
+Exit        : ₹6941.00 @ 2026-11-16 09:20:59.242765+05:30
+Qty         : 25
+Trade P&L   : ₹-1,250.00 (-0.72%)
+Total P&L   : ₹-1,250.00 (-0.72%)
+Closed      : 1
+
+ENTRY [SELL]
+Symbol      : HCLTECH.NS
+Candle Time : 2026-11-16 09:15:00+05:30
+Signal Time : 2026-11-16 09:21:11.331298+05:30
+Signal LTP  : ₹1384.60
+Qty         : 100
+Value       : ₹138,460.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : NAUKRI.NS
+Candle Time : 2026-11-16 09:15:00+05:30
+Signal Time : 2026-11-16 09:21:11.709218+05:30
+Signal LTP  : ₹1184.00
+Qty         : 100
+Value       : ₹118,400.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : MANKIND.NS
+Candle Time : 2026-11-16 09:15:00+05:30
+Signal Time : 2026-11-16 09:21:14.255623+05:30
+Signal LTP  : ₹2659.70
+Qty         : 100
+Value       : ₹265,970.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : INFY.NS
+Candle Time : 2026-11-16 09:15:00+05:30
+Signal Time : 2026-11-16 09:24:06.641059+05:30
+Signal LTP  : ₹1147.10
+Qty         : 100
+Value       : ₹114,710.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : TECHM.NS
+Candle Time : 2026-11-16 09:15:00+05:30
+Signal Time : 2026-11-16 09:25:01.091504+05:30
+Signal LTP  : ₹1769.40
+Qty         : 100
+Value       : ₹176,940.00
+Mode        : PAPER
+
+EXIT [BUY] (5m RULE)
+Symbol      : CGPOWER.NS
+Entry       : ₹822.70 @ 2026-11-16 09:18:25.359158+05:30
+Exit        : ₹819.90 @ 2026-11-16 09:25:02.222593+05:30
+Qty         : 400
+Trade P&L   : ₹-1,120.00 (-0.34%)
+Total P&L   : ₹-2,370.00 (-0.47%)
+Closed      : 2
+
+ENTRY [BUY]
+Symbol      : UCOBANK.NS
+Candle Time : 2026-11-16 09:15:00+05:30
+Signal Time : 2026-11-16 09:25:04.406175+05:30
+Signal LTP  : ₹25.09
+Qty         : 400
+Value       : ₹10,036.00
+Mode        : PAPER
+
+EXIT [BUY] (5m RULE)
+Symbol      : UNITDSPR.NS
+Entry       : ₹1430.10 @ 2026-11-16 09:16:38.434947+05:30
+Exit        : ₹1425.10 @ 2026-11-16 09:30:00.937849+05:30
+Qty         : 100
+Trade P&L   : ₹-500.00 (-0.35%)
+Total P&L   : ₹-2,870.00 (-0.44%)
+Closed      : 3
+
+EXIT [SELL] (5m RULE)
+Symbol      : TECHM.NS
+Entry       : ₹1769.40 @ 2026-11-16 09:25:01.091504+05:30
+Exit        : ₹1776.20 @ 2026-11-16 09:35:00.936553+05:30
+Qty         : 100
+Trade P&L   : ₹-680.00 (-0.38%)
+Total P&L   : ₹-3,550.00 (-0.43%)
+Closed      : 4
+
+EXIT [SELL] (5m RULE)
+Symbol      : HCLTECH.NS
+Entry       : ₹1384.60 @ 2026-11-16 09:21:11.331298+05:30
+Exit        : ₹1384.20 @ 2026-11-16 09:35:03.242645+05:30
+Qty         : 100
+Trade P&L   : ₹40.00 (+0.03%)
+Total P&L   : ₹-3,510.00 (-0.36%)
+Closed      : 5
+
+EXIT [SELL] (5m RULE)
+Symbol      : NAUKRI.NS
+Entry       : ₹1184.00 @ 2026-11-16 09:21:11.709218+05:30
+Exit        : ₹1182.90 @ 2026-11-16 09:35:04.652936+05:30
+Qty         : 100
+Trade P&L   : ₹110.00 (+0.09%)
+Total P&L   : ₹-3,400.00 (-0.31%)
+Closed      : 6
+
+EXIT [BUY] (5m RULE)
+Symbol      : UCOBANK.NS
+Entry       : ₹25.09 @ 2026-11-16 09:25:04.406175+05:30
+Exit        : ₹24.80 @ 2026-11-16 09:35:15.246341+05:30
+Qty         : 400
+Trade P&L   : ₹-116.00 (-1.16%)
+Total P&L   : ₹-3,516.00 (-0.32%)
+Closed      : 7
+
+EXIT [SELL] (5m RULE)
+Symbol      : INFY.NS
+Entry       : ₹1147.10 @ 2026-11-16 09:24:06.641059+05:30
+Exit        : ₹1152.60 @ 2026-11-16 09:40:02.091245+05:30
+Qty         : 100
+Trade P&L   : ₹-550.00 (-0.48%)
+Total P&L   : ₹-4,066.00 (-0.34%)
+Closed      : 8
+
+EXIT [SELL] (5m RULE)
+Symbol      : MPHASIS.NS
+Entry       : ₹2440.50 @ 2026-11-16 09:20:29.307379+05:30
+Exit        : ₹2431.10 @ 2026-11-16 09:40:04.778160+05:30
+Qty         : 100
+Trade P&L   : ₹940.00 (+0.39%)
+Total P&L   : ₹-3,126.00 (-0.22%)
+Closed      : 9
+
+ENTRY [BUY]
+Symbol      : BANKBARODA.NS
+Candle Time : 2026-11-16 09:45:00+05:30
+Signal Time : 2026-11-16 09:47:03.221083+05:30
+Signal LTP  : ₹272.80
+Qty         : 400
+Value       : ₹109,120.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : CDSL.NS
+Candle Time : 2026-11-16 09:45:00+05:30
+Signal Time : 2026-11-16 09:54:40.270737+05:30
+Signal LTP  : ₹1441.50
+Qty         : 100
+Value       : ₹144,150.00
+Mode        : PAPER
+
+EXIT [BUY] (5m RULE)
+Symbol      : CDSL.NS
+Entry       : ₹1441.50 @ 2026-11-16 09:54:40.270737+05:30
+Exit        : ₹1435.00 @ 2026-11-16 10:05:03.519169+05:30
+Qty         : 100
+Trade P&L   : ₹-650.00 (-0.45%)
+Total P&L   : ₹-3,776.00 (-0.24%)
+Closed      : 10
+
+EXIT [BUY] (5m RULE)
+Symbol      : MANKIND.NS
+Entry       : ₹2659.70 @ 2026-11-16 09:21:14.255623+05:30
+Exit        : ₹2677.50 @ 2026-11-16 10:05:12.372807+05:30
+Qty         : 100
+Trade P&L   : ₹1,780.00 (+0.67%)
+Total P&L   : ₹-1,996.00 (-0.11%)
+Closed      : 11
+
+EXIT [BUY] (5m RULE)
+Symbol      : BANKBARODA.NS
+Entry       : ₹272.80 @ 2026-11-16 09:47:03.221083+05:30
+Exit        : ₹273.57 @ 2026-11-16 10:17:11.416747+05:30
+Qty         : 400
+Trade P&L   : ₹308.00 (+0.28%)
+Total P&L   : ₹-1,688.00 (-0.09%)
+Closed      : 12
+

@@ -1,0 +1,126 @@
+ENTRY [BUY]
+Symbol      : HINDALCO.NS
+Candle Time : 2026-12-02 09:15:00+05:30
+Signal Time : 2026-12-02 09:30:00.449414+05:30
+Signal LTP  : ₹921.80
+Qty         : 400
+Value       : ₹368,720.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : APOLLOHOSP.NS
+Candle Time : 2026-12-02 09:15:00+05:30
+Signal Time : 2026-12-02 09:30:05.505640+05:30
+Signal LTP  : ₹9016.50
+Qty         : 25
+Value       : ₹225,412.50
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : EICHERMOT.NS
+Candle Time : 2026-12-02 09:15:00+05:30
+Signal Time : 2026-12-02 09:30:08.481176+05:30
+Signal LTP  : ₹8099.00
+Qty         : 25
+Value       : ₹202,475.00
+Mode        : PAPER
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : EICHERMOT.NS
+Entry       : ₹8099.00 @ 2026-12-02 09:30:08.481176+05:30
+Exit        : ₹8045.50 @ 2026-12-02 09:30:41.583005+05:30
+Qty         : 25
+Trade P&L   : ₹-1,337.50 (-0.66%)
+Total P&L   : ₹-1,337.50 (-0.66%)
+Closed      : 1
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : APOLLOHOSP.NS
+Entry       : ₹9016.50 @ 2026-12-02 09:30:05.505640+05:30
+Exit        : ₹9040.00 @ 2026-12-02 09:43:55.969393+05:30
+Qty         : 25
+Trade P&L   : ₹-587.50 (-0.26%)
+Total P&L   : ₹-1,925.00 (-0.45%)
+Closed      : 2
+
+ENTRY [BUY]
+Symbol      : LTTS.NS
+Candle Time : 2026-12-02 09:30:00+05:30
+Signal Time : 2026-12-02 09:45:00.287059+05:30
+Signal LTP  : ₹4364.20
+Qty         : 25
+Value       : ₹109,105.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : DIXON.NS
+Candle Time : 2026-12-02 09:30:00+05:30
+Signal Time : 2026-12-02 09:45:03.029019+05:30
+Signal LTP  : ₹13314.00
+Qty         : 25
+Value       : ₹332,850.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : PETRONET.NS
+Candle Time : 2026-12-02 09:30:00+05:30
+Signal Time : 2026-12-02 09:45:04.423974+05:30
+Signal LTP  : ₹331.30
+Qty         : 400
+Value       : ₹132,520.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : HINDALCO.NS
+Entry       : ₹921.80 @ 2026-12-02 09:30:00.449414+05:30
+Exit        : ₹924.05 @ 2026-12-02 09:45:23.558303+05:30
+Qty         : 400
+Trade P&L   : ₹900.00 (+0.24%)
+Total P&L   : ₹-1,025.00 (-0.13%)
+Closed      : 3
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : DIXON.NS
+Entry       : ₹13314.00 @ 2026-12-02 09:45:03.029019+05:30
+Exit        : ₹13300.00 @ 2026-12-02 09:55:00.621871+05:30
+Qty         : 25
+Trade P&L   : ₹-350.00 (-0.11%)
+Total P&L   : ₹-1,375.00 (-0.12%)
+Closed      : 4
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : PETRONET.NS
+Entry       : ₹331.30 @ 2026-12-02 09:45:04.423974+05:30
+Exit        : ₹329.95 @ 2026-12-02 09:55:02.136806+05:30
+Qty         : 400
+Trade P&L   : ₹-540.00 (-0.41%)
+Total P&L   : ₹-1,915.00 (-0.15%)
+Closed      : 5
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : LTTS.NS
+Entry       : ₹4364.20 @ 2026-12-02 09:45:00.287059+05:30
+Exit        : ₹4359.60 @ 2026-12-02 10:15:42.691428+05:30
+Qty         : 25
+Trade P&L   : ₹-115.00 (-0.11%)
+Total P&L   : ₹-2,030.00 (-0.15%)
+Closed      : 6
+
+ENTRY [BUY]
+Symbol      : OBEROIRLTY.NS
+Candle Time : 2026-12-02 10:15:00+05:30
+Signal Time : 2026-12-02 10:30:05.947292+05:30
+Signal LTP  : ₹1960.50
+Qty         : 100
+Value       : ₹196,050.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : OBEROIRLTY.NS
+Entry       : ₹1960.50 @ 2026-12-02 10:30:05.947292+05:30
+Exit        : ₹1960.50 @ 2026-12-02 10:45:33.141526+05:30
+Qty         : 100
+Trade P&L   : ₹0.00 (+0.00%)
+Total P&L   : ₹-2,030.00 (-0.13%)
+Closed      : 7
+

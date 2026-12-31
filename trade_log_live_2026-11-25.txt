@@ -1,0 +1,198 @@
+ENTRY [SELL]
+Symbol      : TATACOMM.NS
+Candle Time : 2026-11-25 09:15:00+05:30
+Signal Time : 2026-11-25 09:30:00.656851+05:30
+Signal LTP  : ₹1743.40
+Qty         : 100
+Value       : ₹174,340.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : POWERGRID.NS
+Candle Time : 2026-11-25 09:15:00+05:30
+Signal Time : 2026-11-25 09:30:09.589587+05:30
+Signal LTP  : ₹264.30
+Qty         : 400
+Value       : ₹105,720.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : AARTIIND.NS
+Candle Time : 2026-11-25 09:15:00+05:30
+Signal Time : 2026-11-25 09:30:11.182468+05:30
+Signal LTP  : ₹447.15
+Qty         : 400
+Value       : ₹178,860.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : DRREDDY.NS
+Candle Time : 2026-11-25 09:15:00+05:30
+Signal Time : 2026-11-25 09:30:12.020164+05:30
+Signal LTP  : ₹1376.50
+Qty         : 100
+Value       : ₹137,650.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : NLCINDIA.NS
+Candle Time : 2026-11-25 09:15:00+05:30
+Signal Time : 2026-11-25 09:30:13.629421+05:30
+Signal LTP  : ₹227.24
+Qty         : 400
+Value       : ₹90,896.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : MCX.NS
+Candle Time : 2026-11-25 09:15:00+05:30
+Signal Time : 2026-11-25 09:30:14.218289+05:30
+Signal LTP  : ₹3478.50
+Qty         : 25
+Value       : ₹86,962.50
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : MCX.NS
+Entry       : ₹3478.50 @ 2026-11-25 09:30:14.218289+05:30
+Exit        : ₹3499.50 @ 2026-11-25 09:35:03.744051+05:30
+Qty         : 25
+Trade P&L   : ₹-525.00 (-0.60%)
+Total P&L   : ₹-525.00 (-0.60%)
+Closed      : 1
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : NLCINDIA.NS
+Entry       : ₹227.24 @ 2026-11-25 09:30:13.629421+05:30
+Exit        : ₹227.92 @ 2026-11-25 09:40:01.035508+05:30
+Qty         : 400
+Trade P&L   : ₹-272.00 (-0.30%)
+Total P&L   : ₹-797.00 (-0.45%)
+Closed      : 2
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : TATACOMM.NS
+Entry       : ₹1743.40 @ 2026-11-25 09:30:00.656851+05:30
+Exit        : ₹1745.60 @ 2026-11-25 09:40:02.209704+05:30
+Qty         : 100
+Trade P&L   : ₹-220.00 (-0.13%)
+Total P&L   : ₹-1,017.00 (-0.29%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : DRREDDY.NS
+Entry       : ₹1376.50 @ 2026-11-25 09:30:12.020164+05:30
+Exit        : ₹1380.90 @ 2026-11-25 09:40:06.287028+05:30
+Qty         : 100
+Trade P&L   : ₹-440.00 (-0.32%)
+Total P&L   : ₹-1,457.00 (-0.30%)
+Closed      : 4
+
+ENTRY [SELL]
+Symbol      : ANGELONE.NS
+Candle Time : 2026-11-25 09:30:00+05:30
+Signal Time : 2026-11-25 09:45:02.243617+05:30
+Signal LTP  : ₹340.45
+Qty         : 400
+Value       : ₹136,180.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SJVN.NS
+Candle Time : 2026-11-25 09:30:00+05:30
+Signal Time : 2026-11-25 09:45:04.271444+05:30
+Signal LTP  : ₹55.26
+Qty         : 400
+Value       : ₹22,104.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : POWERGRID.NS
+Entry       : ₹264.30 @ 2026-11-25 09:30:09.589587+05:30
+Exit        : ₹264.20 @ 2026-11-25 09:45:04.884089+05:30
+Qty         : 400
+Trade P&L   : ₹-40.00 (-0.04%)
+Total P&L   : ₹-1,497.00 (-0.25%)
+Closed      : 5
+
+EXIT [SELL] (MAX LOSS SL)
+Symbol      : ANGELONE.NS
+Entry       : ₹340.45 @ 2026-11-25 09:45:02.243617+05:30
+Exit        : ₹343.50 @ 2026-11-25 09:51:32.878296+05:30
+Qty         : 400
+Trade P&L   : ₹-1,220.00 (-0.90%)
+Total P&L   : ₹-2,717.00 (-0.37%)
+Closed      : 6
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : AARTIIND.NS
+Entry       : ₹447.15 @ 2026-11-25 09:30:11.182468+05:30
+Exit        : ₹445.00 @ 2026-11-25 09:55:03.671657+05:30
+Qty         : 400
+Trade P&L   : ₹860.00 (+0.48%)
+Total P&L   : ₹-1,857.00 (-0.20%)
+Closed      : 7
+
+ENTRY [BUY]
+Symbol      : MPHASIS.NS
+Candle Time : 2026-11-25 10:00:00+05:30
+Signal Time : 2026-11-25 10:15:01.516705+05:30
+Signal LTP  : ₹2483.80
+Qty         : 100
+Value       : ₹248,380.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SJVN.NS
+Entry       : ₹55.26 @ 2026-11-25 09:45:04.271444+05:30
+Exit        : ₹55.27 @ 2026-11-25 10:15:04.803483+05:30
+Qty         : 400
+Trade P&L   : ₹-4.00 (-0.02%)
+Total P&L   : ₹-1,861.00 (-0.20%)
+Closed      : 8
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : MPHASIS.NS
+Entry       : ₹2483.80 @ 2026-11-25 10:15:01.516705+05:30
+Exit        : ₹2501.20 @ 2026-11-25 10:40:02.273694+05:30
+Qty         : 100
+Trade P&L   : ₹1,740.00 (+0.70%)
+Total P&L   : ₹-121.00 (-0.01%)
+Closed      : 9
+
+ENTRY [SELL]
+Symbol      : RVNL.NS
+Candle Time : 2026-11-25 10:45:00+05:30
+Signal Time : 2026-11-25 11:00:00.044038+05:30
+Signal LTP  : ₹188.20
+Qty         : 400
+Value       : ₹75,280.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ASTRAL.NS
+Candle Time : 2026-11-25 11:00:00+05:30
+Signal Time : 2026-11-25 11:15:01.807541+05:30
+Signal LTP  : ₹1241.00
+Qty         : 100
+Value       : ₹124,100.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : RVNL.NS
+Entry       : ₹188.20 @ 2026-11-25 11:00:00.044038+05:30
+Exit        : ₹187.00 @ 2026-11-25 11:30:21.344810+05:30
+Qty         : 400
+Trade P&L   : ₹480.00 (+0.64%)
+Total P&L   : ₹359.00 (+0.03%)
+Closed      : 10
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ASTRAL.NS
+Entry       : ₹1241.00 @ 2026-11-25 11:15:01.807541+05:30
+Exit        : ₹1243.30 @ 2026-11-25 11:33:06.174087+05:30
+Qty         : 100
+Trade P&L   : ₹-230.00 (-0.19%)
+Total P&L   : ₹129.00 (+0.01%)
+Closed      : 11
+

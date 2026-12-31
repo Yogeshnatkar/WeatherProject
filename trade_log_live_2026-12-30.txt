@@ -1,0 +1,144 @@
+ENTRY [SELL]
+Symbol      : MCX.NS
+Candle Time : 2026-12-30 09:15:00+05:30
+Signal Time : 2026-12-30 09:30:04.405783+05:30
+Signal LTP  : ₹3843.60
+Qty         : 25
+Value       : ₹96,090.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : GLENMARK.NS
+Candle Time : 2026-12-30 09:15:00+05:30
+Signal Time : 2026-12-30 09:30:08.292224+05:30
+Signal LTP  : ₹3313.10
+Qty         : 25
+Value       : ₹82,827.50
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : IREDA.NS
+Candle Time : 2026-12-30 09:15:00+05:30
+Signal Time : 2026-12-30 09:30:08.663934+05:30
+Signal LTP  : ₹116.65
+Qty         : 400
+Value       : ₹46,660.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : MCX.NS
+Entry       : ₹3843.60 @ 2026-12-30 09:30:04.405783+05:30
+Exit        : ₹3834.00 @ 2026-12-30 09:40:02.215313+05:30
+Qty         : 25
+Trade P&L   : ₹240.00 (+0.25%)
+Total P&L   : ₹240.00 (+0.25%)
+Closed      : 1
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : IREDA.NS
+Entry       : ₹116.65 @ 2026-12-30 09:30:08.663934+05:30
+Exit        : ₹116.22 @ 2026-12-30 09:40:07.327505+05:30
+Qty         : 400
+Trade P&L   : ₹-172.00 (-0.37%)
+Total P&L   : ₹68.00 (+0.05%)
+Closed      : 2
+
+ENTRY [SELL]
+Symbol      : BEL.NS
+Candle Time : 2026-12-30 09:30:00+05:30
+Signal Time : 2026-12-30 09:45:04.083794+05:30
+Signal LTP  : ₹403.10
+Qty         : 400
+Value       : ₹161,240.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : VOLTAS.NS
+Candle Time : 2026-12-30 09:30:00+05:30
+Signal Time : 2026-12-30 09:45:05.475267+05:30
+Signal LTP  : ₹1143.50
+Qty         : 100
+Value       : ₹114,350.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : GLENMARK.NS
+Entry       : ₹3313.10 @ 2026-12-30 09:30:08.292224+05:30
+Exit        : ₹3314.30 @ 2026-12-30 09:50:01.755048+05:30
+Qty         : 25
+Trade P&L   : ₹30.00 (+0.04%)
+Total P&L   : ₹98.00 (+0.04%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BEL.NS
+Entry       : ₹403.10 @ 2026-12-30 09:45:04.083794+05:30
+Exit        : ₹403.95 @ 2026-12-30 09:55:33.089199+05:30
+Qty         : 400
+Trade P&L   : ₹-340.00 (-0.21%)
+Total P&L   : ₹-242.00 (-0.06%)
+Closed      : 4
+
+ENTRY [SELL]
+Symbol      : MARUTI.NS
+Candle Time : 2026-12-30 09:45:00+05:30
+Signal Time : 2026-12-30 10:00:05.324738+05:30
+Signal LTP  : ₹13155.00
+Qty         : 25
+Value       : ₹328,875.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : MARUTI.NS
+Entry       : ₹13155.00 @ 2026-12-30 10:00:05.324738+05:30
+Exit        : ₹13164.00 @ 2026-12-30 10:05:03.929103+05:30
+Qty         : 25
+Trade P&L   : ₹-225.00 (-0.07%)
+Total P&L   : ₹-467.00 (-0.07%)
+Closed      : 5
+
+ENTRY [SELL]
+Symbol      : SBICARD.NS
+Candle Time : 2026-12-30 10:00:00+05:30
+Signal Time : 2026-12-30 10:15:04.812891+05:30
+Signal LTP  : ₹532.75
+Qty         : 400
+Value       : ₹213,100.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : VOLTAS.NS
+Entry       : ₹1143.50 @ 2026-12-30 09:45:05.475267+05:30
+Exit        : ₹1134.50 @ 2026-12-30 10:15:05.444032+05:30
+Qty         : 100
+Trade P&L   : ₹900.00 (+0.79%)
+Total P&L   : ₹433.00 (+0.05%)
+Closed      : 6
+
+ENTRY [SELL]
+Symbol      : OBEROIRLTY.NS
+Candle Time : 2026-12-30 11:00:00+05:30
+Signal Time : 2026-12-30 11:15:04.071771+05:30
+Signal LTP  : ₹1715.00
+Qty         : 100
+Value       : ₹171,500.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : OBEROIRLTY.NS
+Entry       : ₹1715.00 @ 2026-12-30 11:15:04.071771+05:30
+Exit        : ₹1716.70 @ 2026-12-30 11:25:04.648430+05:30
+Qty         : 100
+Trade P&L   : ₹-170.00 (-0.10%)
+Total P&L   : ₹263.00 (+0.03%)
+Closed      : 7
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SBICARD.NS
+Entry       : ₹532.75 @ 2026-12-30 10:15:04.812891+05:30
+Exit        : ₹527.00 @ 2026-12-30 11:25:06.466057+05:30
+Qty         : 400
+Trade P&L   : ₹2,300.00 (+1.08%)
+Total P&L   : ₹2,563.00 (+0.21%)
+Closed      : 8
+

@@ -1,0 +1,72 @@
+ENTRY [BUY]
+Symbol      : BANKINDIA.NS
+Entry Time  : 2026-11-27 09:15:00+05:30
+Entry Price : 162.75
+Qty         : 400
+Value       : 65,100.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BEL.NS
+Entry Time  : 2026-11-27 09:15:00+05:30
+Entry Price : 406.70
+Qty         : 400
+Value       : 162,680.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IOB.NS
+Entry Time  : 2026-11-27 09:45:00+05:30
+Entry Price : 31.23
+Qty         : 400
+Value       : 12,492.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : KPITTECH.NS
+Entry Time  : 2026-11-27 10:15:00+05:30
+Entry Price : 525.15
+Qty         : 400
+Value       : 210,060.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BEL.NS
+Entry Time  : 2026-11-27 09:15:00+05:30
+Entry Price : 407.85
+Qty         : 400
+Value       : 163,140.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : KPITTECH.NS
+Entry Time  : 2026-11-27 10:15:00+05:30
+Entry Price : 525.25
+Qty         : 400
+Value       : 210,100.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : BANKINDIA.NS
+Entry Time  : 2026-11-27 09:15:00+05:30
+Entry Price : 164.35
+Qty         : 400
+Value       : 65,740.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IOB.NS
+Entry Time  : 2026-11-27 09:45:00+05:30
+Entry Price : 31.23
+Qty         : 400
+Value       : 12,492.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : SUNPHARMA.NS
+Entry Time  : 2026-11-27 15:00:00+05:30
+Entry Price : 1905.00
+Qty         : 100
+Value       : 190,500.00
+Daily Strategy : True
+

@@ -1,0 +1,180 @@
+ENTRY [BUY]
+Symbol      : M&M.NS
+Candle Time : 2026-12-11 09:15:00+05:30
+Signal Time : 2026-12-11 09:30:00.640555+05:30
+Signal LTP  : ₹3430.80
+Qty         : 25
+Value       : ₹85,770.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : APOLLOTYRE.NS
+Candle Time : 2026-12-11 09:15:00+05:30
+Signal Time : 2026-12-11 09:30:00.842649+05:30
+Signal LTP  : ₹441.35
+Qty         : 400
+Value       : ₹176,540.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : PHOENIXLTD.NS
+Candle Time : 2026-12-11 09:15:00+05:30
+Signal Time : 2026-12-11 09:30:00.914388+05:30
+Signal LTP  : ₹2268.00
+Qty         : 100
+Value       : ₹226,800.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : TORNTPHARM.NS
+Candle Time : 2026-12-11 09:15:00+05:30
+Signal Time : 2026-12-11 09:30:02.955184+05:30
+Signal LTP  : ₹5000.00
+Qty         : 25
+Value       : ₹125,000.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : MARUTI.NS
+Candle Time : 2026-12-11 09:15:00+05:30
+Signal Time : 2026-12-11 09:30:03.308978+05:30
+Signal LTP  : ₹13687.00
+Qty         : 25
+Value       : ₹342,175.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : INDIGO.NS
+Candle Time : 2026-12-11 09:15:00+05:30
+Signal Time : 2026-12-11 09:30:03.428722+05:30
+Signal LTP  : ₹5692.00
+Qty         : 25
+Value       : ₹142,300.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : EXIDEIND.NS
+Candle Time : 2026-12-11 09:15:00+05:30
+Signal Time : 2026-12-11 09:30:05.044282+05:30
+Signal LTP  : ₹390.90
+Qty         : 400
+Value       : ₹156,360.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : NAVINFLUOR.NS
+Candle Time : 2026-12-11 09:15:00+05:30
+Signal Time : 2026-12-11 09:30:06.224871+05:30
+Signal LTP  : ₹11467.00
+Qty         : 25
+Value       : ₹286,675.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : BAJAJFINSV.NS
+Candle Time : 2026-12-11 09:15:00+05:30
+Signal Time : 2026-12-11 09:30:28.383760+05:30
+Signal LTP  : ₹1831.30
+Qty         : 100
+Value       : ₹183,130.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : MARUTI.NS
+Entry       : ₹13687.00 @ 2026-12-11 09:30:03.308978+05:30
+Exit        : ₹13661.00 @ 2026-12-11 09:35:06.096628+05:30
+Qty         : 25
+Trade P&L   : ₹-650.00 (-0.19%)
+Total P&L   : ₹-650.00 (-0.19%)
+Closed      : 1
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : BAJAJFINSV.NS
+Entry       : ₹1831.30 @ 2026-12-11 09:30:28.383760+05:30
+Exit        : ₹1826.80 @ 2026-12-11 09:40:01.872079+05:30
+Qty         : 100
+Trade P&L   : ₹-450.00 (-0.25%)
+Total P&L   : ₹-1,100.00 (-0.21%)
+Closed      : 2
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : EXIDEIND.NS
+Entry       : ₹390.90 @ 2026-12-11 09:30:05.044282+05:30
+Exit        : ₹391.95 @ 2026-12-11 09:40:02.248399+05:30
+Qty         : 400
+Trade P&L   : ₹420.00 (+0.27%)
+Total P&L   : ₹-680.00 (-0.10%)
+Closed      : 3
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : INDIGO.NS
+Entry       : ₹5692.00 @ 2026-12-11 09:30:03.428722+05:30
+Exit        : ₹5689.00 @ 2026-12-11 09:40:30.880237+05:30
+Qty         : 25
+Trade P&L   : ₹-75.00 (-0.05%)
+Total P&L   : ₹-755.00 (-0.09%)
+Closed      : 4
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : PHOENIXLTD.NS
+Entry       : ₹2268.00 @ 2026-12-11 09:30:00.914388+05:30
+Exit        : ₹2266.40 @ 2026-12-11 09:45:02.260159+05:30
+Qty         : 100
+Trade P&L   : ₹-160.00 (-0.07%)
+Total P&L   : ₹-915.00 (-0.09%)
+Closed      : 5
+
+ENTRY [SELL]
+Symbol      : SHREECEM.NS
+Candle Time : 2026-12-11 09:30:00+05:30
+Signal Time : 2026-12-11 09:45:03.900252+05:30
+Signal LTP  : ₹23835.00
+Qty         : 25
+Value       : ₹595,875.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : TORNTPHARM.NS
+Entry       : ₹5000.00 @ 2026-12-11 09:30:02.955184+05:30
+Exit        : ₹5001.50 @ 2026-12-11 09:50:02.455081+05:30
+Qty         : 25
+Trade P&L   : ₹37.50 (+0.03%)
+Total P&L   : ₹-877.50 (-0.07%)
+Closed      : 6
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SHREECEM.NS
+Entry       : ₹23835.00 @ 2026-12-11 09:45:03.900252+05:30
+Exit        : ₹23825.00 @ 2026-12-11 09:55:05.277866+05:30
+Qty         : 25
+Trade P&L   : ₹250.00 (+0.04%)
+Total P&L   : ₹-627.50 (-0.04%)
+Closed      : 7
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : APOLLOTYRE.NS
+Entry       : ₹441.35 @ 2026-12-11 09:30:00.842649+05:30
+Exit        : ₹449.40 @ 2026-12-11 09:55:06.490686+05:30
+Qty         : 400
+Trade P&L   : ₹3,220.00 (+1.82%)
+Total P&L   : ₹2,592.50 (+0.13%)
+Closed      : 8
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : NAVINFLUOR.NS
+Entry       : ₹11467.00 @ 2026-12-11 09:30:06.224871+05:30
+Exit        : ₹11487.00 @ 2026-12-11 10:00:04.046582+05:30
+Qty         : 25
+Trade P&L   : ₹500.00 (+0.17%)
+Total P&L   : ₹3,092.50 (+0.14%)
+Closed      : 9
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : M&M.NS
+Entry       : ₹3430.80 @ 2026-12-11 09:30:00.640555+05:30
+Exit        : ₹3448.00 @ 2026-12-11 10:01:16.616302+05:30
+Qty         : 25
+Trade P&L   : ₹430.00 (+0.50%)
+Total P&L   : ₹3,522.50 (+0.15%)
+Closed      : 10
+

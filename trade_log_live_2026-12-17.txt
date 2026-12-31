@@ -1,0 +1,90 @@
+ENTRY [SELL]
+Symbol      : ADANIPORTS.NS
+Candle Time : 2026-12-17 09:15:00+05:30
+Signal Time : 2026-12-17 09:30:00.766456+05:30
+Signal LTP  : ₹1825.10
+Qty         : 100
+Value       : ₹182,510.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : BAJAJHLDNG.NS
+Candle Time : 2026-12-17 09:15:00+05:30
+Signal Time : 2026-12-17 09:30:06.456922+05:30
+Signal LTP  : ₹11693.00
+Qty         : 25
+Value       : ₹292,325.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : PNB.NS
+Candle Time : 2026-12-17 09:30:00+05:30
+Signal Time : 2026-12-17 09:45:06.343751+05:30
+Signal LTP  : ₹144.15
+Qty         : 400
+Value       : ₹57,660.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ADANIPORTS.NS
+Entry       : ₹1825.10 @ 2026-12-17 09:30:00.766456+05:30
+Exit        : ₹1823.40 @ 2026-12-17 09:50:34.976490+05:30
+Qty         : 100
+Trade P&L   : ₹170.00 (+0.09%)
+Total P&L   : ₹170.00 (+0.09%)
+Closed      : 1
+
+ENTRY [BUY]
+Symbol      : APOLLOHOSP.NS
+Candle Time : 2026-12-17 10:00:00+05:30
+Signal Time : 2026-12-17 10:15:04.268572+05:30
+Signal LTP  : ₹9566.50
+Qty         : 25
+Value       : ₹239,162.50
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BAJAJHLDNG.NS
+Entry       : ₹11693.00 @ 2026-12-17 09:30:06.456922+05:30
+Exit        : ₹11544.00 @ 2026-12-17 10:15:05.409873+05:30
+Qty         : 25
+Trade P&L   : ₹3,725.00 (+1.27%)
+Total P&L   : ₹3,895.00 (+0.82%)
+Closed      : 2
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : PNB.NS
+Entry       : ₹144.15 @ 2026-12-17 09:45:06.343751+05:30
+Exit        : ₹144.30 @ 2026-12-17 10:15:06.844579+05:30
+Qty         : 400
+Trade P&L   : ₹-60.00 (-0.10%)
+Total P&L   : ₹3,835.00 (+0.72%)
+Closed      : 3
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : APOLLOHOSP.NS
+Entry       : ₹9566.50 @ 2026-12-17 10:15:04.268572+05:30
+Exit        : ₹9592.50 @ 2026-12-17 10:30:05.874604+05:30
+Qty         : 25
+Trade P&L   : ₹650.00 (+0.27%)
+Total P&L   : ₹4,485.00 (+0.58%)
+Closed      : 4
+
+ENTRY [SELL]
+Symbol      : AARTIIND.NS
+Candle Time : 2026-12-17 12:00:00+05:30
+Signal Time : 2026-12-17 12:15:04.411687+05:30
+Signal LTP  : ₹442.00
+Qty         : 400
+Value       : ₹176,800.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : AARTIIND.NS
+Entry       : ₹442.00 @ 2026-12-17 12:15:04.411687+05:30
+Exit        : ₹439.95 @ 2026-12-17 12:46:58.397055+05:30
+Qty         : 400
+Trade P&L   : ₹820.00 (+0.46%)
+Total P&L   : ₹5,305.00 (+0.56%)
+Closed      : 5
+

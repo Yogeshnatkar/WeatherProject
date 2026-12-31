@@ -1,0 +1,234 @@
+ENTRY [BUY]
+Symbol      : IRCON.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:00.864868+05:30
+Signal LTP  : ₹111.35
+Qty         : 400
+Value       : ₹44,540.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : DIXON.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:01.570053+05:30
+Signal LTP  : ₹13288.00
+Qty         : 25
+Value       : ₹332,200.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : AXISBANK.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:04.059509+05:30
+Signal LTP  : ₹1414.30
+Qty         : 100
+Value       : ₹141,430.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : LICHSGFIN.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:04.475041+05:30
+Signal LTP  : ₹607.65
+Qty         : 400
+Value       : ₹243,060.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : BEL.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:06.406514+05:30
+Signal LTP  : ₹415.85
+Qty         : 400
+Value       : ₹166,340.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : ESCORTS.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:06.682736+05:30
+Signal LTP  : ₹2591.90
+Qty         : 100
+Value       : ₹259,190.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : ASIANPAINT.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:07.271161+05:30
+Signal LTP  : ₹2578.00
+Qty         : 100
+Value       : ₹257,800.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : ICICIGI.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:08.264704+05:30
+Signal LTP  : ₹1760.00
+Qty         : 100
+Value       : ₹176,000.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : POONAWALLA.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:08.627754+05:30
+Signal LTP  : ₹516.00
+Qty         : 400
+Value       : ₹206,400.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : WIPRO.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:08.814454+05:30
+Signal LTP  : ₹193.04
+Qty         : 400
+Value       : ₹77,216.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : TRENT.NS
+Candle Time : 2026-12-01 09:15:00+05:30
+Signal Time : 2026-12-01 09:30:14.280314+05:30
+Signal LTP  : ₹3349.90
+Qty         : 25
+Value       : ₹83,747.50
+Mode        : PAPER
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : ESCORTS.NS
+Entry       : ₹2591.90 @ 2026-12-01 09:30:06.682736+05:30
+Exit        : ₹2575.60 @ 2026-12-01 09:30:34.100221+05:30
+Qty         : 100
+Trade P&L   : ₹-1,630.00 (-0.63%)
+Total P&L   : ₹-1,630.00 (-0.63%)
+Closed      : 1
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : DIXON.NS
+Entry       : ₹13288.00 @ 2026-12-01 09:30:01.570053+05:30
+Exit        : ₹13240.00 @ 2026-12-01 09:34:27.397846+05:30
+Qty         : 25
+Trade P&L   : ₹-1,200.00 (-0.36%)
+Total P&L   : ₹-2,830.00 (-0.48%)
+Closed      : 2
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : POONAWALLA.NS
+Entry       : ₹516.00 @ 2026-12-01 09:30:08.627754+05:30
+Exit        : ₹512.55 @ 2026-12-01 09:36:33.141119+05:30
+Qty         : 400
+Trade P&L   : ₹-1,380.00 (-0.67%)
+Total P&L   : ₹-4,210.00 (-0.53%)
+Closed      : 3
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : TRENT.NS
+Entry       : ₹3349.90 @ 2026-12-01 09:30:14.280314+05:30
+Exit        : ₹3344.70 @ 2026-12-01 09:40:00.385018+05:30
+Qty         : 25
+Trade P&L   : ₹-130.00 (-0.16%)
+Total P&L   : ₹-4,340.00 (-0.49%)
+Closed      : 4
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : WIPRO.NS
+Entry       : ₹193.04 @ 2026-12-01 09:30:08.814454+05:30
+Exit        : ₹193.40 @ 2026-12-01 09:40:00.926740+05:30
+Qty         : 400
+Trade P&L   : ₹144.00 (+0.19%)
+Total P&L   : ₹-4,196.00 (-0.44%)
+Closed      : 5
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : LICHSGFIN.NS
+Entry       : ₹607.65 @ 2026-12-01 09:30:04.475041+05:30
+Exit        : ₹607.00 @ 2026-12-01 09:40:04.508784+05:30
+Qty         : 400
+Trade P&L   : ₹-260.00 (-0.11%)
+Total P&L   : ₹-4,456.00 (-0.37%)
+Closed      : 6
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : ASIANPAINT.NS
+Entry       : ₹2578.00 @ 2026-12-01 09:30:07.271161+05:30
+Exit        : ₹2572.00 @ 2026-12-01 09:40:07.904430+05:30
+Qty         : 100
+Trade P&L   : ₹-600.00 (-0.23%)
+Total P&L   : ₹-5,056.00 (-0.35%)
+Closed      : 7
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : IRCON.NS
+Entry       : ₹111.35 @ 2026-12-01 09:30:00.864868+05:30
+Exit        : ₹110.90 @ 2026-12-01 09:45:04.407037+05:30
+Qty         : 400
+Trade P&L   : ₹-180.00 (-0.40%)
+Total P&L   : ₹-5,236.00 (-0.35%)
+Closed      : 8
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : ICICIGI.NS
+Entry       : ₹1760.00 @ 2026-12-01 09:30:08.264704+05:30
+Exit        : ₹1759.60 @ 2026-12-01 09:45:04.761366+05:30
+Qty         : 100
+Trade P&L   : ₹-40.00 (-0.02%)
+Total P&L   : ₹-5,276.00 (-0.31%)
+Closed      : 9
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : BEL.NS
+Entry       : ₹415.85 @ 2026-12-01 09:30:06.406514+05:30
+Exit        : ₹414.95 @ 2026-12-01 09:50:02.287484+05:30
+Qty         : 400
+Trade P&L   : ₹-360.00 (-0.22%)
+Total P&L   : ₹-5,636.00 (-0.31%)
+Closed      : 10
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : AXISBANK.NS
+Entry       : ₹1414.30 @ 2026-12-01 09:30:04.059509+05:30
+Exit        : ₹1411.10 @ 2026-12-01 09:51:22.174511+05:30
+Qty         : 100
+Trade P&L   : ₹-320.00 (-0.23%)
+Total P&L   : ₹-5,956.00 (-0.30%)
+Closed      : 11
+
+ENTRY [SELL]
+Symbol      : ATUL.NS
+Candle Time : 2026-12-01 10:15:00+05:30
+Signal Time : 2026-12-01 10:30:07.549908+05:30
+Signal LTP  : ₹5090.00
+Qty         : 25
+Value       : ₹127,250.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ATUL.NS
+Entry       : ₹5090.00 @ 2026-12-01 10:30:07.549908+05:30
+Exit        : ₹5096.50 @ 2026-12-01 10:35:58.112496+05:30
+Qty         : 25
+Trade P&L   : ₹-162.50 (-0.13%)
+Total P&L   : ₹-6,118.50 (-0.29%)
+Closed      : 12
+
+ENTRY [BUY]
+Symbol      : TIINDIA.NS
+Candle Time : 2026-12-01 11:45:00+05:30
+Signal Time : 2026-12-01 12:00:03.401528+05:30
+Signal LTP  : ₹2289.40
+Qty         : 100
+Value       : ₹228,940.00
+Mode        : PAPER
+
+EXIT [BUY] (PREV HL BREAK)
+Symbol      : TIINDIA.NS
+Entry       : ₹2289.40 @ 2026-12-01 12:00:03.401528+05:30
+Exit        : ₹2296.50 @ 2026-12-01 12:15:11.768335+05:30
+Qty         : 100
+Trade P&L   : ₹710.00 (+0.31%)
+Total P&L   : ₹-5,408.50 (-0.23%)
+Closed      : 13
+

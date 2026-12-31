@@ -1,0 +1,252 @@
+ENTRY [SELL]
+Symbol      : HEROMOTOCO.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:01.131008+05:30
+Signal LTP  : ₹5241.00
+Qty         : 25
+Value       : ₹131,025.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SHREECEM.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:03.826891+05:30
+Signal LTP  : ₹23190.00
+Qty         : 25
+Value       : ₹579,750.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : ESCORTS.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:04.921580+05:30
+Signal LTP  : ₹2426.40
+Qty         : 100
+Value       : ₹242,640.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : UNITDSPR.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:05.093472+05:30
+Signal LTP  : ₹1392.80
+Qty         : 100
+Value       : ₹139,280.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : IRCTC.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:06.081264+05:30
+Signal LTP  : ₹436.75
+Qty         : 400
+Value       : ₹174,700.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SHRIRAMFIN.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:06.375964+05:30
+Signal LTP  : ₹875.05
+Qty         : 400
+Value       : ₹350,020.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : MANAPPURAM.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:06.955570+05:30
+Signal LTP  : ₹253.10
+Qty         : 400
+Value       : ₹101,240.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : BAJAJHLDNG.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:07.216441+05:30
+Signal LTP  : ₹11602.00
+Qty         : 25
+Value       : ₹290,050.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : CHOLAFIN.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:07.556443+05:30
+Signal LTP  : ₹1742.60
+Qty         : 100
+Value       : ₹174,260.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : IOB.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:09.077962+05:30
+Signal LTP  : ₹29.18
+Qty         : 400
+Value       : ₹11,672.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : PETRONET.NS
+Candle Time : 2026-12-18 09:15:00+05:30
+Signal Time : 2026-12-18 09:30:15.341295+05:30
+Signal LTP  : ₹331.15
+Qty         : 400
+Value       : ₹132,460.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : UNITDSPR.NS
+Entry       : ₹1392.80 @ 2026-12-18 09:30:05.093472+05:30
+Exit        : ₹1397.80 @ 2026-12-18 09:36:20.489436+05:30
+Qty         : 100
+Trade P&L   : ₹-500.00 (-0.36%)
+Total P&L   : ₹-500.00 (-0.36%)
+Closed      : 1
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BAJAJHLDNG.NS
+Entry       : ₹11602.00 @ 2026-12-18 09:30:07.216441+05:30
+Exit        : ₹11618.00 @ 2026-12-18 09:40:01.619208+05:30
+Qty         : 25
+Trade P&L   : ₹-400.00 (-0.14%)
+Total P&L   : ₹-900.00 (-0.21%)
+Closed      : 2
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : IOB.NS
+Entry       : ₹29.18 @ 2026-12-18 09:30:09.077962+05:30
+Exit        : ₹29.24 @ 2026-12-18 09:40:02.888074+05:30
+Qty         : 400
+Trade P&L   : ₹-24.00 (-0.21%)
+Total P&L   : ₹-924.00 (-0.21%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SHREECEM.NS
+Entry       : ₹23190.00 @ 2026-12-18 09:30:03.826891+05:30
+Exit        : ₹23220.00 @ 2026-12-18 09:40:04.045112+05:30
+Qty         : 25
+Trade P&L   : ₹-750.00 (-0.13%)
+Total P&L   : ₹-1,674.00 (-0.16%)
+Closed      : 4
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : MANAPPURAM.NS
+Entry       : ₹253.10 @ 2026-12-18 09:30:06.955570+05:30
+Exit        : ₹253.35 @ 2026-12-18 09:40:55.152822+05:30
+Qty         : 400
+Trade P&L   : ₹-100.00 (-0.10%)
+Total P&L   : ₹-1,774.00 (-0.16%)
+Closed      : 5
+
+ENTRY [SELL]
+Symbol      : PERSISTENT.NS
+Candle Time : 2026-12-18 09:30:00+05:30
+Signal Time : 2026-12-18 09:45:00.723374+05:30
+Signal LTP  : ₹6230.50
+Qty         : 25
+Value       : ₹155,762.50
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : CHOLAFIN.NS
+Entry       : ₹1742.60 @ 2026-12-18 09:30:07.556443+05:30
+Exit        : ₹1740.00 @ 2026-12-18 09:45:01.321790+05:30
+Qty         : 100
+Trade P&L   : ₹260.00 (+0.15%)
+Total P&L   : ₹-1,514.00 (-0.12%)
+Closed      : 6
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SHRIRAMFIN.NS
+Entry       : ₹875.05 @ 2026-12-18 09:30:06.375964+05:30
+Exit        : ₹873.45 @ 2026-12-18 09:45:06.620654+05:30
+Qty         : 400
+Trade P&L   : ₹640.00 (+0.18%)
+Total P&L   : ₹-874.00 (-0.05%)
+Closed      : 7
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : PETRONET.NS
+Entry       : ₹331.15 @ 2026-12-18 09:30:15.341295+05:30
+Exit        : ₹331.00 @ 2026-12-18 09:47:23.803179+05:30
+Qty         : 400
+Trade P&L   : ₹60.00 (+0.05%)
+Total P&L   : ₹-814.00 (-0.05%)
+Closed      : 8
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : HEROMOTOCO.NS
+Entry       : ₹5241.00 @ 2026-12-18 09:30:01.131008+05:30
+Exit        : ₹5245.00 @ 2026-12-18 09:50:15.418870+05:30
+Qty         : 25
+Trade P&L   : ₹-100.00 (-0.08%)
+Total P&L   : ₹-914.00 (-0.05%)
+Closed      : 9
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : ESCORTS.NS
+Entry       : ₹2426.40 @ 2026-12-18 09:30:04.921580+05:30
+Exit        : ₹2425.60 @ 2026-12-18 09:50:23.206005+05:30
+Qty         : 100
+Trade P&L   : ₹80.00 (+0.03%)
+Total P&L   : ₹-834.00 (-0.04%)
+Closed      : 10
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : PERSISTENT.NS
+Entry       : ₹6230.50 @ 2026-12-18 09:45:00.723374+05:30
+Exit        : ₹6237.50 @ 2026-12-18 09:55:36.216763+05:30
+Qty         : 25
+Trade P&L   : ₹-175.00 (-0.11%)
+Total P&L   : ₹-1,009.00 (-0.04%)
+Closed      : 11
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : IRCTC.NS
+Entry       : ₹436.75 @ 2026-12-18 09:30:06.081264+05:30
+Exit        : ₹434.80 @ 2026-12-18 09:56:22.903623+05:30
+Qty         : 400
+Trade P&L   : ₹780.00 (+0.45%)
+Total P&L   : ₹-229.00 (-0.01%)
+Closed      : 12
+
+ENTRY [SELL]
+Symbol      : TVSMOTOR.NS
+Candle Time : 2026-12-18 11:15:00+05:30
+Signal Time : 2026-12-18 11:30:04.305712+05:30
+Signal LTP  : ₹4325.10
+Qty         : 25
+Value       : ₹108,127.50
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : TVSMOTOR.NS
+Entry       : ₹4325.10 @ 2026-12-18 11:30:04.305712+05:30
+Exit        : ₹4331.00 @ 2026-12-18 11:41:05.674997+05:30
+Qty         : 25
+Trade P&L   : ₹-147.50 (-0.14%)
+Total P&L   : ₹-376.50 (-0.01%)
+Closed      : 13
+
+ENTRY [SELL]
+Symbol      : IEX.NS
+Candle Time : 2026-12-18 13:15:00+05:30
+Signal Time : 2026-12-18 13:30:06.936688+05:30
+Signal LTP  : ₹109.39
+Qty         : 400
+Value       : ₹43,756.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : IEX.NS
+Entry       : ₹109.39 @ 2026-12-18 13:30:06.936688+05:30
+Exit        : ₹109.41 @ 2026-12-18 13:50:14.584638+05:30
+Qty         : 400
+Trade P&L   : ₹-8.00 (-0.02%)
+Total P&L   : ₹-384.50 (-0.01%)
+Closed      : 14
+

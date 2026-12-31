@@ -1,0 +1,184 @@
+ENTRY [SELL]
+Symbol      : ADANIGREEN.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 1042.60
+Qty         : 100
+Value       : 104,260.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : TORNTPHARM.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 5136.00
+Qty         : 50
+Value       : 256,800.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RELIANCE.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 1230.40
+Qty         : 100
+Value       : 123,040.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : INDUSTOWER.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 366.65
+Qty         : 400
+Value       : 146,660.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NMDC.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 65.12
+Qty         : 400
+Value       : 26,048.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUPREMEIND.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 2916.70
+Qty         : 100
+Value       : 291,670.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : EICHERMOT.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 8352.50
+Qty         : 50
+Value       : 417,625.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MARUTI.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 13382.00
+Qty         : 50
+Value       : 669,100.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TATAPOWER.NS
+Entry Time  : 2026-12-24 09:30:00+05:30
+Entry Price : 320.10
+Qty         : 400
+Value       : 128,040.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIPORTS.NS
+Entry Time  : 2026-12-24 09:30:00+05:30
+Entry Price : 1812.70
+Qty         : 100
+Value       : 181,270.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HDFCAMC.NS
+Entry Time  : 2026-12-24 09:30:00+05:30
+Entry Price : 2654.10
+Qty         : 100
+Value       : 265,410.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SBICARD.NS
+Entry Time  : 2026-12-24 10:45:00+05:30
+Entry Price : 541.30
+Qty         : 400
+Value       : 216,520.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Entry Time  : 2026-12-24 11:30:00+05:30
+Entry Price : 31.30
+Qty         : 400
+Value       : 12,520.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : RELIANCE.NS
+Entry Time  : 2026-12-24 09:30:00+05:30
+Entry Price : 1230.80
+Qty         : 100
+Value       : 123,080.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIPORTS.NS
+Entry Time  : 2026-12-24 09:30:00+05:30
+Entry Price : 1810.80
+Qty         : 100
+Value       : 181,080.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : INDUSTOWER.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 366.85
+Qty         : 400
+Value       : 146,740.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NMDC.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 65.24
+Qty         : 400
+Value       : 26,096.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUPREMEIND.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 2918.00
+Qty         : 100
+Value       : 291,800.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TATAPOWER.NS
+Entry Time  : 2026-12-24 09:30:00+05:30
+Entry Price : 318.80
+Qty         : 400
+Value       : 127,520.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : TORNTPHARM.NS
+Entry Time  : 2026-12-24 09:15:00+05:30
+Entry Price : 5135.50
+Qty         : 50
+Value       : 256,775.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Entry Time  : 2026-12-24 11:30:00+05:30
+Entry Price : 31.24
+Qty         : 400
+Value       : 12,496.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SBICARD.NS
+Entry Time  : 2026-12-24 10:45:00+05:30
+Entry Price : 541.30
+Qty         : 400
+Value       : 216,520.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : HDFCAMC.NS
+Entry Time  : 2026-12-24 09:30:00+05:30
+Entry Price : 2654.10
+Qty         : 100
+Value       : 265,410.00
+Daily Strategy : True
+

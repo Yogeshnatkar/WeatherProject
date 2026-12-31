@@ -1,0 +1,396 @@
+ENTRY [BUY]
+Symbol      : BHARTIARTL.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:16:37.111860+05:30
+Signal LTP  : ₹2149.10
+Qty         : 100
+Value       : ₹214,910.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : COFORGE.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:16:48.797392+05:30
+Signal LTP  : ₹2054.50
+Qty         : 100
+Value       : ₹205,450.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : GAIL.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:17:24.914852+05:30
+Signal LTP  : ₹187.93
+Qty         : 400
+Value       : ₹75,172.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : GODREJPROP.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:18:51.290006+05:30
+Signal LTP  : ₹1876.30
+Qty         : 100
+Value       : ₹187,630.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : SHRIRAMFIN.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:20:59.477303+05:30
+Signal LTP  : ₹984.00
+Qty         : 400
+Value       : ₹393,600.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : DLF.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:21:43.760029+05:30
+Signal LTP  : ₹764.80
+Qty         : 400
+Value       : ₹305,920.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : ULTRACEMCO.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:22:46.838446+05:30
+Signal LTP  : ₹12339.00
+Qty         : 25
+Value       : ₹308,475.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : SBILIFE.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:22:59.441787+05:30
+Signal LTP  : ₹1806.90
+Qty         : 100
+Value       : ₹180,690.00
+Mode        : PAPER
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : COFORGE.NS
+Entry       : ₹2054.50 @ 2026-11-18 09:16:48.797392+05:30
+Exit        : ₹2041.30 @ 2026-11-18 09:23:14.133731+05:30
+Qty         : 100
+Trade P&L   : ₹-1,320.00 (-0.64%)
+Total P&L   : ₹-1,320.00 (-0.64%)
+Closed      : 1
+
+EXIT [BUY] (5m RULE)
+Symbol      : BHARTIARTL.NS
+Entry       : ₹2149.10 @ 2026-11-18 09:16:37.111860+05:30
+Exit        : ₹2142.10 @ 2026-11-18 09:25:01.702102+05:30
+Qty         : 100
+Trade P&L   : ₹-700.00 (-0.33%)
+Total P&L   : ₹-2,020.00 (-0.48%)
+Closed      : 2
+
+ENTRY [BUY]
+Symbol      : GRANULES.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:25:05.813153+05:30
+Signal LTP  : ₹815.90
+Qty         : 400
+Value       : ₹326,360.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : PETRONET.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:25:13.340069+05:30
+Signal LTP  : ₹329.85
+Qty         : 400
+Value       : ₹131,940.00
+Mode        : PAPER
+
+EXIT [BUY] (5m RULE)
+Symbol      : GODREJPROP.NS
+Entry       : ₹1876.30 @ 2026-11-18 09:18:51.290006+05:30
+Exit        : ₹1878.60 @ 2026-11-18 09:25:15.051453+05:30
+Qty         : 100
+Trade P&L   : ₹230.00 (+0.12%)
+Total P&L   : ₹-1,790.00 (-0.29%)
+Closed      : 3
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : DLF.NS
+Entry       : ₹764.80 @ 2026-11-18 09:21:43.760029+05:30
+Exit        : ₹761.50 @ 2026-11-18 09:25:49.015436+05:30
+Qty         : 400
+Trade P&L   : ₹-1,320.00 (-0.43%)
+Total P&L   : ₹-3,110.00 (-0.34%)
+Closed      : 4
+
+ENTRY [BUY]
+Symbol      : SRF.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:25:55.157234+05:30
+Signal LTP  : ₹2464.60
+Qty         : 100
+Value       : ₹246,460.00
+Mode        : PAPER
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : SHRIRAMFIN.NS
+Entry       : ₹984.00 @ 2026-11-18 09:20:59.477303+05:30
+Exit        : ₹980.60 @ 2026-11-18 09:27:13.930227+05:30
+Qty         : 400
+Trade P&L   : ₹-1,360.00 (-0.35%)
+Total P&L   : ₹-4,470.00 (-0.34%)
+Closed      : 5
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : ULTRACEMCO.NS
+Entry       : ₹12339.00 @ 2026-11-18 09:22:46.838446+05:30
+Exit        : ₹12289.00 @ 2026-11-18 09:27:20.266712+05:30
+Qty         : 25
+Trade P&L   : ₹-1,250.00 (-0.41%)
+Total P&L   : ₹-5,720.00 (-0.35%)
+Closed      : 6
+
+EXIT [BUY] (MAX LOSS SL)
+Symbol      : SRF.NS
+Entry       : ₹2464.60 @ 2026-11-18 09:25:55.157234+05:30
+Exit        : ₹2452.00 @ 2026-11-18 09:28:27.742646+05:30
+Qty         : 100
+Trade P&L   : ₹-1,260.00 (-0.51%)
+Total P&L   : ₹-6,980.00 (-0.37%)
+Closed      : 7
+
+ENTRY [BUY]
+Symbol      : HDFCAMC.NS
+Candle Time : 2026-11-18 09:15:00+05:30
+Signal Time : 2026-11-18 09:29:02.824029+05:30
+Signal LTP  : ₹2702.20
+Qty         : 100
+Value       : ₹270,220.00
+Mode        : PAPER
+
+EXIT [BUY] (5m RULE)
+Symbol      : PETRONET.NS
+Entry       : ₹329.85 @ 2026-11-18 09:25:13.340069+05:30
+Exit        : ₹329.40 @ 2026-11-18 09:30:02.462960+05:30
+Qty         : 400
+Trade P&L   : ₹-180.00 (-0.14%)
+Total P&L   : ₹-7,160.00 (-0.36%)
+Closed      : 8
+
+EXIT [BUY] (5m RULE)
+Symbol      : GRANULES.NS
+Entry       : ₹815.90 @ 2026-11-18 09:25:05.813153+05:30
+Exit        : ₹813.25 @ 2026-11-18 09:30:03.552127+05:30
+Qty         : 400
+Trade P&L   : ₹-1,060.00 (-0.32%)
+Total P&L   : ₹-8,220.00 (-0.35%)
+Closed      : 9
+
+EXIT [BUY] (5m RULE)
+Symbol      : HDFCAMC.NS
+Entry       : ₹2702.20 @ 2026-11-18 09:29:02.824029+05:30
+Exit        : ₹2705.90 @ 2026-11-18 09:30:04.697171+05:30
+Qty         : 100
+Trade P&L   : ₹370.00 (+0.14%)
+Total P&L   : ₹-7,850.00 (-0.30%)
+Closed      : 10
+
+EXIT [BUY] (5m RULE)
+Symbol      : GAIL.NS
+Entry       : ₹187.93 @ 2026-11-18 09:17:24.914852+05:30
+Exit        : ₹189.56 @ 2026-11-18 09:30:05.575652+05:30
+Qty         : 400
+Trade P&L   : ₹652.00 (+0.87%)
+Total P&L   : ₹-7,198.00 (-0.27%)
+Closed      : 11
+
+EXIT [BUY] (5m RULE)
+Symbol      : SBILIFE.NS
+Entry       : ₹1806.90 @ 2026-11-18 09:22:59.441787+05:30
+Exit        : ₹1795.50 @ 2026-11-18 09:30:06.662842+05:30
+Qty         : 100
+Trade P&L   : ₹-1,140.00 (-0.63%)
+Total P&L   : ₹-8,338.00 (-0.29%)
+Closed      : 12
+
+ENTRY [BUY]
+Symbol      : IGL.NS
+Candle Time : 2026-11-18 09:45:00+05:30
+Signal Time : 2026-11-18 09:50:06.209757+05:30
+Signal LTP  : ₹146.42
+Qty         : 400
+Value       : ₹58,568.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : RBLBANK.NS
+Candle Time : 2026-11-18 09:45:00+05:30
+Signal Time : 2026-11-18 09:50:22.354216+05:30
+Signal LTP  : ₹385.85
+Qty         : 400
+Value       : ₹154,340.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : HDFCBANK.NS
+Candle Time : 2026-11-18 09:45:00+05:30
+Signal Time : 2026-11-18 09:53:59.575033+05:30
+Signal LTP  : ₹810.20
+Qty         : 400
+Value       : ₹324,080.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : CDSL.NS
+Candle Time : 2026-11-18 09:45:00+05:30
+Signal Time : 2026-11-18 09:54:32.227239+05:30
+Signal LTP  : ₹1437.90
+Qty         : 100
+Value       : ₹143,790.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : LODHA.NS
+Candle Time : 2026-11-18 09:45:00+05:30
+Signal Time : 2026-11-18 09:55:07.208966+05:30
+Signal LTP  : ₹1211.60
+Qty         : 100
+Value       : ₹121,160.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : CENTRALBK.NS
+Candle Time : 2026-11-18 09:45:00+05:30
+Signal Time : 2026-11-18 09:55:29.443793+05:30
+Signal LTP  : ₹32.36
+Qty         : 400
+Value       : ₹12,944.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : DABUR.NS
+Candle Time : 2026-11-18 09:45:00+05:30
+Signal Time : 2026-11-18 09:57:35.752173+05:30
+Signal LTP  : ₹381.35
+Qty         : 400
+Value       : ₹152,540.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : UNIONBANK.NS
+Candle Time : 2026-11-18 09:45:00+05:30
+Signal Time : 2026-11-18 09:57:41.742233+05:30
+Signal LTP  : ₹206.19
+Qty         : 400
+Value       : ₹82,476.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : INDUSINDBK.NS
+Candle Time : 2026-11-18 09:45:00+05:30
+Signal Time : 2026-11-18 09:58:04.711165+05:30
+Signal LTP  : ₹915.75
+Qty         : 400
+Value       : ₹366,300.00
+Mode        : PAPER
+
+ENTRY [BUY]
+Symbol      : YESBANK.NS
+Candle Time : 2026-11-18 09:45:00+05:30
+Signal Time : 2026-11-18 09:58:14.186368+05:30
+Signal LTP  : ₹17.65
+Qty         : 400
+Value       : ₹7,060.00
+Mode        : PAPER
+
+EXIT [BUY] (5m RULE)
+Symbol      : CDSL.NS
+Entry       : ₹1437.90 @ 2026-11-18 09:54:32.227239+05:30
+Exit        : ₹1435.10 @ 2026-11-18 10:00:02.915978+05:30
+Qty         : 100
+Trade P&L   : ₹-280.00 (-0.19%)
+Total P&L   : ₹-8,618.00 (-0.29%)
+Closed      : 13
+
+EXIT [BUY] (5m RULE)
+Symbol      : IGL.NS
+Entry       : ₹146.42 @ 2026-11-18 09:50:06.209757+05:30
+Exit        : ₹146.40 @ 2026-11-18 10:00:03.512193+05:30
+Qty         : 400
+Trade P&L   : ₹-8.00 (-0.01%)
+Total P&L   : ₹-8,626.00 (-0.28%)
+Closed      : 14
+
+EXIT [BUY] (5m RULE)
+Symbol      : HDFCBANK.NS
+Entry       : ₹810.20 @ 2026-11-18 09:53:59.575033+05:30
+Exit        : ₹810.40 @ 2026-11-18 10:05:13.315789+05:30
+Qty         : 400
+Trade P&L   : ₹80.00 (+0.02%)
+Total P&L   : ₹-8,546.00 (-0.25%)
+Closed      : 15
+
+EXIT [BUY] (5m RULE)
+Symbol      : DABUR.NS
+Entry       : ₹381.35 @ 2026-11-18 09:57:35.752173+05:30
+Exit        : ₹382.10 @ 2026-11-18 10:15:09.662528+05:30
+Qty         : 400
+Trade P&L   : ₹300.00 (+0.20%)
+Total P&L   : ₹-8,246.00 (-0.23%)
+Closed      : 16
+
+EXIT [BUY] (5m RULE)
+Symbol      : RBLBANK.NS
+Entry       : ₹385.85 @ 2026-11-18 09:50:22.354216+05:30
+Exit        : ₹387.00 @ 2026-11-18 10:15:13.208141+05:30
+Qty         : 400
+Trade P&L   : ₹460.00 (+0.30%)
+Total P&L   : ₹-7,786.00 (-0.21%)
+Closed      : 17
+
+EXIT [BUY] (5m RULE)
+Symbol      : LODHA.NS
+Entry       : ₹1211.60 @ 2026-11-18 09:55:07.208966+05:30
+Exit        : ₹1217.60 @ 2026-11-18 10:15:39.567519+05:30
+Qty         : 100
+Trade P&L   : ₹600.00 (+0.50%)
+Total P&L   : ₹-7,186.00 (-0.19%)
+Closed      : 18
+
+EXIT [BUY] (5m RULE)
+Symbol      : INDUSINDBK.NS
+Entry       : ₹915.75 @ 2026-11-18 09:58:04.711165+05:30
+Exit        : ₹917.50 @ 2026-11-18 10:16:14.971065+05:30
+Qty         : 400
+Trade P&L   : ₹700.00 (+0.19%)
+Total P&L   : ₹-6,486.00 (-0.16%)
+Closed      : 19
+
+EXIT [BUY] (5m RULE)
+Symbol      : UNIONBANK.NS
+Entry       : ₹206.19 @ 2026-11-18 09:57:41.742233+05:30
+Exit        : ₹206.83 @ 2026-11-18 10:20:04.575775+05:30
+Qty         : 400
+Trade P&L   : ₹256.00 (+0.31%)
+Total P&L   : ₹-6,230.00 (-0.15%)
+Closed      : 20
+
+EXIT [BUY] (5m RULE)
+Symbol      : YESBANK.NS
+Entry       : ₹17.65 @ 2026-11-18 09:58:14.186368+05:30
+Exit        : ₹17.68 @ 2026-11-18 10:20:04.953838+05:30
+Qty         : 400
+Trade P&L   : ₹12.00 (+0.17%)
+Total P&L   : ₹-6,218.00 (-0.15%)
+Closed      : 21
+
+EXIT [BUY] (5m RULE)
+Symbol      : CENTRALBK.NS
+Entry       : ₹32.36 @ 2026-11-18 09:55:29.443793+05:30
+Exit        : ₹32.55 @ 2026-11-18 10:21:30.944058+05:30
+Qty         : 400
+Trade P&L   : ₹76.00 (+0.59%)
+Total P&L   : ₹-6,142.00 (-0.14%)
+Closed      : 22
+

@@ -1,0 +1,252 @@
+ENTRY [SELL]
+Symbol      : YESBANK.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:00.188228+05:30
+Signal LTP  : ₹17.57
+Qty         : 400
+Value       : ₹7,028.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : AMBUJACEM.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:00.938217+05:30
+Signal LTP  : ₹377.25
+Qty         : 400
+Value       : ₹150,900.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : DLF.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:01.658130+05:30
+Signal LTP  : ₹791.35
+Qty         : 400
+Value       : ₹316,540.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : SBIN.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:02.380437+05:30
+Signal LTP  : ₹1127.80
+Qty         : 100
+Value       : ₹112,780.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : BANDHANBNK.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:02.916323+05:30
+Signal LTP  : ₹163.98
+Qty         : 400
+Value       : ₹65,592.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : IDFCFIRSTB.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:03.261701+05:30
+Signal LTP  : ₹86.23
+Qty         : 400
+Value       : ₹34,492.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : PNBHOUSING.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:03.654075+05:30
+Signal LTP  : ₹1147.60
+Qty         : 100
+Value       : ₹114,760.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : TECHM.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:04.004590+05:30
+Signal LTP  : ₹903.90
+Qty         : 400
+Value       : ₹361,560.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : WIPRO.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:04.033282+05:30
+Signal LTP  : ₹192.05
+Qty         : 400
+Value       : ₹76,820.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : PNB.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:04.649933+05:30
+Signal LTP  : ₹147.94
+Qty         : 400
+Value       : ₹59,176.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : BANKBARODA.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:15.775279+05:30
+Signal LTP  : ₹274.85
+Qty         : 400
+Value       : ₹109,940.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : CANBK.NS
+Candle Time : 2026-12-03 09:15:00+05:30
+Signal Time : 2026-12-03 09:30:24.810772+05:30
+Signal LTP  : ₹129.70
+Qty         : 400
+Value       : ₹51,880.00
+Mode        : PAPER
+
+EXIT [SELL] (MAX LOSS SL)
+Symbol      : DLF.NS
+Entry       : ₹791.35 @ 2026-12-03 09:30:01.658130+05:30
+Exit        : ₹794.45 @ 2026-12-03 09:32:20.516584+05:30
+Qty         : 400
+Trade P&L   : ₹-1,240.00 (-0.39%)
+Total P&L   : ₹-1,240.00 (-0.39%)
+Closed      : 1
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : YESBANK.NS
+Entry       : ₹17.57 @ 2026-12-03 09:30:00.188228+05:30
+Exit        : ₹17.63 @ 2026-12-03 09:40:02.031308+05:30
+Qty         : 400
+Trade P&L   : ₹-24.00 (-0.34%)
+Total P&L   : ₹-1,264.00 (-0.39%)
+Closed      : 2
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : IDFCFIRSTB.NS
+Entry       : ₹86.23 @ 2026-12-03 09:30:03.261701+05:30
+Exit        : ₹86.50 @ 2026-12-03 09:40:02.263019+05:30
+Qty         : 400
+Trade P&L   : ₹-108.00 (-0.31%)
+Total P&L   : ₹-1,372.00 (-0.38%)
+Closed      : 3
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BANDHANBNK.NS
+Entry       : ₹163.98 @ 2026-12-03 09:30:02.916323+05:30
+Exit        : ₹164.43 @ 2026-12-03 09:40:50.433179+05:30
+Qty         : 400
+Trade P&L   : ₹-180.00 (-0.27%)
+Total P&L   : ₹-1,552.00 (-0.37%)
+Closed      : 4
+
+ENTRY [SELL]
+Symbol      : NLCINDIA.NS
+Candle Time : 2026-12-03 09:30:00+05:30
+Signal Time : 2026-12-03 09:45:03.906077+05:30
+Signal LTP  : ₹232.03
+Qty         : 400
+Value       : ₹92,812.00
+Mode        : PAPER
+
+ENTRY [SELL]
+Symbol      : EXIDEIND.NS
+Candle Time : 2026-12-03 09:30:00+05:30
+Signal Time : 2026-12-03 09:45:04.356025+05:30
+Signal LTP  : ₹384.65
+Qty         : 400
+Value       : ₹153,860.00
+Mode        : PAPER
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : TECHM.NS
+Entry       : ₹903.90 @ 2026-12-03 09:30:04.004590+05:30
+Exit        : ₹900.05 @ 2026-12-03 09:50:00.777237+05:30
+Qty         : 400
+Trade P&L   : ₹1,540.00 (+0.43%)
+Total P&L   : ₹-12.00 (-0.00%)
+Closed      : 5
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : CANBK.NS
+Entry       : ₹129.70 @ 2026-12-03 09:30:24.810772+05:30
+Exit        : ₹129.08 @ 2026-12-03 09:50:20.387874+05:30
+Qty         : 400
+Trade P&L   : ₹248.00 (+0.48%)
+Total P&L   : ₹236.00 (+0.03%)
+Closed      : 6
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : PNB.NS
+Entry       : ₹147.94 @ 2026-12-03 09:30:04.649933+05:30
+Exit        : ₹147.00 @ 2026-12-03 10:00:01.843887+05:30
+Qty         : 400
+Trade P&L   : ₹376.00 (+0.64%)
+Total P&L   : ₹612.00 (+0.07%)
+Closed      : 7
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : AMBUJACEM.NS
+Entry       : ₹377.25 @ 2026-12-03 09:30:00.938217+05:30
+Exit        : ₹373.40 @ 2026-12-03 10:00:03.599081+05:30
+Qty         : 400
+Trade P&L   : ₹1,540.00 (+1.02%)
+Total P&L   : ₹2,152.00 (+0.21%)
+Closed      : 8
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : NLCINDIA.NS
+Entry       : ₹232.03 @ 2026-12-03 09:45:03.906077+05:30
+Exit        : ₹231.72 @ 2026-12-03 10:00:05.772378+05:30
+Qty         : 400
+Trade P&L   : ₹124.00 (+0.13%)
+Total P&L   : ₹2,276.00 (+0.20%)
+Closed      : 9
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : PNBHOUSING.NS
+Entry       : ₹1147.60 @ 2026-12-03 09:30:03.654075+05:30
+Exit        : ₹1140.00 @ 2026-12-03 10:00:09.261670+05:30
+Qty         : 100
+Trade P&L   : ₹760.00 (+0.66%)
+Total P&L   : ₹3,036.00 (+0.24%)
+Closed      : 10
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : BANKBARODA.NS
+Entry       : ₹274.85 @ 2026-12-03 09:30:15.775279+05:30
+Exit        : ₹275.15 @ 2026-12-03 10:06:02.265802+05:30
+Qty         : 400
+Trade P&L   : ₹-120.00 (-0.11%)
+Total P&L   : ₹2,916.00 (+0.21%)
+Closed      : 11
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : SBIN.NS
+Entry       : ₹1127.80 @ 2026-12-03 09:30:02.380437+05:30
+Exit        : ₹1122.30 @ 2026-12-03 10:15:08.835676+05:30
+Qty         : 100
+Trade P&L   : ₹550.00 (+0.49%)
+Total P&L   : ₹3,466.00 (+0.23%)
+Closed      : 12
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : EXIDEIND.NS
+Entry       : ₹384.65 @ 2026-12-03 09:45:04.356025+05:30
+Exit        : ₹384.15 @ 2026-12-03 10:20:09.084842+05:30
+Qty         : 400
+Trade P&L   : ₹200.00 (+0.13%)
+Total P&L   : ₹3,666.00 (+0.22%)
+Closed      : 13
+
+EXIT [SELL] (PREV HL BREAK)
+Symbol      : WIPRO.NS
+Entry       : ₹192.05 @ 2026-12-03 09:30:04.033282+05:30
+Exit        : ₹191.27 @ 2026-12-03 10:28:48.291617+05:30
+Qty         : 400
+Trade P&L   : ₹312.00 (+0.41%)
+Total P&L   : ₹3,978.00 (+0.23%)
+Closed      : 14
+

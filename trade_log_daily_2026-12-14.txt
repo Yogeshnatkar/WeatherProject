@@ -1,0 +1,216 @@
+ENTRY [SELL]
+Symbol      : RVNL.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 187.45
+Qty         : 400
+Value       : 74,980.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IRCON.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 107.55
+Qty         : 400
+Value       : 43,020.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NLCINDIA.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 224.91
+Qty         : 400
+Value       : 89,964.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : LICHSGFIN.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 574.15
+Qty         : 400
+Value       : 229,660.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : COLPAL.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 1715.60
+Qty         : 100
+Value       : 171,560.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : LICI.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 404.95
+Qty         : 400
+Value       : 161,980.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NESTLEIND.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 1288.90
+Qty         : 100
+Value       : 128,890.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANIPORTS.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 1873.50
+Qty         : 100
+Value       : 187,350.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ESCORTS.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 2559.40
+Qty         : 100
+Value       : 255,940.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : IRFC.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 79.65
+Qty         : 400
+Value       : 31,860.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MAZDOCK.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 1921.20
+Qty         : 100
+Value       : 192,120.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : NMDC.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 66.53
+Qty         : 400
+Value       : 26,612.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TRENT.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 3204.00
+Qty         : 50
+Value       : 160,200.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : VBL.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 418.90
+Qty         : 400
+Value       : 167,560.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : OIL.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 424.90
+Qty         : 400
+Value       : 169,960.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SUZLON.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 33.76
+Qty         : 400
+Value       : 13,504.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : MANAPPURAM.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 262.85
+Qty         : 400
+Value       : 105,140.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DIXON.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 12405.00
+Qty         : 50
+Value       : 620,250.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ADANITOTALGAS.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 539.00
+Qty         : 400
+Value       : 215,600.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : AMBUJACEM.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 365.10
+Qty         : 400
+Value       : 146,040.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : JSWSTEEL.NS
+Entry Time  : 2026-12-14 09:15:00+05:30
+Entry Price : 1307.40
+Qty         : 100
+Value       : 130,740.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : DEEPAKNTR.NS
+Entry Time  : 2026-12-14 09:30:00+05:30
+Entry Price : 1619.80
+Qty         : 100
+Value       : 161,980.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : ASTRAL.NS
+Entry Time  : 2026-12-14 09:30:00+05:30
+Entry Price : 1236.00
+Qty         : 100
+Value       : 123,600.00
+Daily Strategy : True
+
+ENTRY [BUY]
+Symbol      : VOLTAS.NS
+Entry Time  : 2026-12-14 09:45:00+05:30
+Entry Price : 1218.80
+Qty         : 100
+Value       : 121,880.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : TATASTEEL.NS
+Entry Time  : 2026-12-14 10:00:00+05:30
+Entry Price : 161.86
+Qty         : 400
+Value       : 64,744.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : SBILIFE.NS
+Entry Time  : 2026-12-14 10:15:00+05:30
+Entry Price : 1797.20
+Qty         : 100
+Value       : 179,720.00
+Daily Strategy : True
+
+ENTRY [SELL]
+Symbol      : DIXON.NS
+Entry Time  : 2026-12-14 10:15:00+05:30
+Entry Price : 12437.00
+Qty         : 50
+Value       : 621,850.00
+Daily Strategy : True
+
